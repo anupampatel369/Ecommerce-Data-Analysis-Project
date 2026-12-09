@@ -1,0 +1,1204 @@
+﻿Order ID,Order Date,Customer ID,Customer Name,Product ID,Product Name,Category,Sub-Category,Sales,Profit,Quantity,Region,State,Payment Mode,Discount
+ORD50001,2025-03-13,CUST1163,Customer 164,P002,Bluetooth Headphones,Electronics,Audio,1619.1,510.7,1,North,Maharashtra,Net Banking,0.1
+ORD50002,2025-09-16,CUST1108,Customer 109,P001,Wireless Mouse,Electronics,Accessories,599.0,234.19,1,Central,Uttar Pradesh,Net Banking,0.0
+ORD50003,2025-08-18,CUST1050,Customer 51,P012,Skin Care Kit,Beauty,Personal Care,6235.2,1065.67,6,Central,Tamil Nadu,UPI,0.2
+ORD50004,2025-04-21,CUST1040,Customer 41,P012,Skin Care Kit,Beauty,Personal Care,4676.4,1428.77,4,East,Maharashtra,UPI,0.1
+ORD50005,2025-01-23,CUST1097,Customer 98,P002,Bluetooth Headphones,Electronics,Audio,4857.3,1009.21,3,West,Maharashtra,Cash,0.1
+ORD50006,2025-07-05,CUST1020,Customer 21,P009,Cotton T-Shirt,Fashion,Clothing,1677.6,22.92,3,Central,Karnataka,UPI,0.2
+ORD50007,2025-04-30,CUST1011,Customer 12,P011,LED Desk Lamp,Home & Kitchen,Lighting,1618.2,151.01,2,North,Gujarat,Debit Card,0.1
+ORD50008,2025-04-18,CUST1116,Customer 117,P011,LED Desk Lamp,Home & Kitchen,Lighting,2562.15,809.24,3,East,Maharashtra,Net Banking,0.05
+ORD50009,2025-07-14,CUST1162,Customer 163,P003,USB Cable,Electronics,Accessories,945.25,354.1,5,East,Karnataka,Debit Card,0.05
+ORD50010,2025-02-03,CUST1014,Customer 15,P004,Office Chair,Furniture,Chairs,4949.1,1329.03,1,South,Rajasthan,Credit Card,0.1
+ORD50011,2025-03-13,CUST1167,Customer 168,P008,Running Shoes,Fashion,Footwear,8496.6,2613.2,4,South,Tamil Nadu,Net Banking,0.15
+ORD50012,2025-03-12,CUST1109,Customer 110,P015,Smart Watch,Electronics,Wearables,16995.75,4044.21,5,Central,West Bengal,UPI,0.15
+ORD50013,2025-12-15,CUST1012,Customer 13,P014,Cookware Set,Home & Kitchen,Cookware,2089.05,507.07,1,West,Maharashtra,Cash,0.05
+ORD50014,2025-10-11,CUST1097,Customer 98,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,254.24,4,North,Maharashtra,Net Banking,0.2
+ORD50015,2025-08-11,CUST1068,Customer 69,P013,Toy Car,Toys,Vehicles,2694.6,957.72,6,South,West Bengal,UPI,0.1
+ORD50016,2025-11-17,CUST1067,Customer 68,P009,Cotton T-Shirt,Fashion,Clothing,1118.4,5.02,2,East,Karnataka,Credit Card,0.2
+ORD50017,2025-09-29,CUST1095,Customer 96,P013,Toy Car,Toys,Vehicles,798.4,-7.43,2,North,Rajasthan,Cash,0.2
+ORD50018,2025-05-04,CUST1004,Customer 5,P002,Bluetooth Headphones,Electronics,Audio,4857.3,1540.02,3,Central,Maharashtra,UPI,0.1
+ORD50019,2025-03-07,CUST1124,Customer 125,P014,Cookware Set,Home & Kitchen,Cookware,1759.2,95.05,1,West,Delhi,Debit Card,0.2
+ORD50020,2025-10-04,CUST1135,Customer 136,P014,Cookware Set,Home & Kitchen,Cookware,9345.75,435.64,5,South,Tamil Nadu,Cash,0.15
+ORD50021,2025-08-20,CUST1171,Customer 172,P011,LED Desk Lamp,Home & Kitchen,Lighting,2292.45,154.01,3,North,Karnataka,Credit Card,0.15
+ORD50022,2025-10-29,CUST1016,Customer 17,P006,Notebook Pack,Stationery,Notebooks,119.2,14.97,1,South,Uttar Pradesh,UPI,0.2
+ORD50023,2025-06-19,CUST1161,Customer 162,P001,Wireless Mouse,Electronics,Accessories,1198.0,246.23,2,North,Karnataka,Debit Card,0.0
+ORD50024,2025-10-20,CUST1171,Customer 172,P008,Running Shoes,Fashion,Footwear,3998.4,1070.95,2,Central,West Bengal,Credit Card,0.2
+ORD50025,2025-12-04,CUST1121,Customer 122,P013,Toy Car,Toys,Vehicles,1896.2,747.57,4,West,Rajasthan,Cash,0.05
+ORD50026,2025-11-27,CUST1105,Customer 106,P008,Running Shoes,Fashion,Footwear,14994.0,4021.26,6,North,Uttar Pradesh,Cash,0.0
+ORD50027,2025-10-02,CUST1086,Customer 87,P013,Toy Car,Toys,Vehicles,474.05,173.79,1,West,Delhi,Cash,0.05
+ORD50028,2025-02-08,CUST1046,Customer 47,P005,Study Table,Furniture,Tables,15196.2,2621.57,4,West,Maharashtra,UPI,0.05
+ORD50029,2025-05-02,CUST1166,Customer 167,P009,Cotton T-Shirt,Fashion,Clothing,699.0,139.72,1,South,Gujarat,Cash,0.0
+ORD50030,2025-01-02,CUST1123,Customer 124,P004,Office Chair,Furniture,Chairs,21996.0,8920.43,4,West,Tamil Nadu,Cash,0.0
+ORD50031,2025-09-07,CUST1073,Customer 74,P007,Ball Pen Set,Stationery,Writing,475.2,42.35,6,South,Karnataka,Debit Card,0.2
+ORD50032,2025-06-10,CUST1055,Customer 56,P001,Wireless Mouse,Electronics,Accessories,2396.0,699.46,5,North,Uttar Pradesh,Net Banking,0.2
+ORD50033,2025-09-18,CUST1122,Customer 123,P009,Cotton T-Shirt,Fashion,Clothing,3320.25,1344.33,5,North,Delhi,UPI,0.05
+ORD50034,2025-10-19,CUST1152,Customer 153,P002,Bluetooth Headphones,Electronics,Audio,10254.3,3140.84,6,South,Uttar Pradesh,Net Banking,0.05
+ORD50035,2025-06-11,CUST1020,Customer 21,P007,Ball Pen Set,Stationery,Writing,475.2,57.85,6,East,Karnataka,Debit Card,0.2
+ORD50036,2025-06-03,CUST1061,Customer 62,P005,Study Table,Furniture,Tables,15196.2,3497.42,4,West,Rajasthan,UPI,0.05
+ORD50037,2025-02-07,CUST1002,Customer 3,P008,Running Shoes,Fashion,Footwear,9996.0,-236.73,5,Central,Karnataka,Net Banking,0.2
+ORD50038,2025-07-09,CUST1067,Customer 68,P003,USB Cable,Electronics,Accessories,597.0,126.92,3,East,Delhi,Cash,0.0
+ORD50039,2025-12-01,CUST1139,Customer 140,P012,Skin Care Kit,Beauty,Personal Care,3117.6,-60.95,3,Central,Uttar Pradesh,Net Banking,0.2
+ORD50040,2025-03-10,CUST1076,Customer 77,P015,Smart Watch,Electronics,Wearables,23994.0,4714.55,6,East,Maharashtra,UPI,0.0
+ORD50041,2025-06-25,CUST1141,Customer 142,P003,USB Cable,Electronics,Accessories,537.3,111.46,3,South,Tamil Nadu,Net Banking,0.1
+ORD50042,2025-05-22,CUST1125,Customer 126,P005,Study Table,Furniture,Tables,3999.0,1114.69,1,North,Uttar Pradesh,Debit Card,0.0
+ORD50043,2025-10-10,CUST1033,Customer 34,P011,LED Desk Lamp,Home & Kitchen,Lighting,2562.15,539.04,3,West,Uttar Pradesh,UPI,0.05
+ORD50044,2025-07-09,CUST1019,Customer 20,P015,Smart Watch,Electronics,Wearables,22794.3,6063.06,6,Central,Delhi,Cash,0.05
+ORD50045,2025-01-21,CUST1032,,P001,Wireless Mouse,Electronics,Accessories,1617.3,192.77,3,East,Karnataka,Credit Card,0.1
+ORD50046,2025-07-28,CUST1170,Customer 171,P002,Bluetooth Headphones,Electronics,Audio,4317.6,60.9,3,Central,Delhi,Credit Card,0.2
+ORD50047,2025-06-20,CUST1041,Customer 42,P013,Toy Car,Toys,Vehicles,848.3,292.72,2,West,Karnataka,Debit Card,0.15
+ORD50048,2025-01-20,CUST1040,Customer 41,P013,Toy Car,Toys,Vehicles,2994.0,1038.06,6,,Karnataka,Credit Card,0.0
+ORD50049,2025-12-04,CUST1117,Customer 118,P006,Notebook Pack,Stationery,Notebooks,424.65,151.9,3,South,Gujarat,Debit Card,0.05
+ORD50050,2025-09-18,CUST1071,Customer 72,P014,Cookware Set,Home & Kitchen,Cookware,1979.1,561.16,1,West,Rajasthan,UPI,0.1
+ORD50051,2025-05-16,CUST1029,Customer 30,P015,Smart Watch,Electronics,Wearables,11397.15,2918.16,3,North,Maharashtra,Net Banking,0.05
+ORD50052,2025-09-19,CUST1111,Customer 112,P006,Notebook Pack,Stationery,Notebooks,804.6,207.56,6,North,Gujarat,Net Banking,0.1
+ORD50053,2025-10-03,CUST1048,Customer 49,P005,Study Table,Furniture,Tables,3399.15,1197.87,1,South,Rajasthan,Cash,0.15
+ORD50054,2025-03-05,CUST1017,Customer 18,P011,LED Desk Lamp,Home & Kitchen,Lighting,2157.6,445.66,3,East,Tamil Nadu,Cash,0.2
+ORD50055,2025-04-09,CUST1083,Customer 84,P007,Ball Pen Set,Stationery,Writing,534.6,118.98,6,West,Gujarat,Credit Card,0.1
+ORD50056,2025-01-01,CUST1157,Customer 158,P010,Water Bottle,Home & Kitchen,Kitchen,889.95,159.2,3,East,Tamil Nadu,Credit Card,0.15
+ORD50057,2025-08-27,CUST1110,Customer 111,P013,Toy Car,Toys,Vehicles,1996.0,182.71,5,West,West Bengal,Credit Card,0.2
+ORD50058,2025-05-26,CUST1130,Customer 131,P008,Running Shoes,Fashion,Footwear,14244.3,3330.32,6,Central,Rajasthan,UPI,0.05
+ORD50059,2025-03-17,CUST1060,,P011,LED Desk Lamp,Home & Kitchen,Lighting,2562.15,491.47,3,North,Uttar Pradesh,Credit Card,0.05
+ORD50060,2025-11-19,CUST1121,Customer 122,P010,Water Bottle,Home & Kitchen,Kitchen,296.65,65.65,1,Central,Karnataka,Cash,0.15
+ORD50061,2025-01-03,CUST1126,Customer 127,P007,Ball Pen Set,Stationery,Writing,188.1,44.13,2,North,Gujarat,Credit Card,0.05
+ORD50062,2025-10-13,CUST1045,Customer 46,P013,Toy Car,Toys,Vehicles,2395.2,372.97,6,South,Maharashtra,Cash,0.2
+ORD50063,2025-11-01,CUST1034,Customer 35,P013,Toy Car,Toys,Vehicles,1596.8,-33.4,4,East,West Bengal,Net Banking,0.2
+ORD50064,2025-09-01,CUST1129,Customer 130,P007,Ball Pen Set,Stationery,Writing,420.75,28.59,5,West,Tamil Nadu,Credit Card,0.15
+ORD50065,2025-05-21,CUST1163,Customer 164,P005,Study Table,Furniture,Tables,16995.75,2614.9,5,West,Maharashtra,Debit Card,0.15
+ORD50066,2025-02-11,CUST1060,Customer 61,P005,Study Table,Furniture,Tables,10797.3,1306.27,3,South,Delhi,Credit Card,0.1
+ORD50067,2025-07-28,CUST1098,Customer 99,P012,Skin Care Kit,Beauty,Personal Care,2468.1,994.15,2,East,West Bengal,Cash,0.05
+ORD50068,2025-10-27,CUST1015,Customer 16,P004,Office Chair,Furniture,Chairs,18696.6,1225.04,4,North,Gujarat,Cash,0.15
+ORD50069,2025-08-03,CUST1001,Customer 2,P006,Notebook Pack,Stationery,Notebooks,379.95,31.1,3,Central,Karnataka,Cash,0.15
+ORD50070,2025-06-22,CUST1056,Customer 57,P005,Study Table,Furniture,Tables,13596.6,4673.44,4,West,Delhi,Cash,0.15
+ORD50071,2025-10-31,CUST1032,Customer 33,P010,Water Bottle,Home & Kitchen,Kitchen,1745.0,357.95,5,Central,Uttar Pradesh,UPI,0.0
+ORD50072,2025-05-14,CUST1164,Customer 165,P007,Ball Pen Set,Stationery,Writing,168.3,49.68,2,West,Rajasthan,Credit Card,0.15
+ORD50073,2025-08-04,CUST1116,Customer 117,P006,Notebook Pack,Stationery,Notebooks,379.95,100.52,3,East,Maharashtra,Cash,0.15
+ORD50074,2025-06-29,CUST1004,Customer 5,P012,Skin Care Kit,Beauty,Personal Care,6495.0,1169.26,5,South,Maharashtra,UPI,0.0
+ORD50075,2025-05-03,CUST1007,Customer 8,P004,Office Chair,Furniture,Chairs,10998.0,3104.07,2,South,West Bengal,UPI,0.0
+ORD50076,2025-03-27,CUST1144,Customer 145,P004,Office Chair,Furniture,Chairs,19796.4,3144.05,4,Central,Maharashtra,Credit Card,0.1
+ORD50077,2025-10-22,CUST1079,Customer 80,P002,Bluetooth Headphones,Electronics,Audio,8995.0,1791.81,5,West,Gujarat,Credit Card,0.0
+ORD50078,2025-06-04,CUST1019,Customer 20,P010,Water Bottle,Home & Kitchen,Kitchen,1989.3,779.99,6,Central,Maharashtra,Net Banking,0.05
+ORD50079,2025-02-05,CUST1010,Customer 11,P006,Notebook Pack,Stationery,Notebooks,633.25,90.43,5,Central,Rajasthan,UPI,0.15
+ORD50080,2025-07-05,CUST1107,Customer 108,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,2928.62,4,West,Delhi,Cash,0.0
+ORD50081,2025-10-03,CUST1045,Customer 46,P012,Skin Care Kit,Beauty,Personal Care,5845.5,1193.16,5,West,West Bengal,Cash,0.1
+ORD50082,2025-02-14,CUST1151,Customer 152,P005,Study Table,Furniture,Tables,11397.15,2107.9,3,East,West Bengal,Credit Card,0.05
+ORD50083,2025-09-11,CUST1118,Customer 119,P010,Water Bottle,Home & Kitchen,Kitchen,1483.25,365.01,5,,Delhi,Cash,0.15
+ORD50084,2025-11-02,CUST1054,Customer 55,P006,Notebook Pack,Stationery,Notebooks,402.3,122.7,3,East,Uttar Pradesh,Net Banking,0.1
+ORD50085,2025-05-04,CUST1048,Customer 49,P002,Bluetooth Headphones,Electronics,Audio,3058.3,604.77,2,West,West Bengal,Cash,0.15
+ORD50086,2025-05-05,CUST1004,Customer 5,P002,Bluetooth Headphones,Electronics,Audio,5127.15,1569.51,3,East,Rajasthan,Cash,0.05
+ORD50087,2025-10-09,CUST1141,Customer 142,P009,Cotton T-Shirt,Fashion,Clothing,1782.45,64.82,3,East,Rajasthan,Cash,0.15
+ORD50088,2025-04-09,CUST1069,Customer 70,P005,Study Table,Furniture,Tables,11397.15,4407.97,3,East,Maharashtra,Net Banking,0.05
+ORD50089,2025-05-22,CUST1176,Customer 177,P003,USB Cable,Electronics,Accessories,378.1,79.83,2,Central,Tamil Nadu,UPI,0.05
+ORD50090,2025-01-08,CUST1049,Customer 50,P005,Study Table,Furniture,Tables,7198.2,2411.8,2,Central,Delhi,Debit Card,0.1
+ORD50091,2025-03-06,CUST1011,Customer 12,P001,Wireless Mouse,Electronics,Accessories,2695.5,484.28,5,West,Maharashtra,UPI,0.1
+ORD50092,2025-04-05,CUST1146,Customer 147,P005,Study Table,Furniture,Tables,13596.6,2896.45,4,North,Tamil Nadu,Cash,0.15
+ORD50093,2025-10-23,CUST1029,Customer 30,P014,Cookware Set,Home & Kitchen,Cookware,1869.15,367.74,1,North,Delhi,Credit Card,0.15
+ORD50094,2025-08-02,CUST1144,Customer 145,P005,Study Table,Furniture,Tables,3799.05,1471.7,1,Central,Karnataka,Net Banking,0.05
+ORD50095,2025-08-08,CUST1097,Customer 98,P008,Running Shoes,Fashion,Footwear,8996.4,1177.08,4,East,Uttar Pradesh,Net Banking,0.1
+ORD50096,2025-02-11,CUST1025,Customer 26,P013,Toy Car,Toys,Vehicles,948.1,327.89,2,South,Karnataka,Credit Card,0.05
+ORD50097,2025-12-19,CUST1141,Customer 142,P002,Bluetooth Headphones,Electronics,Audio,3598.0,1222.24,2,Central,West Bengal,Debit Card,0.0
+ORD50098,2025-08-21,CUST1008,Customer 9,P004,Office Chair,Furniture,Chairs,14847.3,2642.71,3,North,Karnataka,Debit Card,0.1
+ORD50099,2025-10-06,CUST1160,Customer 161,P010,Water Bottle,Home & Kitchen,Kitchen,1989.3,597.23,6,South,Delhi,Debit Card,0.05
+ORD50100,2025-11-01,CUST1036,Customer 37,P002,Bluetooth Headphones,Electronics,Audio,1709.05,334.6,1,Central,Tamil Nadu,Cash,0.05
+ORD50101,2025-05-20,CUST1031,Customer 32,P008,Running Shoes,Fashion,Footwear,13494.6,2415.11,6,Central,West Bengal,Cash,0.1
+ORD50102,2025-11-06,CUST1020,,P010,Water Bottle,Home & Kitchen,Kitchen,296.65,35.48,1,East,Uttar Pradesh,UPI,0.15
+ORD50103,2025-12-11,CUST1058,Customer 59,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,-30.17,5,East,Uttar Pradesh,Credit Card,0.2
+ORD50104,2025-04-03,CUST1120,Customer 121,P009,Cotton T-Shirt,Fashion,Clothing,3564.9,220.86,6,Central,Gujarat,Cash,0.15
+ORD50105,2025-12-10,CUST1023,Customer 24,P008,Running Shoes,Fashion,Footwear,6372.45,1574.42,3,North,Delhi,Debit Card,0.15
+ORD50106,2025-07-25,CUST1105,Customer 106,P012,Skin Care Kit,Beauty,Personal Care,4676.4,889.05,4,Central,Uttar Pradesh,Cash,0.1
+ORD50107,2025-07-26,CUST1022,Customer 23,P006,Notebook Pack,Stationery,Notebooks,402.3,142.46,3,Central,Uttar Pradesh,Net Banking,0.1
+ORD50108,2025-11-15,CUST1118,Customer 119,P007,Ball Pen Set,Stationery,Writing,94.05,25.74,1,West,West Bengal,UPI,0.05
+ORD50109,2025-08-13,CUST1052,Customer 53,P005,Study Table,Furniture,Tables,18995.25,2989.82,5,West,Maharashtra,UPI,0.05
+ORD50110,2025-01-08,CUST1161,Customer 162,P010,Water Bottle,Home & Kitchen,Kitchen,663.1,220.64,2,Central,Gujarat,UPI,0.05
+ORD50111,2025-11-28,CUST1057,Customer 58,P014,Cookware Set,Home & Kitchen,Cookware,1869.15,97.4,1,South,West Bengal,Debit Card,0.15
+ORD50112,2025-08-30,CUST1130,Customer 131,P012,Skin Care Kit,Beauty,Personal Care,3312.45,290.81,3,South,West Bengal,Net Banking,0.15
+ORD50113,2025-03-11,CUST1037,Customer 38,P007,Ball Pen Set,Stationery,Writing,158.4,22.33,2,North,Tamil Nadu,Cash,0.2
+ORD50114,2025-05-25,CUST1087,Customer 88,P015,Smart Watch,Electronics,Wearables,17995.5,2568.39,5,East,West Bengal,Credit Card,0.1
+ORD50115,2025-10-06,CUST1114,Customer 115,P009,Cotton T-Shirt,Fashion,Clothing,2516.4,727.63,4,West,West Bengal,Debit Card,0.1
+ORD50116,2025-07-30,CUST1048,Customer 49,P012,Skin Care Kit,Beauty,Personal Care,2078.4,380.86,2,North,Rajasthan,Cash,0.2
+ORD50117,2025-01-19,CUST1097,Customer 98,P007,Ball Pen Set,Stationery,Writing,564.3,158.16,6,South,Rajasthan,UPI,0.05
+ORD50118,2025-03-15,CUST1112,Customer 113,P002,Bluetooth Headphones,Electronics,Audio,7645.75,2661.23,5,West,Delhi,UPI,0.15
+ORD50119,2025-07-23,CUST1120,Customer 121,P013,Toy Car,Toys,Vehicles,1347.3,272.03,3,North,Rajasthan,Net Banking,0.1
+ORD50120,2025-01-19,CUST1097,Customer 98,P006,Notebook Pack,Stationery,Notebooks,759.9,57.62,6,Central,Maharashtra,Credit Card,0.15
+ORD50121,2025-08-11,CUST1161,Customer 162,P011,LED Desk Lamp,Home & Kitchen,Lighting,2562.15,535.01,3,North,Maharashtra,Cash,0.05
+ORD50122,2025-01-29,CUST1042,Customer 43,P012,Skin Care Kit,Beauty,Personal Care,3897.0,1705.26,3,East,Rajasthan,Debit Card,0.0
+ORD50123,2025-12-16,CUST1110,Customer 111,P003,USB Cable,Electronics,Accessories,318.4,55.22,2,South,Delhi,Credit Card,0.2
+ORD50124,2025-09-12,CUST1020,Customer 21,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,91.51,4,Central,Delhi,Credit Card,0.2
+ORD50125,2025-01-05,CUST1118,Customer 119,P011,LED Desk Lamp,Home & Kitchen,Lighting,2292.45,623.17,3,West,Tamil Nadu,Net Banking,0.15
+ORD50126,2025-06-03,CUST1040,Customer 41,P002,Bluetooth Headphones,Electronics,Audio,6476.4,599.67,4,West,Tamil Nadu,Cash,0.1
+ORD50127,2025-07-15,CUST1077,Customer 78,P004,Office Chair,Furniture,Chairs,18696.6,5965.39,4,Central,Rajasthan,Net Banking,0.15
+ORD50128,2025-12-04,CUST1075,Customer 76,P012,Skin Care Kit,Beauty,Personal Care,3897.0,724.67,3,West,Tamil Nadu,UPI,0.0
+ORD50129,2025-09-12,CUST1144,Customer 145,P014,Cookware Set,Home & Kitchen,Cookware,13194.0,2693.34,6,East,Karnataka,Net Banking,0.0
+ORD50130,2025-12-14,CUST1090,Customer 91,P004,Office Chair,Furniture,Chairs,31344.3,7666.47,6,South,Maharashtra,UPI,0.05
+ORD50131,2025-03-09,CUST1079,Customer 80,P013,Toy Car,Toys,Vehicles,1996.0,585.86,4,North,Tamil Nadu,Debit Card,0.0
+ORD50132,2025-07-07,CUST1106,Customer 107,P003,USB Cable,Electronics,Accessories,378.1,74.68,2,Central,Tamil Nadu,Credit Card,0.05
+ORD50133,2025-06-23,CUST1065,Customer 66,P015,Smart Watch,Electronics,Wearables,14396.4,2374.27,4,North,West Bengal,UPI,0.1
+ORD50134,2025-10-13,CUST1036,Customer 37,P013,Toy Car,Toys,Vehicles,848.3,38.76,2,East,Maharashtra,Cash,0.15
+ORD50135,2025-12-11,CUST1003,Customer 4,P005,Study Table,Furniture,Tables,19995.0,6542.52,5,East,Gujarat,Debit Card,0.0
+ORD50136,2025-10-15,CUST1027,Customer 28,P011,LED Desk Lamp,Home & Kitchen,Lighting,1528.3,527.25,2,East,Karnataka,UPI,0.15
+ORD50137,2025-03-01,CUST1162,Customer 163,P014,Cookware Set,Home & Kitchen,Cookware,7916.4,1536.71,4,South,Uttar Pradesh,UPI,0.1
+ORD50138,2025-10-03,CUST1077,Customer 78,P008,Running Shoes,Fashion,Footwear,2499.0,966.12,1,South,Gujarat,Cash,0.0
+ORD50139,2025-03-21,CUST1094,Customer 95,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,738.09,6,West,Maharashtra,Cash,0.2
+ORD50140,2025-04-22,CUST1157,Customer 158,P007,Ball Pen Set,Stationery,Writing,297.0,78.3,3,West,West Bengal,Credit Card,0.0
+ORD50141,2025-11-27,CUST1092,Customer 93,P002,Bluetooth Headphones,Electronics,Audio,9714.6,2191.12,6,East,Uttar Pradesh,Cash,0.1
+ORD50142,2025-04-19,CUST1070,Customer 71,P004,Office Chair,Furniture,Chairs,4674.15,1513.59,1,Central,Uttar Pradesh,UPI,0.15
+ORD50143,2025-10-11,CUST1085,Customer 86,P004,Office Chair,Furniture,Chairs,8798.4,2140.15,2,South,Karnataka,Credit Card,0.2
+ORD50144,2025-03-16,CUST1084,Customer 85,P013,Toy Car,Toys,Vehicles,798.4,248.74,2,South,Tamil Nadu,Credit Card,0.2
+ORD50145,2025-05-02,CUST1028,Customer 29,P011,LED Desk Lamp,Home & Kitchen,Lighting,854.05,355.99,1,Central,Rajasthan,UPI,0.05
+ORD50146,2025-09-27,CUST1044,Customer 45,P005,Study Table,Furniture,Tables,3799.05,798.74,1,North,Maharashtra,Cash,0.05
+ORD50147,2025-08-20,CUST1114,Customer 115,P013,Toy Car,Toys,Vehicles,1197.6,134.3,3,Central,Karnataka,Net Banking,0.2
+ORD50148,2025-11-26,CUST1011,Customer 12,P012,Skin Care Kit,Beauty,Personal Care,6235.2,1313.76,6,North,Uttar Pradesh,Cash,0.2
+ORD50149,2025-08-16,CUST1102,Customer 103,P007,Ball Pen Set,Stationery,Writing,594.0,188.67,6,North,Maharashtra,Debit Card,0.0
+ORD50150,2025-11-21,CUST1155,Customer 156,P003,USB Cable,Electronics,Accessories,189.05,64.82,1,Central,Rajasthan,Cash,0.05
+ORD50151,2025-08-09,CUST1152,Customer 153,P009,Cotton T-Shirt,Fashion,Clothing,1782.45,342.86,3,North,Maharashtra,Net Banking,0.15
+ORD50152,2025-08-21,CUST1055,Customer 56,P007,Ball Pen Set,Stationery,Writing,376.2,114.16,4,West,Gujarat,UPI,0.05
+ORD50153,2025-03-20,CUST1080,Customer 81,P007,Ball Pen Set,Stationery,Writing,267.3,73.93,3,West,Maharashtra,UPI,0.1
+ORD50154,2025-07-10,CUST1021,Customer 22,P002,Bluetooth Headphones,Electronics,Audio,7196.0,1791.52,4,South,Uttar Pradesh,Net Banking,0.0
+ORD50155,2025-12-07,CUST1143,Customer 144,P009,Cotton T-Shirt,Fashion,Clothing,2097.0,711.05,3,West,Uttar Pradesh,Debit Card,0.0
+ORD50156,2025-04-19,CUST1153,Customer 154,P005,Study Table,Furniture,Tables,11997.0,3526.66,3,South,West Bengal,Credit Card,0.0
+ORD50157,2025-05-23,CUST1027,Customer 28,P006,Notebook Pack,Stationery,Notebooks,670.5,237.64,5,Central,Karnataka,Cash,0.1
+ORD50158,2025-10-13,CUST1143,Customer 144,P013,Toy Car,Toys,Vehicles,1996.0,169.05,5,North,Tamil Nadu,UPI,0.2
+ORD50159,2025-06-29,CUST1046,Customer 47,P005,Study Table,Furniture,Tables,21594.6,2427.83,6,North,Delhi,Credit Card,0.1
+ORD50160,2025-11-21,CUST1144,Customer 145,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,1480.45,4,North,Maharashtra,Net Banking,0.0
+ORD50161,2025-07-09,CUST1055,Customer 56,P007,Ball Pen Set,Stationery,Writing,336.6,82.35,4,East,Rajasthan,Net Banking,0.15
+ORD50162,2025-11-13,CUST1152,Customer 153,P002,Bluetooth Headphones,Electronics,Audio,1709.05,643.14,1,North,Maharashtra,Debit Card,0.05
+ORD50163,2025-08-01,CUST1113,Customer 114,P011,LED Desk Lamp,Home & Kitchen,Lighting,3056.6,489.38,4,East,Karnataka,Net Banking,0.15
+ORD50164,2025-12-14,CUST1029,Customer 30,P006,Notebook Pack,Stationery,Notebooks,596.0,222.62,4,Central,West Bengal,Net Banking,0.0
+ORD50165,2025-11-03,CUST1170,Customer 171,P005,Study Table,Furniture,Tables,3799.05,1172.82,1,North,Uttar Pradesh,Credit Card,0.05
+ORD50166,2025-03-03,CUST1077,Customer 78,P004,Office Chair,Furniture,Chairs,9898.2,2989.8,2,North,West Bengal,Cash,0.1
+ORD50167,2025-09-14,CUST1044,Customer 45,P003,USB Cable,Electronics,Accessories,636.8,47.77,4,Central,Rajasthan,UPI,0.2
+ORD50168,2025-08-24,CUST1101,Customer 102,P014,Cookware Set,Home & Kitchen,Cookware,13194.0,4383.32,6,North,Rajasthan,Net Banking,0.0
+ORD50169,2025-07-27,CUST1109,Customer 110,P010,Water Bottle,Home & Kitchen,Kitchen,1186.6,309.68,4,North,Rajasthan,Credit Card,0.15
+ORD50170,2025-02-24,CUST1158,Customer 159,P008,Running Shoes,Fashion,Footwear,13494.6,4891.12,6,South,Gujarat,Net Banking,0.1
+ORD50171,2025-06-23,CUST1102,Customer 103,P009,Cotton T-Shirt,Fashion,Clothing,594.15,45.41,1,South,Rajasthan,Credit Card,0.15
+ORD50172,2025-04-10,CUST1019,Customer 20,P009,Cotton T-Shirt,Fashion,Clothing,4194.0,1286.45,6,East,Rajasthan,Credit Card,0.0
+ORD50173,2025-11-05,CUST1060,Customer 61,P002,Bluetooth Headphones,Electronics,Audio,3238.2,1067.66,2,South,Maharashtra,Credit Card,0.1
+ORD50174,2025-08-18,CUST1160,Customer 161,P008,Running Shoes,Fashion,Footwear,7996.8,448.15,4,Central,Rajasthan,Debit Card,0.2
+ORD50175,2025-06-05,CUST1038,Customer 39,P008,Running Shoes,Fashion,Footwear,2124.15,451.33,1,East,Uttar Pradesh,Debit Card,0.15
+ORD50176,2025-01-30,CUST1129,Customer 130,P002,Bluetooth Headphones,Electronics,Audio,4587.45,960.58,3,East,Tamil Nadu,UPI,0.15
+ORD50177,2025-07-16,CUST1165,Customer 166,P014,Cookware Set,Home & Kitchen,Cookware,1759.2,197.03,1,West,Uttar Pradesh,Cash,0.2
+ORD50178,2025-09-14,CUST1146,Customer 147,P011,LED Desk Lamp,Home & Kitchen,Lighting,1618.2,335.59,2,South,Uttar Pradesh,Cash,0.1
+ORD50179,2025-03-30,CUST1026,Customer 27,P013,Toy Car,Toys,Vehicles,1497.0,469.72,3,North,Karnataka,Cash,0.0
+ORD50180,2025-07-10,CUST1112,Customer 113,P009,Cotton T-Shirt,Fashion,Clothing,2796.0,723.95,5,East,Gujarat,Cash,0.2
+ORD50181,2025-11-28,CUST1086,Customer 87,P011,LED Desk Lamp,Home & Kitchen,Lighting,4495.0,1064.9,5,East,Maharashtra,Debit Card,0.0
+ORD50182,2025-12-03,CUST1024,Customer 25,P009,Cotton T-Shirt,Fashion,Clothing,3564.9,936.44,6,Central,Delhi,Debit Card,0.15
+ORD50183,2025-06-08,CUST1020,Customer 21,P010,Water Bottle,Home & Kitchen,Kitchen,1989.3,319.29,6,West,Delhi,Net Banking,0.05
+ORD50184,2025-06-18,CUST1021,Customer 22,P005,Study Table,Furniture,Tables,16995.75,2524.51,5,South,Maharashtra,Cash,0.15
+ORD50185,2025-04-20,CUST1130,Customer 131,P006,Notebook Pack,Stationery,Notebooks,134.1,39.72,1,East,West Bengal,Credit Card,0.1
+ORD50186,2025-02-21,CUST1057,Customer 58,P003,USB Cable,Electronics,Accessories,398.0,147.31,2,Central,Uttar Pradesh,Debit Card,0.0
+ORD50187,2025-04-03,CUST1158,Customer 159,P003,USB Cable,Electronics,Accessories,845.75,257.06,5,Central,Delhi,Cash,0.15
+ORD50188,2025-11-09,CUST1011,Customer 12,P007,Ball Pen Set,Stationery,Writing,282.15,41.05,3,East,West Bengal,Credit Card,0.05
+ORD50189,2025-04-10,CUST1136,Customer 137,P004,Office Chair,Furniture,Chairs,14022.45,922.63,3,East,West Bengal,Cash,0.15
+ORD50190,2025-03-24,CUST1072,Customer 73,P013,Toy Car,Toys,Vehicles,1596.8,214.74,4,South,Delhi,Debit Card,0.2
+ORD50191,2025-02-22,CUST1013,Customer 14,P011,LED Desk Lamp,Home & Kitchen,Lighting,3236.4,720.19,4,Central,Maharashtra,Debit Card,0.1
+ORD50192,2025-09-20,CUST1021,Customer 22,P013,Toy Car,Toys,Vehicles,898.2,228.23,2,South,Gujarat,UPI,0.1
+ORD50193,2025-08-01,CUST1056,Customer 57,P014,Cookware Set,Home & Kitchen,Cookware,7916.4,868.8,4,North,Gujarat,Net Banking,0.1
+ORD50194,2025-01-15,CUST1095,Customer 96,P004,Office Chair,Furniture,Chairs,21996.0,7671.62,4,East,Maharashtra,Debit Card,0.0
+ORD50195,2025-08-30,CUST1037,Customer 38,P003,USB Cable,Electronics,Accessories,179.1,20.36,1,South,West Bengal,Cash,0.1
+ORD50196,2025-03-18,CUST1157,Customer 158,P001,Wireless Mouse,Electronics,Accessories,599.0,228.16,1,Central,Gujarat,UPI,0.0
+ORD50197,2025-08-03,CUST1073,Customer 74,P004,Office Chair,Furniture,Chairs,16497.0,7210.96,3,Central,West Bengal,UPI,0.0
+ORD50198,2025-11-20,CUST1028,Customer 29,P014,Cookware Set,Home & Kitchen,Cookware,7036.8,925.92,4,Central,Karnataka,Credit Card,0.2
+ORD50199,2025-10-20,CUST1074,Customer 75,P007,Ball Pen Set,Stationery,Writing,79.2,15.32,1,West,Delhi,UPI,0.2
+ORD50200,2025-09-17,CUST1134,Customer 135,P006,Notebook Pack,Stationery,Notebooks,119.2,15.36,1,,Uttar Pradesh,Cash,0.2
+ORD50201,2025-05-10,CUST1120,Customer 121,P001,Wireless Mouse,Electronics,Accessories,3054.9,126.22,6,North,Rajasthan,UPI,0.15
+ORD50202,2025-06-20,CUST1088,Customer 89,P004,Office Chair,Furniture,Chairs,32994.0,7974.47,6,South,Uttar Pradesh,Debit Card,0.0
+ORD50203,2025-12-17,CUST1139,Customer 140,P006,Notebook Pack,Stationery,Notebooks,849.3,157.16,6,West,West Bengal,Credit Card,0.05
+ORD50204,2025-04-14,CUST1034,Customer 35,P002,Bluetooth Headphones,Electronics,Audio,9174.9,3130.42,6,North,Karnataka,UPI,0.15
+ORD50205,2025-10-06,CUST1080,Customer 81,P015,Smart Watch,Electronics,Wearables,9597.6,1709.33,3,West,Tamil Nadu,UPI,0.2
+ORD50206,2025-01-25,CUST1165,Customer 166,P004,Office Chair,Furniture,Chairs,14847.3,1933.82,3,East,Tamil Nadu,UPI,0.1
+ORD50207,2025-07-17,CUST1094,Customer 95,P007,Ball Pen Set,Stationery,Writing,336.6,23.15,4,East,Delhi,Cash,0.15
+ORD50208,2025-02-12,CUST1177,Customer 178,P008,Running Shoes,fashion,Footwear,5997.6,1334.36,3,West,Maharashtra,Cash,0.2
+ORD50209,2025-02-22,CUST1154,Customer 155,P014,Cookware Set,Home & Kitchen,Cookware,3518.4,750.66,2,North,Rajasthan,Debit Card,0.2
+ORD50210,2025-08-16,CUST1078,Customer 79,P008,Running Shoes,Fashion,Footwear,10620.75,3186.3,5,East,West Bengal,UPI,0.15
+ORD50211,2025-01-30,CUST1090,Customer 91,P010,Water Bottle,Home & Kitchen,Kitchen,1256.4,247.57,4,North,Gujarat,Debit Card,0.1
+ORD50212,2025-03-15,CUST1131,Customer 132,P013,Toy Car,Toys,Vehicles,2844.3,427.38,6,Central,West Bengal,UPI,0.05
+ORD50213,2025-10-18,CUST1032,Customer 33,P002,Bluetooth Headphones,Electronics,Audio,3238.2,907.49,2,North,Delhi,Cash,0.1
+ORD50214,2025-09-29,CUST1094,Customer 95,P006,Notebook Pack,Stationery,Notebooks,596.0,175.84,4,East,Gujarat,Debit Card,0.0
+ORD50215,2025-04-06,CUST1166,Customer 167,P005,Study Table,Furniture,Tables,7998.0,3543.14,2,West,Gujarat,Net Banking,0.0
+ORD50216,2025-11-10,CUST1030,Customer 31,P005,Study Table,Furniture,Tables,10197.45,2904.07,3,East,West Bengal,Credit Card,0.15
+ORD50217,2025-08-16,CUST1031,Customer 32,P003,USB Cable,Electronics,Accessories,169.15,50.42,1,North,Rajasthan,Debit Card,0.15
+ORD50218,2025-03-22,CUST1016,Customer 17,P009,Cotton T-Shirt,Fashion,Clothing,3145.5,382.14,5,South,Rajasthan,Net Banking,0.1
+ORD50219,2025-09-10,CUST1057,Customer 58,P002,Bluetooth Headphones,Electronics,Audio,3418.1,1209.22,2,North,Rajasthan,Net Banking,0.05
+ORD50220,2025-02-14,CUST1146,Customer 147,P006,Notebook Pack,Stationery,Notebooks,476.8,128.12,4,North,Tamil Nadu,Cash,0.2
+ORD50221,2025-02-07,CUST1122,Customer 123,P009,Cotton T-Shirt,Fashion,Clothing,2376.6,217.24,4,South,Rajasthan,UPI,0.15
+ORD50222,2025-10-10,CUST1115,Customer 116,P008,Running Shoes,Fashion,Footwear,11995.2,2353.77,6,Central,Delhi,Credit Card,0.2
+ORD50223,2025-06-05,CUST1110,Customer 111,P009,Cotton T-Shirt,Fashion,Clothing,699.0,216.77,1,South,Delhi,Debit Card,0.0
+ORD50224,2025-05-09,CUST1057,Customer 58,P006,Notebook Pack,Stationery,Notebooks,670.5,90.59,5,South,Tamil Nadu,Credit Card,0.1
+ORD50225,2025-11-25,CUST1160,Customer 161,P005,Study Table,Furniture,Tables,15996.0,4494.36,5,South,Delhi,Credit Card,0.2
+ORD50226,2025-10-16,CUST1168,Customer 169,P010,Water Bottle,Home & Kitchen,Kitchen,1675.2,332.62,6,North,Uttar Pradesh,UPI,0.2
+ORD50227,2025-10-20,CUST1011,Customer 12,P011,LED Desk Lamp,Home & Kitchen,Lighting,4045.5,783.01,5,West,Uttar Pradesh,Cash,0.1
+ORD50228,2025-12-17,CUST1160,Customer 161,P009,Cotton T-Shirt,Fashion,Clothing,1887.3,460.51,3,West,Tamil Nadu,Cash,0.1
+ORD50229,2025-09-05,CUST1018,Customer 19,P012,Skin Care Kit,Beauty,Personal Care,1234.05,365.42,1,West,Karnataka,Debit Card,0.05
+ORD50230,2025-06-26,CUST1155,Customer 156,P003,USB Cable,Electronics,Accessories,537.3,90.6,3,West,Delhi,Debit Card,0.1
+ORD50231,2025-03-04,CUST1131,Customer 132,P009,Cotton T-Shirt,Fashion,Clothing,629.1,199.03,1,East,West Bengal,Credit Card,0.1
+ORD50232,2025-11-12,CUST1036,Customer 37,P002,Bluetooth Headphones,Electronics,Audio,1619.1,170.45,1,West,Karnataka,Credit Card,0.1
+ORD50233,2025-03-23,CUST1083,Customer 84,P015,Smart Watch,Electronics,Wearables,17995.5,5973.4,5,West,West Bengal,Cash,0.1
+ORD50234,2025-09-16,CUST1078,Customer 79,P008,Running Shoes,Fashion,Footwear,2499.0,486.77,1,West,Karnataka,Credit Card,0.0
+ORD50235,2025-11-02,CUST1149,Customer 150,P006,Notebook Pack,Stationery,Notebooks,149.0,55.73,1,West,Tamil Nadu,Net Banking,0.0
+ORD50236,2025-05-16,CUST1002,Customer 3,P014,Cookware Set,Home & Kitchen,Cookware,1869.15,580.18,1,East,Gujarat,Debit Card,0.15
+ORD50237,2025-07-05,CUST1011,Customer 12,P007,Ball Pen Set,Stationery,Writing,79.2,9.73,1,Central,Tamil Nadu,UPI,0.2
+ORD50238,2025-11-16,CUST1098,Customer 99,P009,Cotton T-Shirt,Fashion,Clothing,2236.8,487.83,4,Central,Maharashtra,Credit Card,0.2
+ORD50239,2025-07-07,CUST1024,Customer 25,P007,Ball Pen Set,Stationery,Writing,267.3,59.22,3,South,Karnataka,Net Banking,0.1
+ORD50240,2025-03-12,CUST1130,Customer 131,P007,Ball Pen Set,Stationery,Writing,495.0,216.7,5,East,West Bengal,Net Banking,0.0
+ORD50241,2025-11-10,CUST1116,Customer 117,P003,USB Cable,Electronics,Accessories,796.0,211.2,5,East,Delhi,Cash,0.2
+ORD50242,2025-09-18,CUST1157,Customer 158,P012,Skin Care Kit,Beauty,Personal Care,3117.6,620.32,3,Central,West Bengal,Net Banking,0.2
+ORD50243,2025-02-26,CUST1076,Customer 77,P008,Running Shoes,Fashion,Footwear,2249.1,651.15,1,West,Tamil Nadu,UPI,0.1
+ORD50244,2025-01-27,CUST1152,Customer 153,P008,Running Shoes,Fashion,Footwear,5997.6,705.01,3,Central,West Bengal,Credit Card,0.2
+ORD50245,2025-07-14,CUST1134,Customer 135,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,220.38,6,South,Karnataka,UPI,0.2
+ORD50246,2025-06-10,CUST1146,Customer 147,P012,Skin Care Kit,Beauty,Personal Care,1234.05,512.96,1,West,Delhi,Cash,0.05
+ORD50247,2025-08-30,CUST1176,Customer 177,P004,Office Chair,Furniture,Chairs,17596.8,896.5,4,North,Delhi,Net Banking,0.2
+ORD50248,2025-06-10,CUST1053,Customer 54,P009,Cotton T-Shirt,Fashion,Clothing,1782.45,331.58,3,South,West Bengal,Net Banking,0.15
+ORD50249,2025-04-09,CUST1087,Customer 88,P009,Cotton T-Shirt,Fashion,Clothing,1887.3,388.53,3,South,Tamil Nadu,Net Banking,0.1
+ORD50250,2025-12-20,CUST1076,Customer 77,P004,Office Chair,Furniture,Chairs,14847.3,2634.19,3,West,Rajasthan,Cash,0.1
+ORD50251,2025-10-21,CUST1089,Customer 90,P009,Cotton T-Shirt,Fashion,Clothing,3774.6,1142.01,6,Central,Gujarat,Cash,0.1
+ORD50252,2025-02-10,CUST1088,Customer 89,P013,Toy Car,Toys,Vehicles,898.2,337.96,2,East,West Bengal,Debit Card,0.1
+ORD50253,2025-10-15,CUST1122,Customer 123,P004,Office Chair,Furniture,Chairs,8798.4,1944.38,2,East,Delhi,UPI,0.2
+ORD50254,2025-12-09,CUST1157,Customer 158,P012,Skin Care Kit,Beauty,Personal Care,6170.25,2172.81,5,Central,Karnataka,Credit Card,0.05
+ORD50255,2025-02-21,CUST1013,Customer 14,P002,Bluetooth Headphones,Electronics,Audio,6476.4,1124.83,4,,Uttar Pradesh,Net Banking,0.1
+ORD50256,2025-04-13,CUST1040,Customer 41,P007,Ball Pen Set,Stationery,Writing,504.9,101.63,6,,Rajasthan,Debit Card,0.15
+ORD50257,2025-01-20,CUST1165,Customer 166,P001,Wireless Mouse,Electronics,Accessories,479.2,112.19,1,South,Gujarat,Credit Card,0.2
+ORD50258,2025-05-29,CUST1009,Customer 10,P014,Cookware Set,Home & Kitchen,Cookware,7476.6,2196.32,4,North,Uttar Pradesh,Debit Card,0.15
+ORD50259,2025-11-25,CUST1145,Customer 146,P010,Water Bottle,Home & Kitchen,Kitchen,314.1,95.34,1,Central,West Bengal,Credit Card,0.1
+ORD50260,2025-06-19,CUST1129,Customer 130,P008,Running Shoes,Fashion,Footwear,7122.15,1361.61,3,South,West Bengal,Debit Card,0.05
+ORD50261,2025-10-18,CUST1047,Customer 48,P001,Wireless Mouse,Electronics,Accessories,3234.6,490.55,6,South,Delhi,Net Banking,0.1
+ORD50262,2025-02-14,CUST1163,Customer 164,P015,Smart Watch,Electronics,Wearables,13596.6,2573.34,4,West,Maharashtra,Credit Card,0.15
+ORD50263,2025-07-16,CUST1035,Customer 36,P008,Running Shoes,Fashion,Footwear,7122.15,2984.97,3,South,West Bengal,Debit Card,0.05
+ORD50264,2025-12-01,CUST1084,Customer 85,P005,Study Table,Furniture,Tables,15996.0,4937.01,5,East,Karnataka,UPI,0.2
+ORD50265,2025-12-18,CUST1170,Customer 171,P002,Bluetooth Headphones,Electronics,Audio,6476.4,2208.28,4,Central,Tamil Nadu,UPI,0.1
+ORD50266,2025-04-23,CUST1163,Customer 164,P015,Smart Watch,Electronics,Wearables,10797.3,2208.06,3,South,West Bengal,Credit Card,0.1
+ORD50267,2025-10-09,CUST1116,Customer 117,P012,Skin Care Kit,Beauty,Personal Care,5845.5,1544.0,5,West,Karnataka,Credit Card,0.1
+ORD50268,2025-09-28,CUST1174,Customer 175,P013,Toy Car,Toys,Vehicles,2495.0,768.74,5,East,Maharashtra,Net Banking,0.0
+ORD50269,2025-10-02,CUST1028,Customer 29,P001,Wireless Mouse,Electronics,Accessories,2396.0,585.28,5,South,Delhi,Debit Card,0.2
+ORD50270,2025-09-08,CUST1133,Customer 134,P008,Running Shoes,Fashion,Footwear,2374.05,515.87,1,North,West Bengal,UPI,0.05
+ORD50271,2025-01-30,CUST1116,Customer 117,P003,USB Cable,Electronics,Accessories,845.75,175.78,5,Central,West Bengal,Debit Card,0.15
+ORD50272,2025-10-24,CUST1005,Customer 6,P007,Ball Pen Set,Stationery,Writing,297.0,73.84,3,North,Uttar Pradesh,Cash,0.0
+ORD50273,2025-02-05,CUST1088,Customer 89,P012,Skin Care Kit,Beauty,Personal Care,1039.2,-23.92,1,West,Uttar Pradesh,Debit Card,0.2
+ORD50274,2025-07-15,CUST1104,Customer 105,P003,USB Cable,Electronics,Accessories,338.3,79.16,2,West,Gujarat,Cash,0.15
+ORD50275,2025-06-28,CUST1020,Customer 21,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,1154.82,6,North,Delhi,Net Banking,0.2
+ORD50276,2025-01-12,CUST1100,Customer 101,P009,Cotton T-Shirt,Fashion,Clothing,1328.1,244.09,2,East,West Bengal,net banking,0.05
+ORD50277,2025-06-27,CUST1108,Customer 109,P009,Cotton T-Shirt,Fashion,Clothing,2656.2,931.55,4,South,Tamil Nadu,Credit Card,0.05
+ORD50278,2025-01-09,CUST1028,Customer 29,P001,Wireless Mouse,Electronics,Accessories,3054.9,481.49,6,South,Karnataka,UPI,0.15
+ORD50279,2025-12-27,CUST1025,Customer 26,P010,Water Bottle,Home & Kitchen,Kitchen,296.65,48.37,1,North,Karnataka,UPI,0.15
+ORD50280,2025-01-29,CUST1102,Customer 103,P008,Running Shoes,Fashion,Footwear,3998.4,956.3,2,South,Tamil Nadu,Credit Card,0.2
+ORD50281,2025-06-14,CUST1147,Customer 148,P006,Notebook Pack,Stationery,Notebooks,596.0,30.85,5,South,Tamil Nadu,Credit Card,0.2
+ORD50282,2025-02-01,CUST1169,Customer 170,P009,Cotton T-Shirt,Fashion,Clothing,1188.3,305.97,2,Central,Delhi,Cash,0.15
+ORD50283,2025-12-10,CUST1142,Customer 143,P008,Running Shoes,Fashion,Footwear,2249.1,239.33,1,West,Rajasthan,Cash,0.1
+ORD50284,2025-10-03,CUST1104,Customer 105,P003,USB Cable,Electronics,Accessories,507.45,149.46,3,West,Karnataka,Credit Card,0.15
+ORD50285,2025-01-30,CUST1076,Customer 77,P014,Cookware Set,Home & Kitchen,Cookware,12534.3,2407.12,6,Central,Gujarat,Cash,0.05
+ORD50286,2025-04-15,CUST1142,Customer 143,P009,Cotton T-Shirt,Fashion,Clothing,1188.3,327.73,2,East,Maharashtra,Cash,0.15
+ORD50287,2025-07-13,CUST1094,Customer 95,P002,Bluetooth Headphones,Electronics,Audio,8545.25,3472.84,5,Central,Uttar Pradesh,UPI,0.05
+ORD50288,2025-04-17,CUST1048,Customer 49,P013,Toy Car,Toys,Vehicles,1996.0,477.56,5,East,Tamil Nadu,UPI,0.2
+ORD50289,2025-09-03,CUST1054,Customer 55,P015,Smart Watch,Electronics,Wearables,7998.0,1986.24,2,South,Karnataka,Cash,0.0
+ORD50290,2025-10-01,CUST1061,Customer 62,P009,Cotton T-Shirt,Fashion,Clothing,1887.3,518.42,3,East,Tamil Nadu,Debit Card,0.1
+ORD50291,2025-08-29,CUST1092,Customer 93,P009,Cotton T-Shirt,Fashion,Clothing,2376.6,764.36,4,East,Karnataka,Debit Card,0.15
+ORD50292,2025-03-16,CUST1080,Customer 81,P007,Ball Pen Set,Stationery,Writing,79.2,1.65,1,North,Tamil Nadu,Net Banking,0.2
+ORD50293,2025-04-11,CUST1149,Customer 150,P010,Water Bottle,Home & Kitchen,Kitchen,1779.9,461.3,6,East,Karnataka,Cash,0.15
+ORD50294,2025-12-17,CUST1145,Customer 146,P014,Cookware Set,Home & Kitchen,Cookware,3738.3,665.53,2,East,Tamil Nadu,Cash,0.15
+ORD50295,2025-06-30,CUST1164,Customer 165,P012,Skin Care Kit,Beauty,Personal Care,4416.6,1322.78,4,South,Delhi,Net Banking,0.15
+ORD50296,2025-02-08,CUST1125,Customer 126,P003,USB Cable,Electronics,Accessories,995.0,306.99,5,North,Uttar Pradesh,Cash,0.0
+ORD50297,2025-03-19,CUST1035,Customer 36,P014,Cookware Set,Home & Kitchen,Cookware,12534.3,5035.47,6,North,Karnataka,Net Banking,0.05
+ORD50298,2025-11-12,CUST1116,Customer 117,P006,Notebook Pack,Stationery,Notebooks,119.2,11.59,1,West,West Bengal,UPI,0.2
+ORD50299,2025-09-29,CUST1001,Customer 2,P009,Cotton T-Shirt,Fashion,Clothing,2970.75,1037.32,5,East,Tamil Nadu,UPI,0.15
+ORD50300,2025-04-02,CUST1128,Customer 129,P014,Cookware Set,Home & Kitchen,Cookware,11214.9,1086.32,6,North,Maharashtra,Net Banking,0.15
+ORD50301,2025-07-01,CUST1038,Customer 39,P004,Office Chair,Furniture,Chairs,8798.4,1186.21,2,East,Gujarat,UPI,0.2
+ORD50302,2025-12-23,CUST1095,Customer 96,P007,Ball Pen Set,Stationery,Writing,316.8,73.0,4,South,Tamil Nadu,UPI,0.2
+ORD50303,2025-07-14,CUST1167,Customer 168,P014,Cookware Set,Home & Kitchen,Cookware,13194.0,5604.22,6,West,West Bengal,UPI,0.0
+ORD50304,2025-08-11,CUST1163,Customer 164,P001,Wireless Mouse,Electronics,Accessories,3414.3,1357.36,6,East,Maharashtra,Net Banking,0.05
+ORD50305,2025-01-24,CUST1010,Customer 11,P004,Office Chair,Furniture,Chairs,8798.4,1337.52,2,North,Tamil Nadu,Net Banking,0.2
+ORD50306,2025-06-11,CUST1144,Customer 145,P011,LED Desk Lamp,Home & Kitchen,Lighting,854.05,134.16,1,North,Karnataka,Net Banking,0.05
+ORD50307,2025-06-03,CUST1036,Customer 37,P013,Toy Car,Toys,Vehicles,2544.9,147.32,6,South,Karnataka,Net Banking,0.15
+ORD50308,2025-03-13,CUST1099,Customer 100,P011,LED Desk Lamp,Home & Kitchen,Lighting,4045.5,1107.4,5,North,Rajasthan,UPI,0.1
+ORD50309,2025-11-11,CUST1025,Customer 26,P007,Ball Pen Set,Stationery,Writing,198.0,70.89,2,Central,Gujarat,Debit Card,0.0
+ORD50310,2025-07-02,CUST1007,Customer 8,P011,LED Desk Lamp,Home & Kitchen,Lighting,2292.45,451.85,3,Central,Gujarat,Cash,0.15
+ORD50311,2025-11-13,CUST1047,Customer 48,P011,LED Desk Lamp,Home & Kitchen,Lighting,3820.75,1244.5,5,East,Karnataka,UPI,0.15
+ORD50312,2025-11-21,CUST1021,Customer 22,P005,Study Table,Furniture,Tables,6798.3,862.56,2,South,Gujarat,Debit Card,0.15
+ORD50313,2025-08-16,CUST1092,Customer 93,P002,Bluetooth Headphones,Electronics,Audio,1799.0,351.53,1,East,Tamil Nadu,UPI,0.0
+ORD50314,2025-10-12,CUST1033,Customer 34,P002,Bluetooth Headphones,Electronics,Audio,3058.3,643.37,2,Central,Gujarat,UPI,0.15
+ORD50315,2025-11-03,CUST1006,Customer 7,P002,Bluetooth Headphones,Electronics,Audio,4317.6,1213.64,3,East,Gujarat,UPI,0.2
+ORD50316,2025-10-14,CUST1074,Customer 75,P007,Ball Pen Set,Stationery,Writing,396.0,100.7,4,South,Delhi,Cash,0.0
+ORD50317,2025-03-16,CUST1043,Customer 44,P003,USB Cable,Electronics,Accessories,537.3,165.69,3,North,Delhi,Cash,0.1
+ORD50318,2025-07-04,CUST1070,Customer 71,P007,Ball Pen Set,Stationery,Writing,252.45,26.34,3,East,Karnataka,Cash,0.15
+ORD50319,2025-06-05,CUST1152,Customer 153,P010,Water Bottle,Home & Kitchen,Kitchen,593.3,189.24,2,North,Gujarat,Debit Card,0.15
+ORD50320,2025-11-30,CUST1158,Customer 159,P007,Ball Pen Set,Stationery,Writing,252.45,62.26,3,Central,Delhi,Debit Card,0.15
+ORD50321,2025-04-01,CUST1082,Customer 83,P010,Water Bottle,Home & Kitchen,Kitchen,1989.3,566.78,6,West,Rajasthan,Debit Card,0.05
+ORD50322,2025-06-16,CUST1177,Customer 178,P011,LED Desk Lamp,Home & Kitchen,Lighting,2876.8,139.77,4,West,Tamil Nadu,Cash,0.2
+ORD50323,2025-10-07,CUST1093,Customer 94,P002,Bluetooth Headphones,Electronics,Audio,8545.25,2159.69,5,South,Uttar Pradesh,Cash,0.05
+ORD50324,2025-07-29,CUST1053,,P008,Running Shoes,Fashion,Footwear,7497.0,1715.91,3,West,Delhi,Debit Card,0.0
+ORD50325,2025-07-13,CUST1061,Customer 62,P005,Study Table,Furniture,Tables,22794.3,4964.03,6,North,West Bengal,Net Banking,0.05
+ORD50326,2025-12-21,CUST1122,Customer 123,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,158.05,4,West,Uttar Pradesh,Debit Card,0.2
+ORD50327,2025-02-13,CUST1179,Customer 180,P015,Smart Watch,Electronics,Wearables,15996.0,1553.44,5,North,Karnataka,Debit Card,0.2
+ORD50328,2025-11-27,CUST1042,Customer 43,P011,LED Desk Lamp,Home & Kitchen,Lighting,4495.0,1339.2,5,West,Rajasthan,Cash,0.0
+ORD50329,2025-09-23,CUST1027,Customer 28,P001,Wireless Mouse,Electronics,Accessories,539.1,173.75,1,Central,Karnataka,Cash,0.1
+ORD50330,2025-03-19,CUST1095,Customer 96,P007,Ball Pen Set,stationery,Writing,316.8,25.18,4,East,Uttar Pradesh,Cash,0.2
+ORD50331,2025-03-14,CUST1026,Customer 27,P005,Study Table,Furniture,Tables,15996.0,6696.91,4,East,Tamil Nadu,Debit Card,0.0
+ORD50332,2025-09-01,CUST1116,Customer 117,P013,Toy Car,Toys,Vehicles,798.4,119.37,2,North,West Bengal,Cash,0.2
+ORD50333,2025-02-28,CUST1081,Customer 82,P002,Bluetooth Headphones,Electronics,Audio,5397.0,1248.06,3,North,Rajasthan,UPI,0.0
+ORD50334,2025-10-10,CUST1173,Customer 174,P013,Toy Car,Toys,Vehicles,948.1,260.16,2,South,Rajasthan,Net Banking,0.05
+ORD50335,2025-04-06,CUST1109,Customer 110,P008,Running Shoes,Fashion,Footwear,4248.3,649.56,2,West,Gujarat,UPI,0.15
+ORD50336,2025-07-19,CUST1157,Customer 158,P015,Smart Watch,Electronics,Wearables,6798.3,1120.56,2,North,Karnataka,Credit Card,0.15
+ORD50337,2025-10-02,CUST1071,Customer 72,P013,Toy Car,Toys,Vehicles,2994.0,880.58,6,South,Rajasthan,Debit Card,0.0
+ORD50338,2025-09-08,CUST1050,Customer 51,P008,Running Shoes,Fashion,Footwear,2249.1,422.11,1,Central,Rajasthan,Net Banking,0.1
+ORD50339,2025-06-30,CUST1099,Customer 100,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,305.94,4,West,Delhi,Debit Card,0.2
+ORD50340,2025-05-03,CUST1157,Customer 158,P010,Water Bottle,Home & Kitchen,Kitchen,331.55,110.09,1,East,Maharashtra,Credit Card,0.05
+ORD50341,2025-11-02,CUST1095,Customer 96,P012,Skin Care Kit,Beauty,Personal Care,2078.4,377.01,2,South,Gujarat,Cash,0.2
+ORD50342,2025-11-27,CUST1047,Customer 48,P008,Running Shoes,Fashion,Footwear,11995.2,941.22,6,South,Delhi,Cash,0.2
+ORD50343,2025-11-14,CUST1073,Customer 74,P003,USB Cable,Electronics,Accessories,358.2,48.82,2,North,Rajasthan,UPI,0.1
+ORD50344,2025-09-16,CUST1124,Customer 125,P003,USB Cable,Electronics,Accessories,338.3,15.83,2,West,Gujarat,Cash,0.15
+ORD50345,2025-10-17,CUST1106,Customer 107,P012,Skin Care Kit,Beauty,Personal Care,4416.6,1324.16,4,North,Karnataka,Debit Card,0.15
+ORD50346,2025-08-23,CUST1008,Customer 9,P005,Study Table,Furniture,Tables,6398.4,1376.13,2,Central,West Bengal,Net Banking,0.2
+ORD50347,2025-10-06,CUST1130,Customer 131,P002,Bluetooth Headphones,Electronics,Audio,8995.0,3397.14,5,East,Uttar Pradesh,Cash,0.0
+ORD50348,2025-12-01,CUST1139,Customer 140,P004,Office Chair,Furniture,Chairs,21996.0,5527.22,4,South,Tamil Nadu,UPI,0.0
+ORD50349,2025-03-02,CUST1115,Customer 116,P005,Study Table,Furniture,Tables,11997.0,3976.42,3,South,Karnataka,Net Banking,0.0
+ORD50350,2025-03-26,CUST1176,Customer 177,P006,Notebook Pack,Stationery,Notebooks,715.2,70.76,6,Central,Delhi,Credit Card,0.2
+ORD50351,2025-05-24,CUST1052,Customer 53,P013,Toy Car,Toys,Vehicles,399.2,77.48,1,Central,Delhi,Debit Card,0.2
+ORD50352,2025-09-21,CUST1074,Customer 75,P005,Study Table,Furniture,Tables,17995.5,1856.59,5,North,Delhi,Cash,0.1
+ORD50353,2025-03-09,CUST1015,Customer 16,P005,Study Table,Furniture,Tables,22794.3,5053.49,6,South,Delhi,Debit Card,0.05
+ORD50354,2025-10-23,CUST1063,Customer 64,P013,Toy Car,Toys,Vehicles,2544.9,502.53,6,East,Gujarat,Cash,0.15
+ORD50355,2025-05-23,CUST1115,Customer 116,P002,Bluetooth Headphones,Electronics,Audio,10794.0,3683.24,6,East,West Bengal,Cash,0.0
+ORD50356,2025-08-23,CUST1083,Customer 84,P010,Water Bottle,Home & Kitchen,Kitchen,349.0,88.17,1,East,Maharashtra,Net Banking,0.0
+ORD50357,2025-06-15,CUST1101,Customer 102,P004,Office Chair,Furniture,Chairs,20896.2,5860.33,4,East,Rajasthan,Net Banking,0.05
+ORD50358,2025-12-16,CUST1147,Customer 148,P003,USB Cable,Electronics,Accessories,845.75,86.72,5,North,Uttar Pradesh,UPI,0.15
+ORD50359,2025-03-22,CUST1160,Customer 161,P013,Toy Car,Toys,Vehicles,1996.0,831.25,4,West,West Bengal,UPI,0.0
+ORD50360,2025-06-04,CUST1109,Customer 110,P004,Office Chair,Furniture,Chairs,31344.3,5339.09,6,South,Tamil Nadu,UPI,0.05
+ORD50361,2025-11-29,CUST1167,Customer 168,P006,Notebook Pack,Stationery,Notebooks,447.0,156.27,3,South,Uttar Pradesh,Cash,0.0
+ORD50362,2025-02-16,CUST1160,Customer 161,P005,Study Table,Furniture,Tables,22794.3,6816.88,6,North,Uttar Pradesh,Credit Card,0.05
+ORD50363,2025-12-15,CUST1122,Customer 123,P002,Bluetooth Headphones,Electronics,Audio,2878.4,679.76,2,West,Uttar Pradesh,UPI,0.2
+ORD50364,2025-09-02,CUST1178,Customer 179,P006,Notebook Pack,Stationery,Notebooks,126.65,16.78,1,North,Karnataka,cash,0.15
+ORD50365,2025-06-03,CUST1022,Customer 23,P012,Skin Care Kit,Beauty,Personal Care,1299.0,474.65,1,South,Gujarat,Credit Card,0.0
+ORD50366,2025-01-05,CUST1164,Customer 165,P011,LED Desk Lamp,Home & Kitchen,Lighting,1798.0,551.56,2,Central,Delhi,Cash,0.0
+ORD50367,2025-11-12,CUST1089,Customer 90,P012,Skin Care Kit,Beauty,Personal Care,2468.1,393.93,2,West,Karnataka,UPI,0.05
+ORD50368,2025-06-29,CUST1025,Customer 26,P003,USB Cable,Electronics,Accessories,159.2,10.53,1,West,Rajasthan,Credit Card,0.2
+ORD50369,2025-11-04,CUST1063,Customer 64,P005,Study Table,Furniture,Tables,23994.0,9189.58,6,Central,Tamil Nadu,UPI,0.0
+ORD50370,2025-09-18,CUST1168,Customer 169,P015,Smart Watch,Electronics,Wearables,11397.15,3121.71,3,South,Gujarat,Debit Card,0.05
+ORD50371,2025-05-04,CUST1165,Customer 166,P001,Wireless Mouse,Electronics,Accessories,1018.3,234.58,2,West,Maharashtra,Net Banking,0.15
+ORD50372,2025-10-19,CUST1003,Customer 4,P006,Notebook Pack,Stationery,Notebooks,424.65,132.11,3,West,Rajasthan,Net Banking,0.05
+ORD50373,2025-02-04,CUST1174,Customer 175,P003,USB Cable,Electronics,Accessories,796.0,354.61,4,North,Tamil Nadu,Credit Card,0.0
+ORD50374,2025-11-18,CUST1010,Customer 11,P015,Smart Watch,Electronics,Wearables,3399.15,652.7,1,Central,Gujarat,Cash,0.15
+ORD50375,2025-03-20,CUST1179,Customer 180,P007,Ball Pen Set,Stationery,Writing,79.2,10.38,1,East,Maharashtra,Debit Card,0.2
+ORD50376,2025-07-20,CUST1020,Customer 21,P009,Cotton T-Shirt,Fashion,Clothing,1328.1,356.73,2,Central,Maharashtra,Debit Card,0.05
+ORD50377,2025-02-14,CUST1178,Customer 179,P007,Ball Pen Set,Stationery,Writing,564.3,228.31,6,West,Maharashtra,Cash,0.05
+ORD50378,2025-12-03,CUST1156,Customer 157,P010,Water Bottle,Home & Kitchen,Kitchen,314.1,59.39,1,South,Maharashtra,UPI,0.1
+ORD50379,2025-06-27,CUST1035,Customer 36,P012,Skin Care Kit,Beauty,Personal Care,1234.05,345.49,1,Central,Tamil Nadu,Credit Card,0.05
+ORD50380,2025-03-02,CUST1095,Customer 96,P003,USB Cable,Electronics,Accessories,1074.6,181.62,6,North,Rajasthan,Cash,0.1
+ORD50381,2025-10-23,CUST1069,Customer 70,P009,Cotton T-Shirt,Fashion,Clothing,629.1,110.21,1,North,West Bengal,Cash,0.1
+ORD50382,2025-03-27,CUST1130,Customer 131,P006,Notebook Pack,Stationery,Notebooks,126.65,10.13,1,East,Delhi,Debit Card,0.15
+ORD50383,2025-09-18,CUST1026,Customer 27,P015,Smart Watch,Electronics,Wearables,19995.0,7764.67,5,North,Uttar Pradesh,UPI,0.0
+ORD50384,2025-03-18,CUST1062,Customer 63,P001,Wireless Mouse,Electronics,Accessories,2156.4,590.84,4,South,Uttar Pradesh,Net Banking,0.1
+ORD50385,2025-06-13,CUST1167,Customer 168,P007,Ball Pen Set,Stationery,Writing,178.2,56.03,2,East,Maharashtra,Net Banking,0.1
+ORD50386,2025-09-22,CUST1095,Customer 96,P002,Bluetooth Headphones,Electronics,Audio,8995.0,3612.19,5,North,Gujarat,UPI,0.0
+ORD50387,2025-10-11,CUST1119,Customer 120,P014,Cookware Set,Home & Kitchen,Cookware,5937.3,1725.96,3,West,Uttar Pradesh,Debit Card,0.1
+ORD50388,2025-05-05,CUST1051,Customer 52,P005,Study Table,Furniture,Tables,17995.5,3005.54,5,West,Rajasthan,Net Banking,0.1
+ORD50389,2025-05-06,CUST1126,Customer 127,P013,Toy Car,Toys,Vehicles,798.4,44.58,2,South,Uttar Pradesh,Cash,0.2
+ORD50390,2025-12-22,CUST1006,Customer 7,P004,Office Chair,Furniture,Chairs,24745.5,4902.24,5,North,Rajasthan,UPI,0.1
+ORD50391,2025-09-29,CUST1168,Customer 169,P007,Ball Pen Set,Stationery,Writing,534.6,191.23,6,South,Gujarat,Cash,0.1
+ORD50392,2025-04-29,CUST1015,Customer 16,P003,USB Cable,Electronics,Accessories,1074.6,387.91,6,Central,Gujarat,Debit Card,0.1
+ORD50393,2025-03-10,CUST1117,Customer 118,P012,Skin Care Kit,Beauty,Personal Care,1039.2,291.23,1,West,Maharashtra,Net Banking,0.2
+ORD50394,2025-05-14,CUST1145,Customer 146,P001,Wireless Mouse,Electronics,Accessories,2276.2,805.23,4,East,Gujarat,Debit Card,0.05
+ORD50395,2025-04-14,CUST1081,Customer 82,P008,Running Shoes,Fashion,Footwear,7122.15,2847.62,3,South,Maharashtra,Credit Card,0.05
+ORD50396,2025-03-03,CUST1027,Customer 28,P003,USB Cable,Electronics,Accessories,676.6,171.31,4,Central,Rajasthan,Credit Card,0.15
+ORD50397,2025-02-16,CUST1115,Customer 116,P005,Study Table,Furniture,Tables,14396.4,1916.8,4,South,Tamil Nadu,Net Banking,0.1
+ORD50398,2025-05-08,CUST1010,Customer 11,P004,Office Chair,Furniture,Chairs,15672.15,6192.52,3,East,Gujarat,Net Banking,0.05
+ORD50399,2025-03-31,CUST1012,Customer 13,P011,LED Desk Lamp,Home & Kitchen,Lighting,2427.3,346.77,3,North,Gujarat,Cash,0.1
+ORD50400,2025-02-22,CUST1142,Customer 143,P012,Skin Care Kit,Beauty,Personal Care,6170.25,2431.89,5,South,Maharashtra,upi,0.05
+ORD50401,2025-07-25,CUST1015,Customer 16,P014,Cookware Set,Home & Kitchen,Cookware,4178.1,1523.92,2,East,Maharashtra,Net Banking,0.05
+ORD50402,2025-04-12,CUST1150,Customer 151,P005,Study Table,Furniture,Tables,3999.0,722.88,1,West,Delhi,UPI,0.0
+ORD50403,2025-10-21,CUST1084,Customer 85,P002,Bluetooth Headphones,Electronics,Audio,1529.15,515.1,1,West,Gujarat,Cash,0.15
+ORD50404,2025-04-20,CUST1007,Customer 8,P007,Ball Pen Set,Stationery,Writing,504.9,150.49,6,South,Tamil Nadu,Debit Card,0.15
+ORD50405,2025-11-12,CUST1114,Customer 115,P015,Smart Watch,Electronics,Wearables,7998.0,2272.96,2,South,Tamil Nadu,Cash,0.0
+ORD50406,2025-05-24,CUST1105,Customer 106,P015,Smart Watch,Electronics,Wearables,16995.75,5669.3,5,West,Delhi,Cash,0.15
+ORD50407,2025-10-06,CUST1051,Customer 52,P011,LED Desk Lamp,Home & Kitchen,Lighting,4270.25,1032.48,5,North,Gujarat,Debit Card,0.05
+ORD50408,2025-09-15,CUST1122,Customer 123,P009,Cotton T-Shirt,Fashion,Clothing,2516.4,289.6,4,East,Gujarat,Debit Card,0.1
+ORD50409,2025-05-24,CUST1046,Customer 47,P001,Wireless Mouse,Electronics,Accessories,1437.6,342.98,3,North,West Bengal,Net Banking,0.2
+ORD50410,2025-02-21,CUST1091,Customer 92,P013,Toy Car,Toys,Vehicles,2370.25,341.88,5,South,Karnataka,Debit Card,0.05
+ORD50411,2025-04-23,CUST1136,Customer 137,P014,Cookware Set,Home & Kitchen,Cookware,13194.0,3215.46,6,,Gujarat,Debit Card,0.0
+ORD50412,2025-12-24,CUST1044,,P003,USB Cable,Electronics,Accessories,318.4,65.33,2,East,Uttar Pradesh,Debit Card,0.2
+ORD50413,2025-09-10,CUST1145,Customer 146,P010,Water Bottle,Home & Kitchen,Kitchen,558.4,-4.23,2,Central,Tamil Nadu,Credit Card,0.2
+ORD50414,2025-04-23,CUST1125,Customer 126,P001,Wireless Mouse,Electronics,Accessories,599.0,231.93,1,North,West Bengal,UPI,0.0
+ORD50415,2025-06-24,CUST1084,Customer 85,P015,Smart Watch,Electronics,Wearables,18995.25,3644.28,5,South,Rajasthan,UPI,0.05
+ORD50416,2025-09-27,CUST1005,Customer 6,P003,USB Cable,Electronics,Accessories,945.25,189.97,5,East,Maharashtra,Debit Card,0.05
+ORD50417,2025-06-15,CUST1169,Customer 170,P007,Ball Pen Set,Stationery,Writing,495.0,177.77,5,South,Delhi,Cash,0.0
+ORD50418,2025-10-15,CUST1163,Customer 164,P008,Running Shoes,Fashion,Footwear,13494.6,4542.66,6,Central,Rajasthan,Credit Card,0.1
+ORD50419,2025-12-19,CUST1170,Customer 171,P010,Water Bottle,Home & Kitchen,Kitchen,593.3,151.58,2,East,Delhi,Credit Card,0.15
+ORD50420,2025-10-18,CUST1000,Customer 1,P012,Skin Care Kit,Beauty,Personal Care,5520.75,456.57,5,North,Delhi,Net Banking,0.15
+ORD50421,2025-02-23,CUST1081,Customer 82,P015,Smart Watch,Electronics,Wearables,18995.25,4544.77,5,West,Delhi,Debit Card,0.05
+ORD50422,2025-02-15,CUST1019,Customer 20,P004,Office Chair,Furniture,Chairs,14847.3,5026.15,3,East,West Bengal,UPI,0.1
+ORD50423,2025-02-25,CUST1067,Customer 68,P004,Office Chair,Furniture,Chairs,10998.0,3908.36,2,North,Uttar Pradesh,Cash,0.0
+ORD50424,2025-09-10,CUST1112,Customer 113,P012,Skin Care Kit,Beauty,Personal Care,4936.2,837.44,4,West,Rajasthan,Net Banking,0.05
+ORD50425,2025-12-18,CUST1096,Customer 97,P002,Bluetooth Headphones,Electronics,Audio,5756.8,534.22,4,South,Delhi,Cash,0.2
+ORD50426,2025-05-14,CUST1018,Customer 19,P013,Toy Car,Toys,Vehicles,449.1,171.94,1,North,Maharashtra,Debit Card,0.1
+ORD50427,2025-10-08,CUST1043,Customer 44,P015,Smart Watch,Electronics,Wearables,15196.2,3237.01,4,North,Rajasthan,Net Banking,0.05
+ORD50428,2025-12-01,CUST1157,Customer 158,P015,Smart Watch,Electronics,Wearables,15996.0,5335.35,4,South,Gujarat,Credit Card,0.0
+ORD50429,2025-07-29,CUST1013,Customer 14,P002,Bluetooth Headphones,Electronics,Audio,5127.15,738.92,3,Central,Tamil Nadu,Debit Card,0.05
+ORD50430,2025-10-09,CUST1076,Customer 77,P004,Office Chair,Furniture,Chairs,5499.0,1891.2,1,West,Delhi,UPI,0.0
+ORD50431,2025-12-05,CUST1092,Customer 93,P001,Wireless Mouse,Electronics,Accessories,2396.0,887.65,4,Central,West Bengal,Credit Card,0.0
+ORD50432,2025-02-11,CUST1024,Customer 25,P001,Wireless Mouse,Electronics,Accessories,1138.1,272.77,2,West,Maharashtra,Debit Card,0.05
+ORD50433,2025-10-06,CUST1101,Customer 102,P008,Running Shoes,Fashion,Footwear,8996.4,3252.63,4,West,Delhi,Debit Card,0.1
+ORD50434,2025-08-14,CUST1097,Customer 98,P006,Notebook Pack,Stationery,Notebooks,253.3,85.81,2,West,Tamil Nadu,Credit Card,0.15
+ORD50435,2025-12-08,CUST1068,Customer 69,P010,Water Bottle,Home & Kitchen,Kitchen,331.55,68.72,1,North,Maharashtra,Debit Card,0.05
+ORD50436,2025-07-18,CUST1138,Customer 139,P007,Ball Pen Set,Stationery,Writing,470.25,124.01,5,Central,Gujarat,Net Banking,0.05
+ORD50437,2025-09-01,CUST1175,Customer 176,P014,Cookware Set,Home & Kitchen,Cookware,7036.8,105.14,4,East,Maharashtra,Cash,0.2
+ORD50438,2025-12-13,CUST1008,Customer 9,P009,Cotton T-Shirt,Fashion,Clothing,2796.0,118.41,5,Central,Delhi,UPI,0.2
+ORD50439,2025-03-06,CUST1114,Customer 115,P003,USB Cable,Electronics,Accessories,378.1,72.32,2,North,Gujarat,UPI,0.05
+ORD50440,2025-05-13,CUST1174,,P007,Ball Pen Set,Stationery,Writing,188.1,34.61,2,East,Maharashtra,UPI,0.05
+ORD50441,2025-05-22,CUST1099,Customer 100,P009,Cotton T-Shirt,Fashion,Clothing,2236.8,452.8,4,Central,West Bengal,UPI,0.2
+ORD50442,2025-02-27,CUST1179,Customer 180,P010,Water Bottle,Home & Kitchen,Kitchen,1396.0,67.96,5,West,Delhi,Credit Card,0.2
+ORD50443,2025-10-16,CUST1145,Customer 146,P010,Water Bottle,Home & Kitchen,Kitchen,1745.0,349.47,5,North,Tamil Nadu,Net Banking,0.0
+ORD50444,2025-09-06,CUST1088,Customer 89,P015,Smart Watch,Electronics,Wearables,14396.4,3944.27,4,Central,West Bengal,UPI,0.1
+ORD50445,2025-12-15,CUST1044,Customer 45,P005,Study Table,Furniture,Tables,15196.2,3728.25,4,West,Uttar Pradesh,Cash,0.05
+ORD50446,2025-05-18,CUST1084,Customer 85,P012,Skin Care Kit,Beauty,Personal Care,2598.0,645.99,2,East,Uttar Pradesh,Debit Card,0.0
+ORD50447,2025-12-17,CUST1077,Customer 78,P005,Study Table,Furniture,Tables,10197.45,819.11,3,North,Karnataka,Credit Card,0.15
+ORD50448,2025-08-02,CUST1076,Customer 77,P012,Skin Care Kit,Beauty,Personal Care,4676.4,1440.63,4,Central,Maharashtra,Credit Card,0.1
+ORD50449,2025-07-11,CUST1113,Customer 114,P004,Office Chair,Furniture,Chairs,18696.6,2088.23,4,North,Delhi,UPI,0.15
+ORD50450,2025-09-26,CUST1079,Customer 80,P012,Skin Care Kit,Beauty,Personal Care,5520.75,1710.62,5,Central,Uttar Pradesh,Credit Card,0.15
+ORD50451,22/08/2025,CUST1049,Customer 50,P015,Smart Watch,Electronics,Wearables,7998.0,3060.34,2,North,Rajasthan,Credit Card,0.0
+ORD50452,2025-03-05,CUST1070,Customer 71,P006,Notebook Pack,Stationery,Notebooks,476.8,85.12,4,North,Karnataka,Debit Card,0.2
+ORD50453,2025-08-31,CUST1125,Customer 126,P010,Water Bottle,Home & Kitchen,Kitchen,1326.2,196.36,4,Central,Rajasthan,Debit Card,0.05
+ORD50454,2025-07-17,CUST1041,Customer 42,P014,Cookware Set,Home & Kitchen,Cookware,6597.0,2460.89,3,North,Delhi,Net Banking,0.0
+ORD50455,2025-05-18,CUST1054,Customer 55,P014,Cookware Set,Home & Kitchen,Cookware,4178.1,954.46,2,West,Uttar Pradesh,UPI,0.05
+ORD50456,2025-01-05,CUST1121,Customer 122,P015,Smart Watch,Electronics,Wearables,7598.1,1901.06,2,South,Tamil Nadu,Net Banking,0.05
+ORD50457,2025-07-12,CUST1078,Customer 79,P012,Skin Care Kit,Beauty,Personal Care,7014.6,1836.05,6,East,West Bengal,Debit Card,0.1
+ORD50458,2025-07-23,CUST1055,Customer 56,P008,Running Shoes,Fashion,Footwear,5997.6,205.69,3,Central,Maharashtra,UPI,0.2
+ORD50459,2025-11-08,CUST1130,Customer 131,P011,LED Desk Lamp,Home & Kitchen,Lighting,2157.6,202.86,3,East,Tamil Nadu,UPI,0.2
+ORD50460,2025-05-22,CUST1123,Customer 124,P002,Bluetooth Headphones,Electronics,Audio,4857.3,955.48,3,East,Tamil Nadu,Credit Card,0.1
+ORD50461,2025-11-04,CUST1038,Customer 39,P009,Cotton T-Shirt,Fashion,Clothing,1398.0,325.08,2,West,Rajasthan,Credit Card,0.0
+ORD50462,2025-08-03,CUST1006,Customer 7,P011,LED Desk Lamp,Home & Kitchen,Lighting,3236.4,1006.72,4,West,Gujarat,UPI,0.1
+ORD50463,2025-04-24,CUST1149,Customer 150,P012,Skin Care Kit,Beauty,Personal Care,6170.25,1996.21,5,Central,West Bengal,Debit Card,0.05
+ORD50464,2025-02-19,CUST1129,Customer 130,P005,Study Table,Furniture,Tables,6398.4,1608.34,2,West,Delhi,Debit Card,0.2
+ORD50465,2025-04-24,CUST1143,Customer 144,P013,Toy Car,Toys,Vehicles,898.2,172.96,2,East,Karnataka,Debit Card,0.1
+ORD50466,2025-05-31,CUST1107,Customer 108,P013,Toy Car,Toys,Vehicles,1347.3,418.63,3,West,Maharashtra,Cash,0.1
+ORD50467,2025-11-14,CUST1013,Customer 14,P014,Cookware Set,Home & Kitchen,Cookware,10555.2,1231.2,6,North,West Bengal,Credit Card,0.2
+ORD50468,2025-07-31,CUST1128,Customer 129,P002,Bluetooth Headphones,Electronics,Audio,9174.9,1694.05,6,North,Delhi,Credit Card,0.15
+ORD50469,2025-08-23,CUST1051,Customer 52,P006,Notebook Pack,Stationery,Notebooks,476.8,5.32,4,South,Rajasthan,Credit Card,0.2
+ORD50470,2025-01-30,CUST1020,Customer 21,P008,Running Shoes,Fashion,Footwear,7122.15,2364.39,3,North,West Bengal,Debit Card,0.05
+ORD50471,2025-09-08,CUST1053,Customer 54,P013,Toy Car,Toys,Vehicles,798.4,43.5,2,North,Delhi,Net Banking,0.2
+ORD50472,2025-09-02,CUST1111,Customer 112,P011,LED Desk Lamp,Home & Kitchen,Lighting,3056.6,662.25,4,West,Uttar Pradesh,UPI,0.15
+ORD50473,2025-06-14,CUST1136,Customer 137,P004,Office Chair,Furniture,Chairs,29694.6,3084.33,6,Central,Karnataka,UPI,0.1
+ORD50474,2025-06-26,CUST1173,Customer 174,P001,Wireless Mouse,Electronics,Accessories,3414.3,1218.04,6,East,Delhi,UPI,0.05
+ORD50475,2025-01-24,CUST1098,Customer 99,P009,Cotton T-Shirt,Fashion,Clothing,3145.5,1065.64,5,East,Tamil Nadu,Cash,0.1
+ORD50476,2025-12-18,CUST1133,Customer 134,P010,Water Bottle,Home & Kitchen,Kitchen,1570.5,406.43,5,South,Rajasthan,Cash,0.1
+ORD50477,2025-07-26,CUST1091,Customer 92,P013,Toy Car,Toys,Vehicles,948.1,143.73,2,North,Karnataka,Credit Card,0.05
+ORD50478,2025-03-28,CUST1033,Customer 34,P004,Office Chair,Furniture,Chairs,32994.0,9594.09,6,North,Rajasthan,UPI,0.0
+ORD50479,2025-11-16,CUST1096,Customer 97,P015,Smart Watch,Electronics,Wearables,21594.6,3401.45,6,North,Uttar Pradesh,UPI,0.1
+ORD50480,2025-08-02,CUST1167,Customer 168,P014,Cookware Set,Home & Kitchen,Cookware,2199.0,580.02,1,West,Gujarat,UPI,0.0
+ORD50481,2025-12-18,CUST1140,Customer 141,P005,Study Table,Furniture,Tables,15196.2,5510.88,4,North,Tamil Nadu,Cash,0.05
+ORD50482,2025-11-07,CUST1169,Customer 170,P002,Bluetooth Headphones,Electronics,Audio,8635.2,1911.68,6,South,Gujarat,UPI,0.2
+ORD50483,2025-02-24,CUST1130,Customer 131,P012,Skin Care Kit,Beauty,Personal Care,6495.0,2426.98,5,West,Karnataka,Net Banking,0.0
+ORD50484,2025-07-03,CUST1051,Customer 52,P013,Toy Car,Toys,Vehicles,1197.6,-19.08,3,West,Tamil Nadu,Credit Card,0.2
+ORD50485,2025-09-04,CUST1010,Customer 11,P009,Cotton T-Shirt,Fashion,Clothing,2656.2,598.86,4,East,Karnataka,UPI,0.05
+ORD50486,2025-12-09,CUST1003,Customer 4,P011,LED Desk Lamp,Home & Kitchen,Lighting,899.0,201.81,1,West,Delhi,UPI,0.0
+ORD50487,2025-11-26,CUST1130,Customer 131,P002,Bluetooth Headphones,Electronics,Audio,10794.0,2220.43,6,South,West Bengal,Debit Card,0.0
+ORD50488,2025-01-21,CUST1067,Customer 68,P008,Running Shoes,Fashion,Footwear,2499.0,575.87,1,East,Rajasthan,Debit Card,0.0
+ORD50489,2025-01-24,CUST1109,Customer 110,P012,Skin Care Kit,Beauty,Personal Care,1299.0,285.99,1,North,Delhi,Credit Card,0.0
+ORD50490,2025-02-17,CUST1084,Customer 85,P006,Notebook Pack,Stationery,Notebooks,476.8,105.82,4,East,Rajasthan,Credit Card,0.2
+ORD50491,2025-07-17,CUST1029,Customer 30,P007,Ball Pen Set,Stationery,Writing,336.6,89.74,4,West,Gujarat,Credit Card,0.15
+ORD50492,2025-03-23,CUST1028,Customer 29,P003,USB Cable,Electronics,Accessories,1194.0,220.86,6,North,Gujarat,Net Banking,0.0
+ORD50493,2025-07-14,CUST1123,Customer 124,P013,Toy Car,Toys,Vehicles,2120.75,626.39,5,East,Uttar Pradesh,Credit Card,0.15
+ORD50494,2025-08-14,CUST1123,Customer 124,P015,Smart Watch,Electronics,Wearables,15996.0,3364.75,4,North,Maharashtra,Debit Card,0.0
+ORD50495,2025-10-23,CUST1167,Customer 168,P006,Notebook Pack,Stationery,Notebooks,119.2,6.37,1,Central,Karnataka,Debit Card,0.2
+ORD50496,2025-12-05,CUST1132,Customer 133,P009,Cotton T-Shirt,Fashion,Clothing,3355.2,940.65,6,South,West Bengal,Debit Card,0.2
+ORD50497,2025-10-13,CUST1169,Customer 170,P011,LED Desk Lamp,Home & Kitchen,Lighting,4584.9,1401.7,6,Central,Uttar Pradesh,UPI,0.15
+ORD50498,2025-09-11,CUST1164,Customer 165,P015,Smart Watch,Electronics,Wearables,6398.4,166.45,2,South,Maharashtra,Cash,0.2
+ORD50499,2025-04-25,CUST1082,Customer 83,P004,Office Chair,Furniture,Chairs,14847.3,5549.68,3,Central,Gujarat,Cash,0.1
+ORD50500,2025-08-18,CUST1060,Customer 61,P002,Bluetooth Headphones,Electronics,Audio,6116.6,602.01,4,North,West Bengal,Cash,0.15
+ORD50501,2025-07-31,CUST1080,Customer 81,P002,Bluetooth Headphones,Electronics,Audio,7196.0,3038.77,4,North,Uttar Pradesh,UPI,0.0
+ORD50502,2025-10-15,CUST1154,Customer 155,P010,Water Bottle,Home & Kitchen,Kitchen,1884.6,229.65,6,South,West Bengal,Debit Card,0.1
+ORD50503,2025-06-19,CUST1093,Customer 94,P014,Cookware Set,Home & Kitchen,Cookware,2089.05,378.3,1,Central,West Bengal,Debit Card,0.05
+ORD50504,2025-07-01,CUST1115,Customer 116,P002,Bluetooth Headphones,Electronics,Audio,1709.05,718.53,1,East,Rajasthan,UPI,0.05
+ORD50505,2025-07-29,CUST1011,Customer 12,P015,Smart Watch,Electronics,Wearables,6798.3,2096.11,2,North,Tamil Nadu,Net Banking,0.15
+ORD50506,2025-04-08,CUST1050,Customer 51,P004,Office Chair,Furniture,Chairs,4674.15,1329.61,1,East,Maharashtra,Cash,0.15
+ORD50507,2025-08-19,CUST1011,Customer 12,P015,Smart Watch,Electronics,Wearables,19195.2,5200.24,6,West,Delhi,Cash,0.2
+ORD50508,2025-08-10,CUST1001,Customer 2,P009,Cotton T-Shirt,Fashion,Clothing,4194.0,1260.84,6,Central,West Bengal,Net Banking,0.0
+ORD50509,2025-03-07,CUST1045,Customer 46,P012,Skin Care Kit,Beauty,Personal Care,6170.25,1316.97,5,North,Gujarat,Net Banking,0.05
+ORD50510,2025-08-03,CUST1155,Customer 156,P015,Smart Watch,Electronics,Wearables,9597.6,144.26,3,Central,Karnataka,Debit Card,0.2
+ORD50511,2025-03-12,CUST1101,Customer 102,P006,Notebook Pack,Stationery,Notebooks,379.95,36.97,3,West,Tamil Nadu,Net Banking,0.15
+ORD50512,2025-04-13,CUST1080,Customer 81,P012,Skin Care Kit,Beauty,Personal Care,6235.2,617.3,6,South,Tamil Nadu,Debit Card,0.2
+ORD50513,2025-12-22,CUST1172,Customer 173,P003,USB Cable,Electronics,Accessories,1134.3,315.15,6,East,Maharashtra,Debit Card,0.05
+ORD50514,2025-12-30,CUST1143,Customer 144,P008,Running Shoes,Fashion,Footwear,9996.0,-56.5,5,West,Tamil Nadu,Cash,0.2
+ORD50515,2025-01-28,CUST1003,Customer 4,P009,Cotton T-Shirt,Fashion,Clothing,699.0,242.67,1,North,Karnataka,Debit Card,0.0
+ORD50516,2025-02-01,CUST1041,Customer 42,P005,Study Table,Furniture,Tables,21594.6,7449.28,6,East,Karnataka,Net Banking,0.1
+ORD50517,2025-12-12,CUST1008,Customer 9,P006,Notebook Pack,Stationery,Notebooks,596.0,169.06,4,Central,Karnataka,Net Banking,0.0
+ORD50518,2025-01-25,CUST1099,Customer 100,P004,Office Chair,Furniture,Chairs,24745.5,4479.14,5,West,Gujarat,Cash,0.1
+ORD50519,2025-05-09,CUST1175,Customer 176,P006,Notebook Pack,Stationery,Notebooks,745.0,332.64,5,South,West Bengal,Credit Card,0.0
+ORD50520,2025-10-07,CUST1162,Customer 163,P012,Skin Care Kit,Beauty,Personal Care,7014.6,1138.87,6,Central,Karnataka,Credit Card,0.1
+ORD50521,2025-03-30,CUST1075,Customer 76,P008,Running Shoes,Fashion,Footwear,4998.0,1996.78,2,Central,Maharashtra,Cash,0.0
+ORD50522,2025-03-24,CUST1010,Customer 11,P007,Ball Pen Set,Stationery,Writing,237.6,53.06,3,Central,Tamil Nadu,UPI,0.2
+ORD50523,2025-06-15,CUST1084,Customer 85,P008,Running Shoes,Fashion,Footwear,14244.3,5835.91,6,Central,Uttar Pradesh,Net Banking,0.05
+ORD50524,2025-02-07,CUST1169,Customer 170,P005,Study Table,Furniture,Tables,12796.8,1622.9,4,East,Karnataka,Credit Card,0.2
+ORD50525,2025-10-02,CUST1133,Customer 134,P002,Bluetooth Headphones,Electronics,Audio,8545.25,2587.85,5,West,Maharashtra,Debit Card,0.05
+ORD50526,2025-05-31,CUST1056,Customer 57,P015,Smart Watch,Electronics,Wearables,7198.2,2084.38,2,South,West Bengal,Net Banking,0.1
+ORD50527,2025-11-25,CUST1166,Customer 167,P001,Wireless Mouse,Electronics,Accessories,539.1,137.57,1,Central,Karnataka,UPI,0.1
+ORD50528,2025-02-28,CUST1174,Customer 175,P015,Smart Watch,Electronics,Wearables,10197.45,632.22,3,West,Tamil Nadu,Net Banking,0.15
+ORD50529,2025-09-18,CUST1072,Customer 73,P001,Wireless Mouse,Electronics,Accessories,2695.5,632.35,5,West,West Bengal,UPI,0.1
+ORD50530,2025-02-12,CUST1075,Customer 76,P015,Smart Watch,Electronics,Wearables,22794.3,7522.49,6,North,Delhi,Net Banking,0.05
+ORD50531,2025-11-19,CUST1136,Customer 137,P001,Wireless Mouse,Electronics,Accessories,3594.0,1412.76,6,South,Gujarat,UPI,0.0
+ORD50532,2025-02-06,CUST1052,Customer 53,P009,Cotton T-Shirt,Fashion,Clothing,3564.9,526.05,6,South,Uttar Pradesh,Cash,0.15
+ORD50533,2025-05-09,CUST1084,Customer 85,P001,Wireless Mouse,Electronics,Accessories,599.0,260.77,1,Central,Maharashtra,Net Banking,0.0
+ORD50534,2025-11-19,CUST1058,Customer 59,P015,Smart Watch,Electronics,Wearables,10197.45,2342.19,3,West,Gujarat,Debit Card,0.15
+ORD50535,2025-11-25,CUST1004,Customer 5,P007,Ball Pen Set,Stationery,Writing,594.0,181.52,6,Central,Maharashtra,Net Banking,0.0
+ORD50536,2025-02-24,CUST1011,Customer 12,P012,Skin Care Kit,Beauty,Personal Care,1169.1,129.16,1,East,Tamil Nadu,Net Banking,0.1
+ORD50537,2025-12-05,CUST1022,Customer 23,P005,Study Table,Furniture,Tables,13596.6,3092.34,4,North,West Bengal,Credit Card,0.15
+ORD50538,2025-10-07,CUST1136,Customer 137,P004,Office Chair,Furniture,Chairs,9348.3,933.42,2,East,Delhi,Debit Card,0.15
+ORD50539,2025-01-06,CUST1173,Customer 174,P015,Smart Watch,Electronics,Wearables,21594.6,2195.55,6,Central,Delhi,UPI,0.1
+ORD50540,2025-10-08,CUST1010,Customer 11,P001,Wireless Mouse,Electronics,Accessories,2396.0,430.08,5,North,Tamil Nadu,Credit Card,0.2
+ORD50541,2025-04-05,CUST1088,Customer 89,P004,Office Chair,Furniture,Chairs,17596.8,4652.97,4,South,Tamil Nadu,Credit Card,0.2
+ORD50542,2025-10-09,CUST1029,Customer 30,P003,USB Cable,Electronics,Accessories,955.2,23.75,6,West,Maharashtra,Debit Card,0.2
+ORD50543,2025-10-25,CUST1171,Customer 172,P002,Bluetooth Headphones,Electronics,Audio,5397.0,2140.98,3,West,Rajasthan,Debit Card,0.0
+ORD50544,2025-11-14,CUST1032,Customer 33,P011,LED Desk Lamp,Home & Kitchen,Lighting,5124.3,2011.9,6,North,Karnataka,Debit Card,0.05
+ORD50545,2025-12-22,CUST1124,Customer 125,P008,Running Shoes,Fashion,Footwear,5997.6,539.45,3,Central,Delhi,Net Banking,0.2
+ORD50546,2025-06-10,CUST1145,Customer 146,P006,Notebook Pack,Stationery,Notebooks,379.95,113.75,3,South,Karnataka,Cash,0.15
+ORD50547,2025-06-19,CUST1070,Customer 71,P014,Cookware Set,Home & Kitchen,Cookware,6267.15,1428.34,3,West,West Bengal,Cash,0.05
+ORD50548,2025-03-31,CUST1091,Customer 92,P013,Toy Car,Toys,Vehicles,1272.45,226.12,3,Central,Maharashtra,Debit Card,0.15
+ORD50549,2025-11-17,CUST1035,Customer 36,P015,Smart Watch,Electronics,Wearables,18995.25,6576.89,5,North,Maharashtra,UPI,0.05
+ORD50550,2025-10-30,CUST1129,Customer 130,P011,LED Desk Lamp,Home & Kitchen,Lighting,719.2,84.23,1,South,Uttar Pradesh,Net Banking,0.2
+ORD50551,2025-03-18,CUST1066,Customer 67,P009,Cotton T-Shirt,Fashion,Clothing,2970.75,431.44,5,East,Gujarat,Credit Card,0.15
+ORD50552,2025-09-19,CUST1150,Customer 151,P012,Skin Care Kit,Beauty,Personal Care,3702.15,1069.85,3,North,Gujarat,Debit Card,0.05
+ORD50553,2025-11-11,CUST1128,Customer 129,P001,Wireless Mouse,Electronics,Accessories,3414.3,614.74,6,South,Delhi,Cash,0.05
+ORD50554,2025-03-16,CUST1040,Customer 41,P003,USB Cable,Electronics,Accessories,796.0,71.6,5,West,Rajasthan,UPI,0.2
+ORD50555,2025-07-09,CUST1056,Customer 57,P013,Toy Car,Toys,Vehicles,1896.2,764.52,4,South,Uttar Pradesh,Credit Card,0.05
+ORD50556,2025-08-21,CUST1132,Customer 133,P015,Smart Watch,Electronics,Wearables,10197.45,2077.74,3,North,Uttar Pradesh,Debit Card,0.15
+ORD50557,2025-05-15,CUST1026,Customer 27,P012,Skin Care Kit,Beauty,Personal Care,5845.5,809.18,5,Central,Delhi,Cash,0.1
+ORD50558,2025-02-09,CUST1167,Customer 168,P007,Ball Pen Set,Stationery,Writing,237.6,21.86,3,Central,Tamil Nadu,Cash,0.2
+ORD50559,2025-06-26,CUST1057,Customer 58,P009,Cotton T-Shirt,Fashion,Clothing,2516.4,361.65,4,West,West Bengal,Net Banking,0.1
+ORD50560,2025-02-09,CUST1001,Customer 2,P009,Cotton T-Shirt,Fashion,Clothing,1188.3,356.89,2,Central,Tamil Nadu,Credit Card,0.15
+ORD50561,2025-03-02,CUST1038,Customer 39,P003,USB Cable,Electronics,Accessories,358.2,74.61,2,South,Gujarat,Debit Card,0.1
+ORD50562,2025-10-30,CUST1029,Customer 30,P008,Running Shoes,Fashion,Footwear,12744.9,2558.94,6,South,Gujarat,UPI,0.15
+ORD50563,2025-03-10,CUST1062,Customer 63,P001,Wireless Mouse,Electronics,Accessories,958.4,107.9,2,Central,Uttar Pradesh,Net Banking,0.2
+ORD50564,2025-09-22,CUST1037,Customer 38,P001,Wireless Mouse,Electronics,Accessories,1078.2,120.93,2,West,Uttar Pradesh,Debit Card,0.1
+ORD50565,2025-09-04,CUST1021,Customer 22,P004,Office Chair,Furniture,Chairs,17596.8,-397.02,4,South,Karnataka,Cash,0.2
+ORD50566,2025-09-19,CUST1153,Customer 154,P003,USB Cable,Electronics,Accessories,945.25,230.57,5,East,Delhi,Debit Card,0.05
+ORD50567,2025-07-17,CUST1116,Customer 117,P010,Water Bottle,Home & Kitchen,Kitchen,1745.0,676.97,5,South,Maharashtra,UPI,0.0
+ORD50568,2025-11-07,CUST1051,Customer 52,P009,Cotton T-Shirt,Fashion,Clothing,2970.75,268.56,5,North,Delhi,Cash,0.15
+ORD50569,2025-03-02,CUST1157,Customer 158,P010,Water Bottle,Home & Kitchen,Kitchen,279.2,39.82,1,North,West Bengal,Credit Card,0.2
+ORD50570,2025-07-09,CUST1154,Customer 155,P009,Cotton T-Shirt,Fashion,Clothing,594.15,111.17,1,North,Gujarat,Credit Card,0.15
+ORD50571,2025-12-23,CUST1123,Customer 124,P013,Toy Car,Toys,Vehicles,1796.4,381.15,4,Central,Maharashtra,Cash,0.1
+ORD50572,2025-02-12,CUST1034,Customer 35,P005,Study Table,Furniture,Tables,15196.2,2467.81,4,East,Gujarat,Debit Card,0.05
+ORD50573,2025-03-02,CUST1048,Customer 49,P001,Wireless Mouse,Electronics,Accessories,3594.0,1056.43,6,Central,Uttar Pradesh,Cash,0.0
+ORD50574,2025-02-24,CUST1167,Customer 168,P004,Office Chair,Furniture,Chairs,29694.6,7905.75,6,South,Gujarat,Net Banking,0.1
+ORD50575,2025-11-10,CUST1064,Customer 65,P005,Study Table,Furniture,Tables,16995.75,2950.04,5,East,Gujarat,Credit Card,0.15
+ORD50576,2025-10-14,CUST1105,Customer 106,P009,Cotton T-Shirt,Fashion,Clothing,2970.75,879.85,5,Central,West Bengal,Debit Card,0.15
+ORD50577,2025-12-04,CUST1078,Customer 79,P010,Water Bottle,Home & Kitchen,Kitchen,889.95,106.1,3,North,Karnataka,Cash,0.15
+ORD50578,2025-06-23,CUST1179,Customer 180,P003,USB Cable,Electronics,Accessories,189.05,52.29,1,Central,Uttar Pradesh,Credit Card,0.05
+ORD50579,2025-08-30,CUST1099,Customer 100,P011,LED Desk Lamp,Home & Kitchen,Lighting,899.0,204.72,1,Central,Gujarat,UPI,0.0
+ORD50580,2025-01-20,CUST1016,Customer 17,P005,Study Table,Furniture,Tables,7198.2,2626.46,2,West,Gujarat,Net Banking,0.1
+ORD50581,2025-03-31,CUST1167,Customer 168,P009,Cotton T-Shirt,Fashion,Clothing,1677.6,491.72,3,West,West Bengal,UPI,0.2
+ORD50582,2025-01-18,CUST1051,Customer 52,P014,Cookware Set,Home & Kitchen,Cookware,10555.2,2279.64,6,Central,Karnataka,Net Banking,0.2
+ORD50583,2025-01-01,CUST1043,Customer 44,P011,LED Desk Lamp,Home & Kitchen,Lighting,809.1,256.58,1,South,Maharashtra,Debit Card,0.1
+ORD50584,2025-04-13,CUST1102,Customer 103,P006,Notebook Pack,Stationery,Notebooks,759.9,170.33,6,Central,Uttar Pradesh,upi,0.15
+ORD50585,2025-06-28,CUST1023,Customer 24,P009,Cotton T-Shirt,Fashion,Clothing,1677.6,6.18,3,East,Tamil Nadu,Credit Card,0.2
+ORD50586,2025-05-14,CUST1155,Customer 156,P004,Office Chair,Furniture,Chairs,18696.6,3184.47,4,South,Gujarat,Net Banking,0.15
+ORD50587,2025-03-01,CUST1027,Customer 28,P009,Cotton T-Shirt,Fashion,Clothing,559.2,119.22,1,Central,Tamil Nadu,Net Banking,0.2
+ORD50588,2025-10-16,CUST1147,Customer 148,P005,Study Table,Furniture,Tables,20394.9,939.73,6,West,Karnataka,Debit Card,0.15
+ORD50589,2025-09-04,CUST1117,Customer 118,P011,LED Desk Lamp,Home & Kitchen,Lighting,2876.8,62.04,4,North,Tamil Nadu,UPI,0.2
+ORD50590,2025-07-31,CUST1097,Customer 98,P011,LED Desk Lamp,Home & Kitchen,Lighting,1708.1,330.75,2,East,Uttar Pradesh,debit card,0.05
+ORD50591,2025-06-25,CUST1063,Customer 64,P005,Study Table,Furniture,Tables,3399.15,472.29,1,North,Delhi,Cash,0.15
+ORD50592,2025-12-16,CUST1080,Customer 81,P006,Notebook Pack,Stationery,Notebooks,238.4,52.85,2,South,West Bengal,Credit Card,0.2
+ORD50593,2025-04-14,CUST1060,Customer 61,P012,Skin Care Kit,Beauty,Personal Care,2338.2,764.25,2,South,Rajasthan,Credit Card,0.1
+ORD50594,2025-10-05,CUST1027,Customer 28,P002,Bluetooth Headphones,Electronics,Audio,1529.15,241.55,1,North,West Bengal,Debit Card,0.15
+ORD50595,2025-09-09,CUST1158,Customer 159,P006,Notebook Pack,Stationery,Notebooks,476.8,9.2,4,South,Tamil Nadu,Cash,0.2
+ORD50596,2025-08-05,CUST1056,Customer 57,P013,Toy Car,Toys,Vehicles,2370.25,961.52,5,,Uttar Pradesh,Net Banking,0.05
+ORD50597,2025-03-03,CUST1088,Customer 89,P007,Ball Pen Set,Stationery,Writing,564.3,164.27,6,Central,West Bengal,Debit Card,0.05
+ORD50598,2025-02-21,CUST1176,Customer 177,P001,Wireless Mouse,Electronics,Accessories,569.05,178.24,1,East,Rajasthan,Net Banking,0.05
+ORD50599,2025-08-30,CUST1066,Customer 67,P003,USB Cable,Electronics,Accessories,895.5,284.54,5,Central,Rajasthan,Debit Card,0.1
+ORD50600,2025-07-10,CUST1047,Customer 48,P008,Running Shoes,Fashion,Footwear,9496.2,2867.3,4,East,Gujarat,Debit Card,0.05
+ORD50601,2025-12-18,CUST1115,Customer 116,P003,USB Cable,Electronics,Accessories,945.25,134.92,5,South,Maharashtra,Debit Card,0.05
+ORD50602,2025-03-18,CUST1060,Customer 61,P009,Cotton T-Shirt,Fashion,Clothing,2376.6,690.79,4,West,Uttar Pradesh,Credit Card,0.15
+ORD50603,11/06/2025,CUST1107,Customer 108,P008,Running Shoes,Fashion,Footwear,3998.4,528.91,2,West,Tamil Nadu,Debit Card,0.2
+ORD50604,2025-12-20,CUST1143,Customer 144,P014,Cookware Set,Home & Kitchen,Cookware,10995.0,3765.03,5,South,Uttar Pradesh,Credit Card,0.0
+ORD50605,2025-06-21,CUST1065,Customer 66,P008,Running Shoes,Fashion,Footwear,14994.0,4926.12,6,East,Rajasthan,Debit Card,0.0
+ORD50606,2025-03-04,CUST1143,Customer 144,P009,Cotton T-Shirt,Fashion,Clothing,1887.3,722.72,3,East,Karnataka,Net Banking,0.1
+ORD50607,2025-05-26,CUST1147,Customer 148,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,1094.31,6,East,Rajasthan,Net Banking,0.2
+ORD50608,2025-07-15,CUST1124,Customer 125,P013,Toy Car,Toys,Vehicles,2544.9,179.04,6,Central,Tamil Nadu,Cash,0.15
+ORD50609,2025-11-10,CUST1161,Customer 162,P003,USB Cable,Electronics,Accessories,358.2,93.97,2,Central,Gujarat,UPI,0.1
+ORD50610,2025-12-01,CUST1020,Customer 21,P003,USB Cable,Electronics,Accessories,567.15,188.27,3,East,Tamil Nadu,Net Banking,0.05
+ORD50611,2025-07-05,CUST1165,Customer 166,P007,Ball Pen Set,Stationery,Writing,252.45,26.47,3,Central,West Bengal,Cash,0.15
+ORD50612,2025-12-05,CUST1042,Customer 43,P003,USB Cable,Electronics,Accessories,189.05,40.5,1,East,Maharashtra,Credit Card,0.05
+ORD50613,2025-08-31,CUST1042,Customer 43,P007,Ball Pen Set,Stationery,Writing,99.0,42.84,1,Central,Uttar Pradesh,UPI,0.0
+ORD50614,2025-03-21,CUST1101,Customer 102,P009,Cotton T-Shirt,Fashion,Clothing,699.0,265.02,1,North,Gujarat,Debit Card,0.0
+ORD50615,2025-03-06,CUST1058,Customer 59,P004,Office Chair,Furniture,Chairs,29694.6,7600.06,6,South,Delhi,UPI,0.1
+ORD50616,2025-08-28,CUST1008,Customer 9,P011,LED Desk Lamp,Home & Kitchen,Lighting,2427.3,314.62,3,Central,Tamil Nadu,Net Banking,0.1
+ORD50617,2025-11-02,CUST1113,Customer 114,P003,USB Cable,Electronics,Accessories,955.2,241.43,6,West,Gujarat,Net Banking,0.2
+ORD50618,2025-09-04,CUST1163,Customer 164,P011,LED Desk Lamp,Home & Kitchen,Lighting,4045.5,470.14,5,Central,Karnataka,UPI,0.1
+ORD50619,2025-06-05,CUST1113,Customer 114,P005,Study Table,Furniture,Tables,10197.45,2757.54,3,North,Uttar Pradesh,Net Banking,0.15
+ORD50620,2025-12-19,CUST1034,Customer 35,P006,Notebook Pack,Stationery,Notebooks,379.95,69.52,3,West,West Bengal,Debit Card,0.15
+ORD50621,2025-01-04,CUST1002,Customer 3,P013,Toy Car,Toys,Vehicles,1796.4,376.86,4,Central,Rajasthan,Credit Card,0.1
+ORD50622,2025-03-25,CUST1105,Customer 106,P015,Smart Watch,Electronics,Wearables,16995.75,3867.37,5,West,Gujarat,Credit Card,0.15
+ORD50623,2025-11-10,CUST1067,Customer 68,P002,Bluetooth Headphones,Electronics,Audio,6836.2,1874.67,4,East,Tamil Nadu,Net Banking,0.05
+ORD50624,2025-05-29,CUST1068,Customer 69,P007,Ball Pen Set,Stationery,Writing,198.0,79.35,2,North,West Bengal,Net Banking,0.0
+ORD50625,2025-06-14,CUST1115,Customer 116,P005,Study Table,Furniture,Tables,19195.2,2811.16,6,North,Delhi,UPI,0.2
+ORD50626,2025-03-06,CUST1136,Customer 137,P001,Wireless Mouse,Electronics,Accessories,1198.0,447.85,2,West,Uttar Pradesh,Credit Card,0.0
+ORD50627,2025-08-04,CUST1023,Customer 24,P003,USB Cable,Electronics,Accessories,169.15,48.03,1,East,West Bengal,Debit Card,0.15
+ORD50628,2025-03-16,CUST1118,Customer 119,P012,Skin Care Kit,Beauty,Personal Care,1169.1,426.51,1,North,Tamil Nadu,Cash,0.1
+ORD50629,2025-05-09,CUST1018,Customer 19,P009,Cotton T-Shirt,Fashion,Clothing,2656.2,973.31,4,West,Uttar Pradesh,UPI,0.05
+ORD50630,2025-01-18,CUST1063,Customer 64,P007,Ball Pen Set,Stationery,Writing,376.2,79.53,4,South,West Bengal,UPI,0.05
+ORD50631,2025-06-09,CUST1133,Customer 134,P011,LED Desk Lamp,Home & Kitchen,Lighting,1528.3,350.5,2,East,Delhi,UPI,0.15
+ORD50632,2025-06-02,CUST1140,Customer 141,P009,Cotton T-Shirt,Fashion,Clothing,629.1,153.83,1,South,Rajasthan,UPI,0.1
+ORD50633,2025-06-16,CUST1170,Customer 171,P004,Office Chair,Furniture,Chairs,5224.05,1259.9,1,North,Delhi,Debit Card,0.05
+ORD50634,2025-01-22,CUST1149,Customer 150,P002,Bluetooth Headphones,Electronics,Audio,6836.2,2861.05,4,Central,West Bengal,Net Banking,0.05
+ORD50635,2025-02-16,CUST1039,Customer 40,P006,Notebook Pack,Stationery,Notebooks,141.55,53.26,1,Central,Rajasthan,UPI,0.05
+ORD50636,2025-02-24,CUST1015,Customer 16,P006,Notebook Pack,Stationery,Notebooks,849.3,188.31,6,South,West Bengal,Credit Card,0.05
+ORD50637,2025-08-13,CUST1081,Customer 82,P009,Cotton T-Shirt,Fashion,Clothing,3774.6,555.74,6,South,Uttar Pradesh,Cash,0.1
+ORD50638,2025-09-06,CUST1091,Customer 92,P012,Skin Care Kit,Beauty,Personal Care,2338.2,278.92,2,West,Tamil Nadu,Net Banking,0.1
+ORD50639,2025-06-28,CUST1178,Customer 179,P008,Running Shoes,Fashion,Footwear,3998.4,997.65,2,East,West Bengal,Debit Card,0.2
+ORD50640,2025-03-21,CUST1153,Customer 154,P015,Smart Watch,Electronics,Wearables,18995.25,7626.16,5,West,Tamil Nadu,Debit Card,0.05
+ORD50641,2025-09-17,CUST1138,Customer 139,P006,Notebook Pack,Stationery,Notebooks,596.0,143.34,4,West,Delhi,upi,0.0
+ORD50642,2025-02-02,CUST1158,Customer 159,P014,Cookware Set,Home & Kitchen,Cookware,5277.6,1223.93,3,Central,Gujarat,Credit Card,0.2
+ORD50643,2025-05-25,CUST1134,Customer 135,P011,LED Desk Lamp,Home & Kitchen,Lighting,2876.8,749.35,4,East,Gujarat,Debit Card,0.2
+ORD50644,2025-03-08,CUST1028,Customer 29,P002,Bluetooth Headphones,Electronics,Audio,8995.0,3941.43,5,South,Uttar Pradesh,Credit Card,0.0
+ORD50645,2025-11-25,CUST1027,Customer 28,P008,Running Shoes,Fashion,Footwear,4998.0,2206.16,2,West,West Bengal,Net Banking,0.0
+ORD50646,2025-04-24,CUST1159,Customer 160,P012,Skin Care Kit,Beauty,Personal Care,5845.5,2187.17,5,Central,Maharashtra,UPI,0.1
+ORD50647,2025-11-24,CUST1053,Customer 54,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,1163.75,4,North,Rajasthan,Net Banking,0.0
+ORD50648,2025-05-17,CUST1106,Customer 107,P014,Cookware Set,Home & Kitchen,Cookware,6597.0,1501.59,3,Central,Uttar Pradesh,UPI,0.0
+ORD50649,2025-04-29,CUST1077,Customer 78,P002,Bluetooth Headphones,Electronics,Audio,2878.4,805.15,2,Central,Gujarat,Credit Card,0.2
+ORD50650,2025-04-02,CUST1049,Customer 50,P009,Cotton T-Shirt,Fashion,Clothing,3984.3,1032.11,6,Central,Gujarat,UPI,0.05
+ORD50651,2025-08-07,CUST1163,Customer 164,P010,Water Bottle,Home & Kitchen,Kitchen,889.95,115.5,3,North,Delhi,Credit Card,0.15
+ORD50652,2025-10-01,CUST1140,Customer 141,P007,Ball Pen Set,Stationery,Writing,445.5,85.37,5,Central,West Bengal,Debit Card,0.1
+ORD50653,2025-11-21,CUST1080,Customer 81,P009,Cotton T-Shirt,Fashion,Clothing,1887.3,500.49,3,West,Rajasthan,Net Banking,0.1
+ORD50654,2025-10-09,CUST1061,Customer 62,P010,Water Bottle,Home & Kitchen,Kitchen,1657.75,521.29,5,East,Rajasthan,Cash,0.05
+ORD50655,2025-11-02,CUST1114,Customer 115,P007,Ball Pen Set,Stationery,Writing,99.0,18.28,1,North,Delhi,Debit Card,0.0
+ORD50656,2025-01-12,CUST1001,Customer 2,P005,Study Table,Furniture,Tables,7598.1,1351.31,2,East,Delhi,UPI,0.05
+ORD50657,2025-07-07,CUST1009,Customer 10,P008,Running Shoes,Fashion,Footwear,7122.15,2718.64,3,Central,Karnataka,Credit Card,0.05
+ORD50658,2025-10-19,CUST1065,Customer 66,P013,Toy Car,Toys,Vehicles,1497.0,443.06,3,South,Maharashtra,Debit Card,0.0
+ORD50659,2025-02-18,CUST1123,Customer 124,P003,USB Cable,Electronics,Accessories,636.8,22.87,4,Central,Tamil Nadu,UPI,0.2
+ORD50660,2025-06-21,CUST1147,Customer 148,P007,Ball Pen Set,Stationery,Writing,99.0,19.91,1,East,Gujarat,Cash,0.0
+ORD50661,2025-11-21,CUST1030,Customer 31,P014,Cookware Set,Home & Kitchen,Cookware,3518.4,-3.24,2,West,Uttar Pradesh,Debit Card,0.2
+ORD50662,2025-06-17,CUST1134,Customer 135,P001,Wireless Mouse,Electronics,Accessories,1437.6,175.16,3,Central,Karnataka,Credit Card,0.2
+ORD50663,2025-11-01,CUST1012,Customer 13,P011,LED Desk Lamp,Home & Kitchen,Lighting,4584.9,204.0,6,Central,Maharashtra,Credit Card,0.15
+ORD50664,2025-02-12,CUST1110,Customer 111,P005,Study Table,Furniture,Tables,15196.2,5827.49,4,West,Uttar Pradesh,Net Banking,0.05
+ORD50665,2025-12-24,CUST1102,Customer 103,P005,Study Table,Furniture,Tables,3399.15,657.87,1,South,Delhi,Cash,0.15
+ORD50666,2025-04-11,CUST1143,Customer 144,P004,Office Chair,Furniture,Chairs,18696.6,2725.15,4,Central,Karnataka,Credit Card,0.15
+ORD50667,2025-10-22,CUST1018,Customer 19,P005,Study Table,Furniture,Tables,,2641.27,4,North,Maharashtra,Cash,0.1
+ORD50668,2025-11-01,CUST1108,Customer 109,P006,Notebook Pack,Stationery,Notebooks,424.65,140.09,3,North,Tamil Nadu,Credit Card,0.05
+ORD50669,2025-01-23,CUST1089,Customer 90,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,294.04,4,South,Karnataka,Debit Card,0.2
+ORD50670,2025-01-28,CUST1039,Customer 40,P013,Toy Car,Toys,Vehicles,2994.0,1256.46,6,South,Delhi,Debit Card,0.0
+ORD50671,2025-08-30,CUST1003,Customer 4,P006,Notebook Pack,Stationery,Notebooks,894.0,328.65,6,North,Rajasthan,Credit Card,0.0
+ORD50672,2025-05-13,CUST1137,Customer 138,P004,Office Chair,Furniture,Chairs,8798.4,1195.68,2,Central,West Bengal,Net Banking,0.2
+ORD50673,2025-12-06,CUST1036,Customer 37,P012,Skin Care Kit,Beauty,Personal Care,7794.0,2714.78,6,Central,Uttar Pradesh,Debit Card,0.0
+ORD50674,2025-11-13,CUST1043,Customer 44,P001,Wireless Mouse,Electronics,Accessories,1707.15,335.89,3,East,Uttar Pradesh,Cash,0.05
+ORD50675,2025-12-06,CUST1167,Customer 168,P001,Wireless Mouse,Electronics,Accessories,509.15,72.9,1,East,Maharashtra,UPI,0.15
+ORD50676,2025-07-14,CUST1074,Customer 75,P014,Cookware Set,Home & Kitchen,Cookware,11214.9,3134.69,6,Central,Maharashtra,Debit Card,0.15
+ORD50677,2025-04-12,CUST1124,Customer 125,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,2487.45,5,Central,West Bengal,Net Banking,0.2
+ORD50678,2025-09-08,CUST1005,Customer 6,P001,Wireless Mouse,Electronics,Accessories,958.4,200.87,2,West,Delhi,UPI,0.2
+ORD50679,2025-05-01,CUST1088,Customer 89,P011,LED Desk Lamp,Home & Kitchen,Lighting,2427.3,488.66,3,Central,Tamil Nadu,UPI,0.1
+ORD50680,2025-05-24,CUST1160,Customer 161,P005,Study Table,Furniture,Tables,15996.0,3120.55,4,South,Delhi,Debit Card,0.0
+ORD50681,2025-09-24,CUST1100,Customer 101,P011,LED Desk Lamp,Home & Kitchen,Lighting,1798.0,454.77,2,Central,Karnataka,Cash,0.0
+ORD50682,2025-11-06,CUST1061,Customer 62,P010,Water Bottle,Home & Kitchen,Kitchen,593.3,26.49,2,East,West Bengal,Net Banking,0.15
+ORD50683,2025-12-17,CUST1033,Customer 34,P004,Office Chair,Furniture,Chairs,31344.3,8021.56,6,South,Delhi,Debit Card,0.05
+ORD50684,2025-03-16,CUST1176,Customer 177,P012,Skin Care Kit,Beauty,Personal Care,6170.25,1843.82,5,Central,Delhi,Debit Card,0.05
+ORD50685,2025-03-16,CUST1017,Customer 18,P009,Cotton T-Shirt,Fashion,Clothing,3495.0,1398.99,5,North,Rajasthan,Cash,0.0
+ORD50686,2025-04-07,CUST1105,Customer 106,P005,Study Table,Furniture,Tables,14396.4,4942.31,4,North,Delhi,Credit Card,0.1
+ORD50687,2025-10-18,CUST1006,Customer 7,P013,Toy Car,Toys,Vehicles,1996.0,443.98,5,Central,Karnataka,Net Banking,0.2
+ORD50688,2025-12-19,CUST1059,Customer 60,P004,Office Chair,Furniture,Chairs,32994.0,11646.86,6,West,Delhi,Net Banking,0.0
+ORD50689,2025-07-18,CUST1154,Customer 155,P008,Running Shoes,Fashion,Footwear,13494.6,4503.09,6,West,West Bengal,Credit Card,0.1
+ORD50690,2025-01-08,CUST1041,Customer 42,P004,Office Chair,Furniture,Chairs,10998.0,3735.81,2,East,Gujarat,Credit Card,0.0
+ORD50691,2025-08-13,CUST1171,Customer 172,P004,Office Chair,Furniture,Chairs,10998.0,4423.27,2,Central,West Bengal,Debit Card,0.0
+ORD50692,2025-01-22,CUST1117,Customer 118,P015,Smart Watch,Electronics,Wearables,6798.3,1525.11,2,Central,Gujarat,Debit Card,0.15
+ORD50693,2025-09-26,CUST1100,Customer 101,P010,Water Bottle,Home & Kitchen,Kitchen,1675.2,187.77,6,North,Maharashtra,Cash,0.2
+ORD50694,2025-07-22,CUST1116,Customer 117,P014,Cookware Set,Home & Kitchen,Cookware,2089.05,571.63,1,North,Gujarat,Net Banking,0.05
+ORD50695,2025-06-05,CUST1161,Customer 162,P001,Wireless Mouse,Electronics,Accessories,1078.2,277.12,2,East,West Bengal,Credit Card,0.1
+ORD50696,2025-03-14,CUST1108,Customer 109,P005,Study Table,Furniture,Tables,19995.0,5272.94,5,West,West Bengal,UPI,0.0
+ORD50697,2025-12-23,CUST1128,Customer 129,P002,Bluetooth Headphones,Electronics,Audio,2878.4,-11.58,2,Central,Delhi,Cash,0.2
+ORD50698,2025-10-30,CUST1105,Customer 106,P006,Notebook Pack,Stationery,Notebooks,596.0,239.41,4,South,West Bengal,UPI,0.0
+ORD50699,2025-03-05,CUST1064,Customer 65,P006,Notebook Pack,Stationery,Notebooks,849.3,184.2,6,North,Maharashtra,Cash,0.05
+ORD50700,2025-09-19,CUST1162,Customer 163,P006,Notebook Pack,Stationery,Notebooks,119.2,8.8,1,Central,Delhi,Cash,0.2
+ORD50701,2025-10-17,CUST1140,Customer 141,P007,Ball Pen Set,Stationery,Writing,94.05,15.22,1,South,Delhi,Credit Card,0.05
+ORD50702,2025-06-08,CUST1045,Customer 46,P013,Toy Car,Toys,Vehicles,2994.0,1008.12,6,West,Tamil Nadu,Credit Card,0.0
+ORD50703,2025-05-10,CUST1030,Customer 31,P015,Smart Watch,Electronics,Wearables,7598.1,3191.57,2,North,West Bengal,Cash,0.05
+ORD50704,2025-05-02,CUST1127,Customer 128,P009,Cotton T-Shirt,Fashion,Clothing,559.2,8.16,1,South,West Bengal,Cash,0.2
+ORD50705,2025-05-06,CUST1104,Customer 105,P008,Running Shoes,Fashion,Footwear,1999.2,219.84,1,Central,Tamil Nadu,Net Banking,0.2
+ORD50706,2025-01-29,CUST1160,Customer 161,P009,Cotton T-Shirt,Fashion,Clothing,1398.0,559.33,2,East,Uttar Pradesh,Credit Card,0.0
+ORD50707,2025-02-14,CUST1008,Customer 9,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,761.55,5,North,Maharashtra,Cash,0.2
+ORD50708,2025-12-21,CUST1045,Customer 46,P003,USB Cable,Electronics,Accessories,1074.6,220.9,6,Central,Delhi,Cash,0.1
+ORD50709,2025-06-15,CUST1148,Customer 149,P006,Notebook Pack,Stationery,Notebooks,149.0,36.13,1,East,Gujarat,UPI,0.0
+ORD50710,2025-03-10,CUST1109,Customer 110,P014,Cookware Set,Home & Kitchen,Cookware,10995.0,4078.43,5,North,Tamil Nadu,Debit Card,0.0
+ORD50711,2025-11-10,CUST1134,Customer 135,P007,Ball Pen Set,Stationery,Writing,470.25,105.0,5,North,Maharashtra,Net Banking,0.05
+ORD50712,2025-11-06,CUST1161,Customer 162,P009,Cotton T-Shirt,Fashion,Clothing,594.15,73.05,1,East,Gujarat,Net Banking,0.15
+ORD50713,2025-07-01,CUST1081,Customer 82,P005,Study Table,Furniture,Tables,15996.0,-373.04,5,South,West Bengal,Net Banking,0.2
+ORD50714,2025-04-30,CUST1161,Customer 162,P008,Running Shoes,Fashion,Footwear,9496.2,1613.46,4,East,Karnataka,UPI,0.05
+ORD50715,2025-04-17,CUST1030,Customer 31,P001,Wireless Mouse,Electronics,Accessories,2396.0,601.12,4,Central,Gujarat,Cash,0.0
+ORD50716,2025-04-19,CUST1011,Customer 12,P006,Notebook Pack,Stationery,Notebooks,357.6,14.47,3,North,Karnataka,Debit Card,0.2
+ORD50717,2025-10-09,CUST1065,Customer 66,P013,Toy Car,Toys,Vehicles,449.1,134.19,1,East,Uttar Pradesh,UPI,0.1
+ORD50718,2025-11-12,CUST1175,Customer 176,P006,Notebook Pack,Stationery,Notebooks,379.95,46.67,3,North,Delhi,Credit Card,0.15
+ORD50719,2025-01-19,CUST1084,Customer 85,P014,Cookware Set,Home & Kitchen,Cookware,5607.45,347.24,3,South,West Bengal,Credit Card,0.15
+ORD50720,2025-07-31,CUST1160,Customer 161,P008,Running Shoes,Fashion,Footwear,11245.5,2813.04,5,North,Tamil Nadu,Net Banking,0.1
+ORD50721,2025-10-23,CUST1173,Customer 174,P006,Notebook Pack,Stationery,Notebooks,596.0,182.48,5,East,Rajasthan,UPI,0.2
+ORD50722,2025-11-17,CUST1038,Customer 39,P005,Study Table,Furniture,Tables,3599.1,337.61,1,Central,Delhi,Net Banking,0.1
+ORD50723,2025-06-07,CUST1155,Customer 156,P007,Ball Pen Set,Stationery,Writing,158.4,43.25,2,East,Uttar Pradesh,Debit Card,0.2
+ORD50724,2025-06-04,CUST1105,Customer 106,P002,Bluetooth Headphones,Electronics,Audio,6836.2,2156.44,4,South,Tamil Nadu,Credit Card,0.05
+ORD50725,2025-08-16,CUST1028,Customer 29,P006,Notebook Pack,Stationery,Notebooks,141.55,22.86,1,Central,Uttar Pradesh,Cash,0.05
+ORD50726,2025-09-26,CUST1128,Customer 129,P003,USB Cable,Electronics,Accessories,358.2,40.05,2,East,Rajasthan,Credit Card,0.1
+ORD50727,2025-01-19,CUST1025,Customer 26,P014,Cookware Set,home & kitchen,Cookware,10445.25,3788.87,5,West,Gujarat,Net Banking,0.05
+ORD50728,2025-11-01,CUST1029,Customer 30,P001,Wireless Mouse,Electronics,Accessories,1797.0,475.3,3,North,Rajasthan,Cash,0.0
+ORD50729,2025-06-09,CUST1011,Customer 12,P002,Bluetooth Headphones,Electronics,Audio,8095.5,3093.65,5,South,Rajasthan,Credit Card,0.1
+ORD50730,2025-08-14,CUST1049,Customer 50,P005,Study Table,Furniture,Tables,9597.6,1965.46,3,North,Tamil Nadu,Credit Card,0.2
+ORD50731,2025-10-14,CUST1040,Customer 41,P005,Study Table,Furniture,Tables,3999.0,764.85,1,Central,Maharashtra,Credit Card,0.0
+ORD50732,2025-12-27,CUST1138,Customer 139,P006,Notebook Pack,Stationery,Notebooks,670.5,206.23,5,East,Karnataka,Credit Card,0.1
+ORD50733,2025-01-26,CUST1018,Customer 19,P005,Study Table,Furniture,Tables,17995.5,4079.86,5,South,Uttar Pradesh,Cash,0.1
+ORD50734,2025-08-07,CUST1172,Customer 173,P001,Wireless Mouse,Electronics,Accessories,509.15,171.0,1,West,Delhi,Net Banking,0.15
+ORD50735,2025-06-09,CUST1151,Customer 152,P011,LED Desk Lamp,Home & Kitchen,Lighting,4584.9,720.61,6,East,Karnataka,Net Banking,0.15
+ORD50736,2025-12-24,CUST1020,Customer 21,P015,Smart Watch,Electronics,Wearables,12796.8,3429.79,4,West,Maharashtra,Cash,0.2
+ORD50737,2025-04-25,CUST1079,Customer 80,P011,LED Desk Lamp,Home & Kitchen,Lighting,,932.91,6,South,Tamil Nadu,Debit Card,0.15
+ORD50738,2025-06-16,CUST1100,Customer 101,P003,USB Cable,Electronics,Accessories,1074.6,163.61,6,West,West Bengal,UPI,0.1
+ORD50739,2025-03-29,CUST1016,Customer 17,P008,Running Shoes,Fashion,Footwear,2249.1,551.69,1,East,Rajasthan,Net Banking,0.1
+ORD50740,2025-02-24,CUST1147,Customer 148,P003,USB Cable,Electronics,Accessories,995.0,338.76,5,East,Maharashtra,Debit Card,0.0
+ORD50741,2025-11-14,CUST1136,Customer 137,P008,Running Shoes,Fashion,Footwear,7996.8,1383.15,4,South,Delhi,Cash,0.2
+ORD50742,2025-10-30,CUST1098,Customer 99,P002,Bluetooth Headphones,Electronics,Audio,5127.15,972.77,3,West,Gujarat,Net Banking,0.05
+ORD50743,2025-12-09,CUST1087,Customer 88,P009,Cotton T-Shirt,Fashion,Clothing,3984.3,1481.6,6,North,West Bengal,UPI,0.05
+ORD50744,2025-08-16,CUST1151,Customer 152,P010,Water Bottle,Home & Kitchen,Kitchen,1256.4,279.38,4,South,Tamil Nadu,Cash,0.1
+ORD50745,2025-07-14,CUST1017,Customer 18,P010,Water Bottle,Home & Kitchen,Kitchen,279.2,14.57,1,East,West Bengal,UPI,0.2
+ORD50746,2025-11-22,CUST1023,Customer 24,P004,Office Chair,Furniture,Chairs,8798.4,67.32,2,North,Delhi,Credit Card,0.2
+ORD50747,2025-08-17,CUST1115,Customer 116,P009,Cotton T-Shirt,Fashion,Clothing,1782.45,280.57,3,South,Karnataka,Debit Card,0.15
+ORD50748,2025-08-11,CUST1076,Customer 77,P010,Water Bottle,Home & Kitchen,Kitchen,1884.6,213.6,6,East,Maharashtra,Net Banking,0.1
+ORD50749,2025-05-31,CUST1002,Customer 3,P010,Water Bottle,Home & Kitchen,Kitchen,1483.25,124.14,5,North,Rajasthan,Net Banking,0.15
+ORD50750,2025-07-03,CUST1013,Customer 14,P001,Wireless Mouse,Electronics,Accessories,2875.2,102.06,6,North,Tamil Nadu,UPI,0.2
+ORD50751,2025-06-12,CUST1060,Customer 61,P007,Ball Pen Set,Stationery,Writing,475.2,85.27,6,West,Gujarat,Cash,0.2
+ORD50752,2025-04-07,CUST1111,Customer 112,P009,Cotton T-Shirt,Fashion,Clothing,1328.1,379.96,2,Central,Gujarat,Debit Card,0.05
+ORD50753,2025-02-06,CUST1106,Customer 107,P003,USB Cable,Electronics,Accessories,567.15,217.16,3,North,Delhi,Cash,0.05
+ORD50754,2025-08-01,CUST1168,Customer 169,P007,Ball Pen Set,Stationery,Writing,198.0,81.76,2,West,Gujarat,Net Banking,0.0
+ORD50755,2025-08-19,CUST1046,Customer 47,P008,Running Shoes,Fashion,Footwear,10620.75,1886.08,5,West,Rajasthan,Credit Card,0.15
+ORD50756,2025-05-02,CUST1047,Customer 48,P007,Ball Pen Set,Stationery,Writing,495.0,145.51,5,Central,Tamil Nadu,Cash,0.0
+ORD50757,2025-10-18,CUST1139,Customer 140,P010,Water Bottle,Home & Kitchen,Kitchen,1047.0,194.61,3,West,Rajasthan,UPI,0.0
+ORD50758,2025-09-27,CUST1148,Customer 149,P008,Running Shoes,Fashion,Footwear,14994.0,6172.08,6,East,West Bengal,Net Banking,0.0
+ORD50759,2025-11-19,CUST1020,Customer 21,P009,Cotton T-Shirt,Fashion,Clothing,3495.0,1341.34,5,North,Tamil Nadu,Net Banking,0.0
+ORD50760,2025-08-29,CUST1013,Customer 14,P015,Smart Watch,Electronics,Wearables,9597.6,477.45,3,West,West Bengal,Net Banking,0.2
+ORD50761,2025-01-19,CUST1084,Customer 85,P007,Ball Pen Set,Stationery,Writing,267.3,80.76,3,Central,Tamil Nadu,Net Banking,0.1
+ORD50762,2025-10-21,CUST1066,Customer 67,P001,Wireless Mouse,Electronics,Accessories,3054.9,517.18,6,North,Tamil Nadu,Net Banking,0.15
+ORD50763,2025-02-09,CUST1006,Customer 7,P005,Study Table,Furniture,Tables,15996.0,6650.47,4,East,Tamil Nadu,Credit Card,0.0
+ORD50764,2025-02-27,CUST1157,Customer 158,P005,Study Table,Furniture,Tables,10797.3,4152.94,3,Central,Delhi,Net Banking,0.1
+ORD50765,2025-05-14,CUST1038,Customer 39,P011,LED Desk Lamp,Home & Kitchen,Lighting,3236.4,474.25,4,South,West Bengal,Credit Card,0.1
+ORD50766,2025-03-16,CUST1135,Customer 136,P014,Cookware Set,Home & Kitchen,Cookware,1979.1,185.38,1,Central,Delhi,Cash,0.1
+ORD50767,2025-11-23,CUST1105,Customer 106,P013,Toy Car,Toys,Vehicles,1896.2,442.35,4,South,Karnataka,Net Banking,0.05
+ORD50768,2025-03-01,CUST1088,Customer 89,P001,Wireless Mouse,Electronics,Accessories,3234.6,524.79,6,North,Delhi,Cash,0.1
+ORD50769,2025-09-30,CUST1102,Customer 103,P008,Running Shoes,Fashion,Footwear,6372.45,738.75,3,South,Gujarat,Cash,0.15
+ORD50770,2025-01-07,CUST1121,Customer 122,P005,Study Table,Furniture,Tables,6398.4,120.17,2,East,West Bengal,Cash,0.2
+ORD50771,2025-09-30,CUST1173,Customer 174,P006,Notebook Pack,Stationery,Notebooks,745.0,315.67,5,East,Gujarat,Net Banking,0.0
+ORD50772,2025-02-20,CUST1166,Customer 167,P014,Cookware Set,Home & Kitchen,Cookware,5937.3,1827.45,3,East,Gujarat,Cash,0.1
+ORD50773,2025-09-24,CUST1172,Customer 173,P012,Skin Care Kit,Beauty,Personal Care,2078.4,109.03,2,East,Delhi,Debit Card,0.2
+ORD50774,2025-01-07,CUST1140,Customer 141,P001,Wireless Mouse,Electronics,Accessories,3594.0,810.25,6,West,Maharashtra,Net Banking,0.0
+ORD50775,2025-05-26,CUST1026,Customer 27,P011,LED Desk Lamp,Home & Kitchen,Lighting,3236.4,1045.56,4,East,Karnataka,UPI,0.1
+ORD50776,2025-12-03,CUST1006,Customer 7,P010,Water Bottle,Home & Kitchen,Kitchen,349.0,68.61,1,South,Maharashtra,UPI,0.0
+ORD50777,2025-11-28,CUST1022,Customer 23,P014,Cookware Set,Home & Kitchen,Cookware,10445.25,3281.91,5,Central,Delhi,UPI,0.05
+ORD50778,2025-02-08,CUST1178,Customer 179,P003,USB Cable,Electronics,Accessories,537.3,133.68,3,West,Tamil Nadu,Cash,0.1
+ORD50779,2025-02-07,CUST1177,Customer 178,P015,Smart Watch,Electronics,Wearables,21594.6,6730.78,6,East,Uttar Pradesh,Cash,0.1
+ORD50780,2025-05-16,CUST1099,Customer 100,P006,Notebook Pack,Stationery,Notebooks,134.1,13.71,1,South,West Bengal,UPI,0.1
+ORD50781,2025-11-27,CUST1125,Customer 126,P015,Smart Watch,Electronics,Wearables,6398.4,1151.62,2,West,Maharashtra,Credit Card,0.2
+ORD50782,2025-02-24,CUST1138,Customer 139,P013,Toy Car,toys,Vehicles,1896.2,467.52,4,West,Tamil Nadu,UPI,0.05
+ORD50783,2025-08-17,CUST1008,Customer 9,P002,Bluetooth Headphones,Electronics,Audio,1439.2,96.36,1,North,West Bengal,Credit Card,0.2
+ORD50784,2025-05-17,CUST1167,Customer 168,P011,LED Desk Lamp,Home & Kitchen,Lighting,899.0,243.23,1,South,Rajasthan,Cash,0.0
+ORD50785,2025-07-26,CUST1147,Customer 148,P001,Wireless Mouse,Electronics,Accessories,2545.75,511.85,5,North,Karnataka,UPI,0.15
+ORD50786,2025-07-03,CUST1098,Customer 99,P012,Skin Care Kit,Beauty,Personal Care,5196.0,1542.4,4,East,Tamil Nadu,Cash,0.0
+ORD50787,2025-06-24,CUST1014,Customer 15,P011,LED Desk Lamp,Home & Kitchen,Lighting,5394.0,1895.2,6,North,West Bengal,Debit Card,0.0
+ORD50788,16/07/2025,CUST1165,Customer 166,P004,Office Chair,Furniture,Chairs,8798.4,2632.71,2,South,Tamil Nadu,Cash,0.2
+ORD50789,2025-11-20,CUST1027,Customer 28,P011,LED Desk Lamp,Home & Kitchen,Lighting,4854.6,1179.37,6,West,Karnataka,Credit Card,0.1
+ORD50790,2025-07-19,CUST1009,Customer 10,P004,Office Chair,Furniture,Chairs,4399.2,1020.66,1,North,Tamil Nadu,Cash,0.2
+ORD50791,2025-01-29,CUST1136,Customer 137,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,3870.23,4,East,Uttar Pradesh,Cash,0.0
+ORD50792,2025-12-14,CUST1030,Customer 31,P004,Office Chair,Furniture,Chairs,26395.2,4165.16,6,Central,Delhi,Net Banking,0.2
+ORD50793,2025-09-08,CUST1059,Customer 60,P015,Smart Watch,Electronics,Wearables,3999.0,1005.45,1,North,West Bengal,Net Banking,0.0
+ORD50794,2025-11-20,CUST1011,Customer 12,P004,Office Chair,Furniture,Chairs,31344.3,13069.63,6,North,Tamil Nadu,UPI,0.05
+ORD50795,2025-02-24,CUST1116,Customer 117,P010,Water Bottle,Home & Kitchen,Kitchen,558.4,162.45,2,North,West Bengal,Net Banking,0.2
+ORD50796,2025-12-14,CUST1157,Customer 158,P004,Office Chair,Furniture,Chairs,5224.05,1566.79,1,West,Rajasthan,UPI,0.05
+ORD50797,2025-04-20,CUST1175,Customer 176,P010,Water Bottle,Home & Kitchen,Kitchen,1657.75,546.48,5,North,Delhi,Debit Card,0.05
+ORD50798,2025-03-28,CUST1016,Customer 17,P002,Bluetooth Headphones,Electronics,Audio,5127.15,1054.91,3,East,Delhi,Cash,0.05
+ORD50799,2025-11-20,CUST1062,Customer 63,P015,Smart Watch,Electronics,Wearables,19995.0,8277.73,5,Central,Gujarat,Credit Card,0.0
+ORD50800,2025-04-02,CUST1004,Customer 5,P015,Smart Watch,Electronics,Wearables,15996.0,7170.78,4,North,Tamil Nadu,Cash,0.0
+ORD50801,2025-11-24,CUST1177,Customer 178,P013,Toy Car,Toys,Vehicles,1896.2,687.3,4,East,West Bengal,Cash,0.05
+ORD50802,2025-09-13,CUST1061,Customer 62,P003,USB Cable,Electronics,Accessories,995.0,287.56,5,Central,Maharashtra,Debit Card,0.0
+ORD50803,2025-03-02,CUST1089,Customer 90,P007,Ball Pen Set,Stationery,Writing,79.2,18.45,1,Central,Maharashtra,Net Banking,0.2
+ORD50804,2025-11-17,CUST1092,Customer 93,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,2097.8,5,South,Tamil Nadu,UPI,0.2
+ORD50805,2025-03-23,CUST1049,Customer 50,P002,Bluetooth Headphones,Electronics,Audio,3058.3,596.08,2,North,Uttar Pradesh,Debit Card,0.15
+ORD50806,2025-08-21,CUST1072,Customer 73,P004,Office Chair,Furniture,Chairs,19796.4,5713.25,4,North,Maharashtra,UPI,0.1
+ORD50807,2025-03-01,CUST1137,Customer 138,P003,USB Cable,Electronics,Accessories,398.0,126.98,2,North,Karnataka,Cash,0.0
+ORD50808,2025-12-13,CUST1151,Customer 152,P010,Water Bottle,Home & Kitchen,Kitchen,889.95,257.91,3,East,Karnataka,UPI,0.15
+ORD50809,2025-04-13,CUST1083,Customer 84,P004,Office Chair,Furniture,Chairs,5224.05,1104.24,1,West,Karnataka,UPI,0.05
+ORD50810,2025-03-16,CUST1120,Customer 121,P010,Water Bottle,Home & Kitchen,Kitchen,1396.0,292.56,4,South,West Bengal,Credit Card,0.0
+ORD50811,2025-11-20,CUST1099,Customer 100,P006,Notebook Pack,Stationery,Notebooks,253.3,31.48,2,East,Tamil Nadu,Credit Card,0.15
+ORD50812,2025-03-11,CUST1085,Customer 86,P003,USB Cable,Electronics,Accessories,159.2,46.54,1,North,West Bengal,Cash,0.2
+ORD50813,2025-11-06,CUST1107,Customer 108,P003,USB Cable,Electronics,Accessories,567.15,95.92,3,South,Delhi,Net Banking,0.05
+ORD50814,2025-09-25,CUST1141,Customer 142,P014,Cookware Set,Home & Kitchen,Cookware,4398.0,1490.23,2,West,Karnataka,Net Banking,0.0
+ORD50815,2025-08-08,CUST1121,Customer 122,P014,Cookware Set,Home & Kitchen,Cookware,7916.4,3044.15,4,South,Karnataka,Debit Card,0.1
+ORD50816,2025-10-21,CUST1111,Customer 112,P010,Water Bottle,Home & Kitchen,Kitchen,558.4,-3.83,2,North,Gujarat,UPI,0.2
+ORD50817,2025-09-29,CUST1010,Customer 11,P008,Running Shoes,Fashion,Footwear,11995.2,3612.39,6,West,West Bengal,UPI,0.2
+ORD50818,2025-01-07,CUST1115,Customer 116,P008,Running Shoes,Fashion,Footwear,4998.0,1495.44,2,West,Karnataka,Credit Card,0.0
+ORD50819,2025-12-09,CUST1091,Customer 92,P005,Study Table,Furniture,Tables,7998.0,3564.7,2,East,Delhi,Cash,0.0
+ORD50820,2025-08-26,CUST1146,Customer 147,P012,Skin Care Kit,Beauty,Personal Care,6495.0,1210.45,5,South,Gujarat,Credit Card,0.0
+ORD50821,2025-02-06,CUST1094,,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,782.84,4,West,Rajasthan,Net Banking,0.0
+ORD50822,2025-11-10,CUST1008,Customer 9,P005,Study Table,Furniture,Tables,14396.4,2583.76,4,Central,Karnataka,UPI,0.1
+ORD50823,2025-12-12,CUST1158,Customer 159,P015,Smart Watch,Electronics,Wearables,11997.0,3731.32,3,East,Uttar Pradesh,UPI,0.0
+ORD50824,2025-07-07,CUST1098,Customer 99,P006,Notebook Pack,Stationery,Notebooks,476.8,142.42,4,South,Maharashtra,Net Banking,0.2
+ORD50825,2025-11-29,CUST1052,Customer 53,P003,USB Cable,Electronics,Accessories,567.15,151.82,3,West,Karnataka,Credit Card,0.05
+ORD50826,2025-05-22,CUST1082,Customer 83,P006,Notebook Pack,Stationery,Notebooks,357.6,29.65,3,North,Maharashtra,Debit Card,0.2
+ORD50827,2025-03-04,CUST1088,Customer 89,P008,Running Shoes,Fashion,Footwear,7996.8,1077.53,4,West,Tamil Nadu,Cash,0.2
+ORD50828,2025-08-23,CUST1158,Customer 159,P006,Notebook Pack,Stationery,Notebooks,894.0,356.84,6,North,Maharashtra,Cash,0.0
+ORD50829,2025-02-27,CUST1045,Customer 46,P005,Study Table,furniture,Tables,3999.0,1621.65,1,South,West Bengal,Credit Card,0.0
+ORD50830,2025-12-16,CUST1052,Customer 53,P009,Cotton T-Shirt,Fashion,Clothing,4194.0,1555.32,6,Central,Delhi,Cash,0.0
+ORD50831,2025-02-02,CUST1088,Customer 89,P007,Ball Pen Set,Stationery,Writing,396.0,147.03,4,North,Karnataka,Net Banking,0.0
+ORD50832,2025-11-27,CUST1165,Customer 166,P006,Notebook Pack,Stationery,Notebooks,476.8,93.84,4,East,West Bengal,Net Banking,0.2
+ORD50833,2025-06-05,CUST1170,Customer 171,P012,Skin Care Kit,Beauty,Personal Care,5196.0,842.93,5,Central,Delhi,Debit Card,0.2
+ORD50834,2025-05-28,CUST1043,Customer 44,P013,Toy Car,Toys,Vehicles,1422.15,403.07,3,North,Delhi,Debit Card,0.05
+ORD50835,2025-12-31,CUST1072,Customer 73,P008,Running Shoes,Fashion,Footwear,3998.4,2.42,2,Central,Tamil Nadu,Credit Card,0.2
+ORD50836,2025-03-01,CUST1044,Customer 45,P014,Cookware Set,Home & Kitchen,Cookware,12534.3,4703.15,6,North,Rajasthan,Net Banking,0.05
+ORD50837,2025-10-15,CUST1032,Customer 33,P008,Running Shoes,Fashion,Footwear,6747.3,2250.49,3,North,Rajasthan,Debit Card,0.1
+ORD50838,2025-10-01,CUST1037,Customer 38,P006,Notebook Pack,Stationery,Notebooks,476.8,-7.97,4,East,Maharashtra,UPI,0.2
+ORD50839,2025-06-13,CUST1103,Customer 104,P015,Smart Watch,Electronics,Wearables,15196.2,2304.97,4,South,Uttar Pradesh,Net Banking,0.05
+ORD50840,2025-05-29,CUST1129,Customer 130,P006,Notebook Pack,Stationery,Notebooks,804.6,198.51,6,Central,Delhi,Net Banking,0.1
+ORD50841,2025-01-21,CUST1113,Customer 114,P006,Notebook Pack,Stationery,Notebooks,894.0,225.7,6,South,Maharashtra,Debit Card,0.0
+ORD50842,2025-02-17,CUST1006,Customer 7,P007,Ball Pen Set,Stationery,Writing,470.25,138.4,5,East,Uttar Pradesh,Net Banking,0.05
+ORD50843,2025-05-23,CUST1164,Customer 165,P004,Office Chair,Furniture,Chairs,21996.0,5224.63,5,South,Uttar Pradesh,UPI,0.2
+ORD50844,2025-07-21,CUST1137,Customer 138,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,1640.66,4,South,West Bengal,Debit Card,0.0
+ORD50845,2025-07-04,CUST1154,Customer 155,P010,Water Bottle,Home & Kitchen,Kitchen,1745.0,357.24,5,West,Delhi,Cash,0.0
+ORD50846,2025-06-29,CUST1094,Customer 95,P007,Ball Pen Set,Stationery,Writing,297.0,110.82,3,East,West Bengal,Net Banking,0.0
+ORD50847,2025-08-01,CUST1022,Customer 23,P004,Office Chair,Furniture,Chairs,28044.9,3292.39,6,West,Tamil Nadu,Credit Card,0.15
+ORD50848,2025-11-03,CUST1108,Customer 109,P012,Skin Care Kit,Beauty,Personal Care,4936.2,906.24,4,North,Delhi,Credit Card,0.05
+ORD50849,2025-10-30,CUST1077,Customer 78,P008,Running Shoes,Fashion,Footwear,11245.5,4150.2,5,West,Maharashtra,UPI,0.1
+ORD50850,2025-08-25,CUST1104,Customer 105,P011,LED Desk Lamp,Home & Kitchen,Lighting,2292.45,681.74,3,Central,Delhi,Credit Card,0.15
+ORD50851,2025-01-22,CUST1047,Customer 48,P014,Cookware Set,Home & Kitchen,Cookware,7916.4,1763.21,4,East,Tamil Nadu,Cash,0.1
+ORD50852,2025-01-02,CUST1143,Customer 144,P012,Skin Care Kit,Beauty,Personal Care,4936.2,2040.75,4,South,Tamil Nadu,Debit Card,0.05
+ORD50853,2025-12-07,CUST1163,Customer 164,P014,Cookware Set,Home & Kitchen,Cookware,11214.9,3515.83,6,East,Gujarat,Credit Card,0.15
+ORD50854,2025-05-22,CUST1125,Customer 126,P015,Smart Watch,Electronics,Wearables,22794.3,9413.34,6,West,Maharashtra,Net Banking,0.05
+ORD50855,2025-05-13,CUST1092,Customer 93,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,184.64,4,West,Maharashtra,Debit Card,0.2
+ORD50856,2025-03-25,CUST1131,,P012,Skin Care Kit,Beauty,Personal Care,6495.0,1440.42,5,Central,Uttar Pradesh,Credit Card,0.0
+ORD50857,2025-01-28,CUST1081,Customer 82,P008,Running Shoes,Fashion,Footwear,14244.3,4550.77,6,East,Rajasthan,Cash,0.05
+ORD50858,2025-09-29,CUST1162,Customer 163,P015,Smart Watch,Electronics,Wearables,11997.0,4459.75,3,North,Karnataka,Credit Card,0.0
+ORD50859,2025-06-11,CUST1024,Customer 25,P010,Water Bottle,Home & Kitchen,Kitchen,558.4,113.7,2,East,Tamil Nadu,Debit Card,0.2
+ORD50860,2025-01-07,CUST1024,Customer 25,P009,Cotton T-Shirt,Fashion,Clothing,3145.5,446.33,5,South,Tamil Nadu,Debit Card,0.1
+ORD50861,2025-03-21,CUST1124,Customer 125,P007,Ball Pen Set,Stationery,Writing,282.15,110.59,3,Central,Karnataka,Credit Card,0.05
+ORD50862,2025-12-31,CUST1143,Customer 144,P010,Water Bottle,Home & Kitchen,Kitchen,1675.2,45.15,6,Central,Maharashtra,Cash,0.2
+ORD50863,2025-01-09,CUST1117,Customer 118,P015,Smart Watch,Electronics,Wearables,3999.0,915.42,1,West,Rajasthan,Debit Card,0.0
+ORD50864,2025-11-02,CUST1176,Customer 177,P006,Notebook Pack,Stationery,Notebooks,253.3,17.81,2,Central,Rajasthan,Credit Card,0.15
+ORD50865,2025-12-22,CUST1077,Customer 78,P001,Wireless Mouse,Electronics,Accessories,3594.0,1401.53,6,South,Karnataka,Debit Card,0.0
+ORD50866,2025-02-27,CUST1032,,P004,Office Chair,Furniture,Chairs,10998.0,3687.66,2,North,Uttar Pradesh,Cash,0.0
+ORD50867,2025-12-04,CUST1110,Customer 111,P001,Wireless Mouse,Electronics,Accessories,1198.0,528.49,2,Central,Uttar Pradesh,Cash,0.0
+ORD50868,2025-12-08,CUST1030,Customer 31,P015,Smart Watch,Electronics,Wearables,11997.0,5184.06,3,North,Maharashtra,UPI,0.0
+ORD50869,2025-06-29,CUST1154,Customer 155,P004,Office Chair,Furniture,Chairs,26120.25,9626.24,5,North,Maharashtra,Credit Card,0.05
+ORD50870,2025-09-14,CUST1071,Customer 72,P010,Water Bottle,Home & Kitchen,Kitchen,942.3,321.06,3,Central,Karnataka,Net Banking,0.1
+ORD50871,2025-09-28,CUST1145,Customer 146,P002,Bluetooth Headphones,Electronics,Audio,1439.2,79.02,1,South,Karnataka,Debit Card,0.2
+ORD50872,2025-02-20,CUST1043,Customer 44,P015,Smart Watch,Electronics,Wearables,19995.0,3741.73,5,South,West Bengal,Debit Card,0.0
+ORD50873,2025-02-24,CUST1178,Customer 179,P010,Water Bottle,Home & Kitchen,Kitchen,593.3,82.47,2,South,Rajasthan,Cash,0.15
+ORD50874,2025-06-10,CUST1108,Customer 109,P004,Office Chair,Furniture,Chairs,26120.25,7972.28,5,North,West Bengal,UPI,0.05
+ORD50875,2025-10-13,CUST1133,Customer 134,P003,USB Cable,Electronics,Accessories,716.4,127.14,4,North,Maharashtra,Debit Card,0.1
+ORD50876,2025-06-09,CUST1126,Customer 127,P002,Bluetooth Headphones,Electronics,Audio,6476.4,1630.79,4,West,Karnataka,Net Banking,0.1
+ORD50877,2025-09-01,CUST1104,Customer 105,P005,Study Table,Furniture,Tables,15196.2,2698.06,4,East,Delhi,UPI,0.05
+ORD50878,2025-09-25,CUST1172,Customer 173,P008,Running Shoes,Fashion,Footwear,14994.0,5142.64,6,North,Maharashtra,Credit Card,0.0
+ORD50879,2025-03-28,CUST1101,Customer 102,P007,Ball Pen Set,Stationery,Writing,475.2,-8.28,6,North,Rajasthan,Credit Card,0.2
+ORD50880,2025-08-06,CUST1086,Customer 87,P004,Office Chair,Furniture,Chairs,23370.75,7337.16,5,West,Tamil Nadu,Net Banking,0.15
+ORD50881,2025-12-08,CUST1151,Customer 152,P005,Study Table,Furniture,Tables,20394.9,4891.27,6,Central,Gujarat,Cash,0.15
+ORD50882,2025-05-09,CUST1130,Customer 131,P005,Study Table,Furniture,Tables,6798.3,2166.1,2,West,West Bengal,Credit Card,0.15
+ORD50883,2025-02-04,CUST1160,Customer 161,P003,USB Cable,Electronics,Accessories,199.0,49.91,1,West,Uttar Pradesh,Credit Card,0.0
+ORD50884,2025-11-15,CUST1097,Customer 98,P010,Water Bottle,Home & Kitchen,Kitchen,1884.6,646.55,6,Central,Maharashtra,UPI,0.1
+ORD50885,2025-04-14,CUST1169,Customer 170,P013,Toy Car,Toys,Vehicles,2120.75,214.48,5,East,West Bengal,Cash,0.15
+ORD50886,2025-10-04,CUST1129,Customer 130,P005,Study Table,Furniture,Tables,17995.5,2628.14,5,Central,Uttar Pradesh,UPI,0.1
+ORD50887,2025-07-12,CUST1110,Customer 111,P015,Smart Watch,Electronics,Wearables,3399.15,713.7,1,West,West Bengal,UPI,0.15
+ORD50888,2025-03-26,CUST1008,Customer 9,P003,USB Cable,Electronics,Accessories,895.5,110.58,5,West,Gujarat,Credit Card,0.1
+ORD50889,2025-10-19,CUST1079,Customer 80,P012,Skin Care Kit,Beauty,Personal Care,4416.6,486.95,4,West,West Bengal,Cash,0.15
+ORD50890,2025-05-15,CUST1143,Customer 144,P014,Cookware Set,Home & Kitchen,Cookware,3518.4,1033.31,2,West,Gujarat,Net Banking,0.2
+ORD50891,2025-10-30,CUST1173,Customer 174,P006,Notebook Pack,Stationery,Notebooks,402.3,149.04,3,North,Delhi,Debit Card,0.1
+ORD50892,2025-11-17,CUST1089,Customer 90,P013,Toy Car,Toys,Vehicles,2395.2,726.75,6,,Gujarat,UPI,0.2
+ORD50893,2025-12-05,CUST1109,Customer 110,P006,Notebook Pack,Stationery,Notebooks,379.95,91.71,3,South,Karnataka,Credit Card,0.15
+ORD50894,2025-02-03,CUST1165,Customer 166,P005,Study Table,Furniture,Tables,19995.0,4082.88,5,East,Maharashtra,Debit Card,0.0
+ORD50895,2025-12-03,CUST1043,Customer 44,P001,Wireless Mouse,Electronics,Accessories,2695.5,1018.02,5,West,Gujarat,Debit Card,0.1
+ORD50896,2025-06-12,CUST1005,Customer 6,P012,Skin Care Kit,Beauty,Personal Care,4156.8,1267.8,4,West,Gujarat,Debit Card,0.2
+ORD50897,2025-04-16,CUST1146,Customer 147,P002,Bluetooth Headphones,Electronics,Audio,7196.0,1895.91,4,East,West Bengal,Net Banking,0.0
+ORD50898,2025-08-12,CUST1170,Customer 171,P006,Notebook Pack,Stationery,Notebooks,238.4,50.4,2,South,West Bengal,UPI,0.2
+ORD50899,2025-10-21,CUST1137,Customer 138,P004,Office Chair,Furniture,Chairs,14847.3,5562.24,3,West,Karnataka,Net Banking,0.1
+ORD50900,2025-05-20,CUST1023,Customer 24,P012,Skin Care Kit,Beauty,Personal Care,6495.0,1884.83,5,North,West Bengal,Cash,0.0
+ORD50901,2025-06-03,CUST1053,Customer 54,P006,Notebook Pack,Stationery,Notebooks,134.1,31.85,1,West,Rajasthan,Credit Card,0.1
+ORD50902,2025-12-10,CUST1106,Customer 107,P007,Ball Pen Set,Stationery,Writing,237.6,32.92,3,Central,Delhi,UPI,0.2
+ORD50903,2025-04-20,CUST1160,Customer 161,P012,Skin Care Kit,Beauty,Personal Care,6170.25,1586.42,5,West,Tamil Nadu,Net Banking,0.05
+ORD50904,2025-01-31,CUST1157,Customer 158,P014,Cookware Set,Home & Kitchen,Cookware,7036.8,473.35,4,Central,Karnataka,Debit Card,0.2
+ORD50905,2025-06-03,CUST1118,Customer 119,P003,USB Cable,Electronics,Accessories,378.1,78.99,2,West,Gujarat,Debit Card,0.05
+ORD50906,2025-05-27,CUST1016,Customer 17,P011,LED Desk Lamp,Home & Kitchen,Lighting,1528.3,409.81,2,South,Tamil Nadu,Net Banking,0.15
+ORD50907,2025-01-15,CUST1060,Customer 61,P007,Ball Pen Set,Stationery,Writing,198.0,81.08,2,South,Tamil Nadu,Cash,0.0
+ORD50908,2025-01-19,CUST1124,Customer 125,P009,Cotton T-Shirt,Fashion,Clothing,2376.6,350.43,4,South,Delhi,Debit Card,0.15
+ORD50909,2025-04-01,CUST1034,Customer 35,P001,Wireless Mouse,Electronics,Accessories,1617.3,309.37,3,North,West Bengal,UPI,0.1
+ORD50910,2025-02-02,CUST1014,Customer 15,P014,Cookware Set,Home & Kitchen,Cookware,1979.1,412.46,1,West,Rajasthan,UPI,0.1
+ORD50911,2025-10-20,CUST1101,Customer 102,P014,Cookware Set,Home & Kitchen,Cookware,12534.3,4436.73,6,Central,Maharashtra,Net Banking,0.05
+ORD50912,2025-02-16,CUST1170,Customer 171,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,2001.22,5,South,Maharashtra,Debit Card,0.2
+ORD50913,2025-05-01,CUST1084,Customer 85,P014,Cookware Set,Home & Kitchen,Cookware,9345.75,906.24,5,West,Karnataka,Credit Card,0.15
+ORD50914,2025-05-11,CUST1027,Customer 28,P003,USB Cable,Electronics,Accessories,358.2,92.07,2,Central,Uttar Pradesh,Cash,0.1
+ORD50915,2025-08-05,CUST1136,Customer 137,P006,Notebook Pack,Stationery,Notebooks,894.0,325.91,6,West,Karnataka,Debit Card,0.0
+ORD50916,2025-01-11,CUST1037,Customer 38,P006,Notebook Pack,Stationery,Notebooks,536.4,76.43,4,Central,Uttar Pradesh,UPI,0.1
+ORD50917,2025-07-16,CUST1176,Customer 177,P015,Smart Watch,Electronics,Wearables,22794.3,7958.68,6,East,Rajasthan,UPI,0.05
+ORD50918,2025-07-21,CUST1136,Customer 137,P014,Cookware Set,Home & Kitchen,Cookware,3738.3,858.11,2,East,Tamil Nadu,UPI,0.15
+ORD50919,2025-11-20,CUST1060,Customer 61,P005,Study Table,Furniture,Tables,7598.1,1221.37,2,East,Gujarat,UPI,0.05
+ORD50920,2025-07-31,CUST1070,Customer 71,P014,Cookware Set,Home & Kitchen,Cookware,1869.15,380.0,1,East,Gujarat,UPI,0.15
+ORD50921,2025-08-04,CUST1041,Customer 42,P012,Skin Care Kit,Beauty,Personal Care,3117.6,904.42,3,Central,Rajasthan,Cash,0.2
+ORD50922,2025-11-25,CUST1177,Customer 178,P001,Wireless Mouse,Electronics,Accessories,569.05,137.68,1,South,Uttar Pradesh,Cash,0.05
+ORD50923,2025-02-26,CUST1051,Customer 52,P011,LED Desk Lamp,Home & Kitchen,Lighting,2427.3,524.65,3,South,Karnataka,Net Banking,0.1
+ORD50924,2025-06-13,CUST1166,Customer 167,P013,Toy Car,Toys,Vehicles,798.4,64.72,2,West,West Bengal,Credit Card,0.2
+ORD50925,2025-05-25,CUST1066,Customer 67,P003,USB Cable,Electronics,Accessories,955.2,31.97,6,South,Maharashtra,Cash,0.2
+ORD50926,2025-10-20,CUST1094,Customer 95,P003,USB Cable,Electronics,Accessories,676.6,35.75,4,South,Uttar Pradesh,UPI,0.15
+ORD50927,2025-08-25,CUST1142,Customer 143,P011,LED Desk Lamp,Home & Kitchen,Lighting,4270.25,697.41,5,South,Tamil Nadu,Credit Card,0.05
+ORD50928,2025-03-18,CUST1012,Customer 13,P007,Ball Pen Set,Stationery,Writing,420.75,68.26,5,North,Rajasthan,Credit Card,0.15
+ORD50929,2025-08-21,CUST1145,Customer 146,P002,Bluetooth Headphones,Electronics,Audio,1439.2,238.38,1,West,Maharashtra,Credit Card,0.2
+ORD50930,2025-07-15,CUST1052,Customer 53,P004,Office Chair,Furniture,Chairs,14847.3,2449.15,3,South,Gujarat,Credit Card,0.1
+ORD50931,2025-07-29,CUST1153,Customer 154,P004,Office Chair,Furniture,Chairs,15672.15,4735.47,3,South,Uttar Pradesh,Debit Card,0.05
+ORD50932,2025-07-09,CUST1067,Customer 68,P004,Office Chair,Furniture,Chairs,23370.75,1512.81,5,Central,West Bengal,upi,0.15
+ORD50933,2025-07-23,CUST1002,Customer 3,P008,Running Shoes,Fashion,Footwear,4498.2,434.39,2,South,Gujarat,Cash,0.1
+ORD50934,2025-01-27,CUST1152,Customer 153,P005,Study Table,Furniture,Tables,3999.0,1198.14,1,East,Karnataka,Cash,0.0
+ORD50935,2025-01-24,CUST1090,Customer 91,P010,Water Bottle,Home & Kitchen,Kitchen,1675.2,122.33,6,North,Tamil Nadu,Net Banking,0.2
+ORD50936,2025-03-09,CUST1158,Customer 159,P007,Ball Pen Set,Stationery,Writing,252.45,35.27,3,Central,Uttar Pradesh,Net Banking,0.15
+ORD50937,2025-06-23,CUST1045,Customer 46,P005,Study Table,Furniture,Tables,6398.4,935.23,2,West,Delhi,UPI,0.2
+ORD50938,2025-03-01,CUST1081,Customer 82,P012,Skin Care Kit,Beauty,Personal Care,5520.75,1699.84,5,East,Uttar Pradesh,Credit Card,0.15
+ORD50939,2025-05-25,CUST1127,Customer 128,P014,Cookware Set,Home & Kitchen,Cookware,5937.3,659.15,3,East,Tamil Nadu,Net Banking,0.1
+ORD50940,2025-09-09,CUST1080,Customer 81,P007,Ball Pen Set,Stationery,Writing,178.2,29.91,2,South,West Bengal,UPI,0.1
+ORD50941,2025-08-29,CUST1048,Customer 49,P003,USB Cable,Electronics,Accessories,189.05,69.76,1,East,Delhi,Cash,0.05
+ORD50942,2025-12-30,CUST1111,Customer 112,P002,Bluetooth Headphones,Electronics,Audio,7196.0,2380.36,4,Central,West Bengal,cash,0.0
+ORD50943,2025-02-17,CUST1126,Customer 127,P002,Bluetooth Headphones,Electronics,Audio,10254.3,3957.22,6,South,Tamil Nadu,Credit Card,0.05
+ORD50944,2025-12-06,CUST1043,Customer 44,P012,Skin Care Kit,Beauty,Personal Care,5845.5,1285.51,5,Central,Karnataka,Net Banking,0.1
+ORD50945,2025-02-09,CUST1001,Customer 2,P009,Cotton T-Shirt,Fashion,Clothing,3320.25,1005.05,5,South,West Bengal,UPI,0.05
+ORD50946,2025-10-30,CUST1084,Customer 85,P001,Wireless Mouse,Electronics,Accessories,1797.0,617.4,3,North,Rajasthan,Credit Card,0.0
+ORD50947,2025-05-18,CUST1007,Customer 8,P002,Bluetooth Headphones,Electronics,Audio,6116.6,1276.61,4,Central,Uttar Pradesh,Debit Card,0.15
+ORD50948,2025-10-19,CUST1011,Customer 12,P011,LED Desk Lamp,Home & Kitchen,Lighting,3820.75,954.17,5,South,Karnataka,UPI,0.15
+ORD50949,2025-10-08,CUST1164,Customer 165,P005,Study Table,Furniture,Tables,11997.0,2989.34,3,Central,Gujarat,UPI,0.0
+ORD50950,2025-07-24,CUST1102,Customer 103,P005,Study Table,Furniture,Tables,7598.1,1115.21,2,North,Uttar Pradesh,Credit Card,0.05
+ORD50951,2025-12-01,CUST1041,Customer 42,P007,Ball Pen Set,Stationery,Writing,356.4,69.4,4,South,Maharashtra,Debit Card,0.1
+ORD50952,2025-11-05,CUST1125,Customer 126,P013,Toy Car,Toys,Vehicles,1796.4,211.56,4,South,Rajasthan,UPI,0.1
+ORD50953,2025-07-18,CUST1094,Customer 95,P009,Cotton T-Shirt,Fashion,Clothing,1188.3,251.26,2,West,Tamil Nadu,Net Banking,0.15
+ORD50954,2025-11-11,CUST1153,Customer 154,P007,Ball Pen Set,Stationery,Writing,84.15,8.02,1,South,Gujarat,Cash,0.15
+ORD50955,2025-12-13,CUST1023,Customer 24,P001,Wireless Mouse,Electronics,Accessories,2695.5,261.21,5,South,Delhi,Cash,0.1
+ORD50956,2025-08-28,CUST1134,Customer 135,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,1226.21,6,West,Maharashtra,Cash,0.2
+ORD50957,2025-09-25,CUST1076,Customer 77,P003,USB Cable,Electronics,Accessories,358.2,48.87,2,West,Tamil Nadu,Net Banking,0.1
+ORD50958,2025-09-19,CUST1012,Customer 13,P009,Cotton T-Shirt,Fashion,Clothing,699.0,217.65,1,West,Gujarat,UPI,0.0
+ORD50959,2025-07-01,CUST1118,Customer 119,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,164.72,6,East,Maharashtra,Net Banking,0.2
+ORD50960,2025-04-04,CUST1004,Customer 5,P002,Bluetooth Headphones,Electronics,Audio,9174.9,2714.92,6,West,Uttar Pradesh,UPI,0.15
+ORD50961,2025-08-21,CUST1106,Customer 107,P015,Smart Watch,Electronics,Wearables,21594.6,6364.04,6,West,Tamil Nadu,Debit Card,0.1
+ORD50962,2025-11-06,CUST1047,Customer 48,P004,Office Chair,Furniture,Chairs,10998.0,2730.83,2,East,Maharashtra,Cash,0.0
+ORD50963,2025-03-29,CUST1136,Customer 137,P001,Wireless Mouse,Electronics,Accessories,509.15,160.83,1,West,West Bengal,Cash,0.15
+ORD50964,2025-11-12,CUST1168,Customer 169,P012,Skin Care Kit,Beauty,Personal Care,5520.75,1417.49,5,East,Gujarat,Debit Card,0.15
+ORD50965,2025-01-09,CUST1022,Customer 23,P003,USB Cable,Electronics,Accessories,398.0,158.6,2,South,Uttar Pradesh,Credit Card,0.0
+ORD50966,2025-11-17,CUST1123,Customer 124,P011,LED Desk Lamp,Home & Kitchen,Lighting,1708.1,507.64,2,Central,Karnataka,UPI,0.05
+ORD50967,2025-01-12,CUST1077,Customer 78,P013,Toy Car,Toys,Vehicles,1896.2,542.96,4,North,Delhi,Credit Card,0.05
+ORD50968,2025-08-19,CUST1179,Customer 180,P008,Running Shoes,Fashion,Footwear,8496.6,2945.83,4,Central,Karnataka,Credit Card,0.15
+ORD50969,2025-02-22,CUST1075,Customer 76,P010,Water Bottle,Home & Kitchen,Kitchen,1396.0,502.37,4,West,Gujarat,Cash,0.0
+ORD50970,2025-01-19,CUST1148,Customer 149,P010,Water Bottle,Home & Kitchen,Kitchen,1675.2,-41.33,6,West,Gujarat,Cash,0.2
+ORD50971,2025-09-07,CUST1131,Customer 132,P010,Water Bottle,Home & Kitchen,Kitchen,1675.2,-5.29,6,South,Uttar Pradesh,Net Banking,0.2
+ORD50972,2025-05-18,CUST1004,Customer 5,P007,Ball Pen Set,Stationery,Writing,445.5,99.31,5,West,West Bengal,UPI,0.1
+ORD50973,2025-08-12,CUST1126,Customer 127,P010,Water Bottle,Home & Kitchen,Kitchen,1884.6,479.43,6,North,Delhi,Debit Card,0.1
+ORD50974,2025-04-23,CUST1049,Customer 50,P008,Running Shoes,Fashion,Footwear,6372.45,1779.28,3,Central,Rajasthan,Net Banking,0.15
+ORD50975,2025-07-19,CUST1168,,P008,Running Shoes,Fashion,Footwear,4498.2,773.65,2,West,Rajasthan,Cash,0.1
+ORD50976,2025-02-14,CUST1041,Customer 42,P010,Water Bottle,Home & Kitchen,Kitchen,628.2,114.13,2,West,Delhi,Credit Card,0.1
+ORD50977,2025-08-01,CUST1051,Customer 52,P003,USB Cable,Electronics,Accessories,845.75,271.39,5,West,Tamil Nadu,Credit Card,0.15
+ORD50978,2025-05-14,CUST1053,Customer 54,P009,Cotton T-Shirt,Fashion,Clothing,699.0,246.84,1,East,Delhi,Credit Card,0.0
+ORD50979,2025-11-13,CUST1128,Customer 129,P001,Wireless Mouse,Electronics,Accessories,539.1,140.01,1,South,Maharashtra,Net Banking,0.1
+ORD50980,2025-01-24,CUST1057,Customer 58,P008,Running Shoes,Fashion,Footwear,6747.3,1035.19,3,Central,Tamil Nadu,Credit Card,0.1
+ORD50981,2025-12-28,CUST1176,Customer 177,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,761.28,5,North,West Bengal,Cash,0.2
+ORD50982,2025-02-22,CUST1028,Customer 29,P002,Bluetooth Headphones,Electronics,Audio,7196.0,349.17,5,Central,Uttar Pradesh,Net Banking,0.2
+ORD50983,2025-07-05,CUST1026,Customer 27,P003,USB Cable,Electronics,Accessories,1194.0,256.55,6,South,Tamil Nadu,Cash,0.0
+ORD50984,06/07/2025,CUST1129,Customer 130,P008,Running Shoes,Fashion,Footwear,14994.0,6122.65,6,East,Delhi,UPI,0.0
+ORD50985,2025-08-31,CUST1051,Customer 52,P008,Running Shoes,Fashion,Footwear,9996.0,3836.11,4,East,Tamil Nadu,Net Banking,0.0
+ORD50986,2025-08-01,CUST1043,Customer 44,P002,Bluetooth Headphones,Electronics,Audio,4857.3,846.77,3,East,Karnataka,Credit Card,0.1
+ORD50987,2025-07-31,CUST1135,Customer 136,P007,Ball Pen Set,Stationery,Writing,188.1,36.34,2,West,West Bengal,Net Banking,0.05
+ORD50988,2025-01-06,CUST1174,Customer 175,P006,Notebook Pack,Stationery,Notebooks,126.65,38.84,1,Central,Maharashtra,UPI,0.15
+ORD50989,2025-07-21,CUST1086,Customer 87,P006,Notebook Pack,Stationery,Notebooks,566.2,168.55,4,North,Delhi,Net Banking,0.05
+ORD50990,2025-08-03,CUST1014,Customer 15,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,-68.06,6,West,Tamil Nadu,Debit Card,0.2
+ORD50991,2025-03-17,CUST1088,Customer 89,P001,Wireless Mouse,Electronics,Accessories,1437.6,153.09,3,West,West Bengal,Credit Card,0.2
+ORD50992,2025-11-29,CUST1139,Customer 140,P010,Water Bottle,Home & Kitchen,Kitchen,1483.25,194.89,5,West,Karnataka,Debit Card,0.15
+ORD50993,2025-03-06,CUST1021,Customer 22,P001,Wireless Mouse,Electronics,Accessories,2695.5,732.88,5,Central,Tamil Nadu,Credit Card,0.1
+ORD50994,2025-11-22,CUST1023,Customer 24,P009,Cotton T-Shirt,fashion,Clothing,3145.5,731.29,5,South,Uttar Pradesh,UPI,0.1
+ORD50995,2025-06-05,CUST1138,Customer 139,P010,Water Bottle,Home & Kitchen,Kitchen,994.65,183.54,3,West,Maharashtra,UPI,0.05
+ORD50996,2025-01-25,CUST1095,Customer 96,P005,Study Table,Furniture,Tables,19195.2,3702.09,6,North,West Bengal,Debit Card,0.2
+ORD50997,2025-05-01,CUST1146,Customer 147,P012,Skin Care Kit,Beauty,Personal Care,1104.15,270.81,1,Central,Karnataka,Debit Card,0.15
+ORD50998,2025-07-13,CUST1076,Customer 77,P005,Study Table,Furniture,Tables,,1642.22,6,Central,Karnataka,UPI,0.2
+ORD50999,2025-07-04,CUST1083,Customer 84,P009,Cotton T-Shirt,Fashion,Clothing,3320.25,621.52,5,West,Maharashtra,Credit Card,0.05
+ORD51000,2025-08-06,CUST1108,Customer 109,P014,Cookware Set,Home & Kitchen,Cookware,8796.0,3739.12,4,South,West Bengal,Credit Card,0.0
+ORD51001,2025-10-14,CUST1114,Customer 115,P002,Bluetooth Headphones,Electronics,Audio,4317.6,762.36,3,Central,Gujarat,Debit Card,0.2
+ORD51002,2025-12-19,CUST1149,Customer 150,P008,Running Shoes,Fashion,Footwear,12744.9,463.94,6,West,Gujarat,Credit Card,0.15
+ORD51003,2025-03-08,CUST1036,Customer 37,P009,Cotton T-Shirt,Fashion,Clothing,1188.3,150.97,2,Central,Maharashtra,Credit Card,0.15
+ORD51004,2025-07-09,CUST1116,Customer 117,P008,Running Shoes,Fashion,Footwear,2374.05,362.61,1,North,Gujarat,UPI,0.05
+ORD51005,2025-03-20,CUST1030,Customer 31,P006,Notebook Pack,Stationery,Notebooks,670.5,252.65,5,North,Rajasthan,Debit Card,0.1
+ORD51006,2025-03-15,CUST1095,Customer 96,P005,Study Table,Furniture,Tables,10197.45,3508.47,3,South,Gujarat,UPI,0.15
+ORD51007,2025-09-08,CUST1078,Customer 79,P015,Smart Watch,Electronics,Wearables,11397.15,4205.78,3,North,Maharashtra,Net Banking,0.05
+ORD51008,2025-06-08,CUST1089,Customer 90,P002,Bluetooth Headphones,Electronics,Audio,1529.15,305.98,1,Central,West Bengal,Debit Card,0.15
+ORD51009,2025-03-12,CUST1096,Customer 97,P008,Running Shoes,Fashion,Footwear,11995.2,3210.84,6,Central,West Bengal,Cash,0.2
+ORD51010,2025-11-16,CUST1170,Customer 171,P008,Running Shoes,Fashion,Footwear,4498.2,1628.77,2,Central,Gujarat,Cash,0.1
+ORD51011,2025-12-10,CUST1059,Customer 60,P015,Smart Watch,Electronics,Wearables,14396.4,3262.09,4,West,Tamil Nadu,UPI,0.1
+ORD51012,2025-12-29,CUST1042,Customer 43,P012,Skin Care Kit,Beauty,Personal Care,1039.2,103.75,1,East,Maharashtra,Net Banking,0.2
+ORD51013,2025-01-28,CUST1021,Customer 22,P004,Office Chair,Furniture,Chairs,21996.0,2591.38,5,Central,Karnataka,Cash,0.2
+ORD51014,2025-09-30,CUST1128,Customer 129,P015,Smart Watch,Electronics,Wearables,3999.0,1088.81,1,South,Uttar Pradesh,Debit Card,0.0
+ORD51015,2025-10-01,CUST1052,Customer 53,P004,Office Chair,Furniture,Chairs,26395.2,4291.14,6,Central,Rajasthan,Cash,0.2
+ORD51016,2025-04-03,CUST1150,Customer 151,P001,Wireless Mouse,Electronics,Accessories,2396.0,858.28,4,West,Uttar Pradesh,Net Banking,0.0
+ORD51017,2025-02-20,CUST1081,Customer 82,P007,Ball Pen Set,Stationery,Writing,297.0,124.46,3,Central,Delhi,Debit Card,0.0
+ORD51018,2025-07-28,CUST1036,Customer 37,P003,USB Cable,Electronics,Accessories,597.0,243.79,3,South,Uttar Pradesh,Net Banking,0.0
+ORD51019,2025-02-20,CUST1083,Customer 84,P003,USB Cable,Electronics,Accessories,199.0,73.54,1,East,Delhi,Cash,0.0
+ORD51020,2025-05-03,CUST1082,Customer 83,P005,Study Table,Furniture,Tables,15996.0,6974.14,4,Central,Karnataka,Cash,0.0
+ORD51021,2025-05-18,CUST1130,Customer 131,P013,Toy Car,Toys,Vehicles,2120.75,108.97,5,North,Rajasthan,Cash,0.15
+ORD51022,2025-11-21,CUST1141,Customer 142,P007,Ball Pen Set,Stationery,Writing,84.15,28.93,1,South,Uttar Pradesh,Debit Card,0.15
+ORD51023,2025-10-12,CUST1141,Customer 142,P010,Water Bottle,Home & Kitchen,Kitchen,2094.0,803.04,6,South,Tamil Nadu,Net Banking,0.0
+ORD51024,2025-03-14,CUST1104,Customer 105,P008,Running Shoes,Fashion,Footwear,1999.2,487.47,1,East,Delhi,Credit Card,0.2
+ORD51025,2025-08-26,CUST1137,Customer 138,P007,Ball Pen Set,Stationery,Writing,420.75,142.91,5,Central,Tamil Nadu,Credit Card,0.15
+ORD51026,2025-12-15,CUST1000,Customer 1,P001,Wireless Mouse,Electronics,Accessories,2156.4,451.83,4,West,Rajasthan,Credit Card,0.1
+ORD51027,2025-10-01,CUST1149,Customer 150,P014,Cookware Set,Home & Kitchen,Cookware,9895.5,3713.22,5,Central,Maharashtra,Debit Card,0.1
+ORD51028,2025-10-12,CUST1022,Customer 23,P007,Ball Pen Set,Stationery,Writing,594.0,134.1,6,East,Gujarat,Credit Card,0.0
+ORD51029,2025-12-29,CUST1156,Customer 157,P009,Cotton T-Shirt,Fashion,Clothing,1887.3,374.32,3,West,Tamil Nadu,Credit Card,0.1
+ORD51030,2025-11-03,CUST1169,Customer 170,P006,Notebook Pack,Stationery,Notebooks,424.65,123.31,3,East,Uttar Pradesh,Credit Card,0.05
+ORD51031,2025-01-05,CUST1165,Customer 166,P015,Smart Watch,Electronics,Wearables,3199.2,485.23,1,South,Gujarat,Net Banking,0.2
+ORD51032,2025-11-29,CUST1178,Customer 179,P012,Skin Care Kit,Beauty,Personal Care,4416.6,803.84,4,North,Uttar Pradesh,Cash,0.15
+ORD51033,2025-07-03,CUST1172,Customer 173,P002,Bluetooth Headphones,Electronics,Audio,4587.45,413.32,3,West,Delhi,UPI,0.15
+ORD51034,2025-04-24,CUST1031,Customer 32,P008,Running Shoes,Fashion,Footwear,7122.15,2098.89,3,North,Tamil Nadu,Debit Card,0.05
+ORD51035,2025-04-24,CUST1049,Customer 50,P002,Bluetooth Headphones,Electronics,Audio,8095.5,1184.89,5,South,West Bengal,Debit Card,0.1
+ORD51036,2025-04-11,CUST1009,Customer 10,P005,Study Table,Furniture,Tables,12796.8,3095.97,4,West,Maharashtra,Debit Card,0.2
+ORD51037,2025-12-04,CUST1145,Customer 146,P009,Cotton T-Shirt,Fashion,Clothing,2656.2,701.85,4,Central,Delhi,UPI,0.05
+ORD51038,2025-10-19,CUST1150,Customer 151,P003,USB Cable,Electronics,Accessories,1194.0,496.22,6,South,Tamil Nadu,Credit Card,0.0
+ORD51039,2025-12-15,CUST1173,Customer 174,P001,Wireless Mouse,Electronics,Accessories,2875.2,302.24,6,,West Bengal,UPI,0.2
+ORD51040,2025-06-15,CUST1109,Customer 110,P011,LED Desk Lamp,Home & Kitchen,Lighting,5394.0,1183.76,6,West,Gujarat,Debit Card,0.0
+ORD51041,2025-09-22,CUST1031,Customer 32,P011,LED Desk Lamp,Home & Kitchen,Lighting,3820.75,747.05,5,North,Karnataka,UPI,0.15
+ORD51042,2025-01-03,CUST1071,Customer 72,P015,Smart Watch,Electronics,Wearables,12796.8,2060.4,4,West,Karnataka,Debit Card,0.2
+ORD51043,2025-04-26,CUST1020,Customer 21,P015,Smart Watch,Electronics,Wearables,19995.0,3651.66,5,West,Maharashtra,Credit Card,0.0
+ORD51044,2025-11-17,CUST1050,Customer 51,P003,USB Cable,Electronics,Accessories,537.3,198.82,3,North,Uttar Pradesh,Cash,0.1
+ORD51045,2025-06-21,CUST1110,Customer 111,P013,Toy Car,Toys,Vehicles,399.2,17.34,1,East,Karnataka,UPI,0.2
+ORD51046,2025-09-24,CUST1121,Customer 122,P004,Office Chair,Furniture,Chairs,16497.0,3763.94,3,South,Maharashtra,Net Banking,0.0
+ORD51047,2025-02-13,CUST1158,Customer 159,P008,Running Shoes,Fashion,Footwear,2124.15,359.08,1,North,Uttar Pradesh,Cash,0.15
+ORD51048,2025-02-01,CUST1080,Customer 81,P015,Smart Watch,Electronics,Wearables,23994.0,5727.02,6,West,Uttar Pradesh,Debit Card,0.0
+ORD51049,2025-01-29,CUST1156,Customer 157,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,1519.33,4,Central,Uttar Pradesh,Debit Card,0.0
+ORD51050,2025-04-30,CUST1097,Customer 98,P007,Ball Pen Set,Stationery,Writing,79.2,4.65,1,Central,Uttar Pradesh,Cash,0.2
+ORD51051,2025-06-23,CUST1098,Customer 99,P008,Running Shoes,Fashion,Footwear,7996.8,827.75,4,North,West Bengal,Net Banking,0.2
+ORD51052,2025-11-01,CUST1084,Customer 85,P010,Water Bottle,Home & Kitchen,Kitchen,698.0,294.75,2,North,Karnataka,Net Banking,0.0
+ORD51053,2025-09-04,CUST1032,Customer 33,P011,LED Desk Lamp,home & kitchen,Lighting,4045.5,1141.93,5,Central,West Bengal,Credit Card,0.1
+ORD51054,2025-10-27,CUST1062,Customer 63,P003,USB Cable,Electronics,Accessories,199.0,82.69,1,West,Rajasthan,Debit Card,0.0
+ORD51055,2025-06-08,CUST1149,Customer 150,P015,Smart Watch,Electronics,Wearables,18995.25,7202.19,5,Central,Rajasthan,Debit Card,0.05
+ORD51056,2025-03-16,CUST1094,Customer 95,P001,Wireless Mouse,Electronics,Accessories,2396.0,216.92,5,North,Karnataka,Net Banking,0.2
+ORD51057,2025-04-13,CUST1143,Customer 144,P014,Cookware Set,Home & Kitchen,Cookware,1869.15,455.57,1,South,Maharashtra,Debit Card,0.15
+ORD51058,2025-06-19,CUST1048,Customer 49,P011,LED Desk Lamp,Home & Kitchen,Lighting,3056.6,496.48,4,Central,Rajasthan,Net Banking,0.15
+ORD51059,2025-01-22,CUST1076,Customer 77,P007,Ball Pen Set,Stationery,Writing,282.15,110.39,3,West,Karnataka,UPI,0.05
+ORD51060,2025-04-20,CUST1163,Customer 164,P004,Office Chair,Furniture,Chairs,31344.3,9041.51,6,South,West Bengal,Debit Card,0.05
+ORD51061,2025-01-04,CUST1096,Customer 97,P004,Office Chair,Furniture,Chairs,20896.2,3892.35,4,East,Uttar Pradesh,UPI,0.05
+ORD51062,2025-08-14,CUST1091,Customer 92,P001,Wireless Mouse,Electronics,Accessories,2995.0,1232.6,5,South,Rajasthan,UPI,0.0
+ORD51063,2025-05-15,CUST1007,Customer 8,P004,Office Chair,Furniture,Chairs,9898.2,3332.18,2,South,Rajasthan,Net Banking,0.1
+ORD51064,2025-05-15,CUST1062,Customer 63,P003,USB Cable,Electronics,Accessories,398.0,160.18,2,North,Uttar Pradesh,Credit Card,0.0
+ORD51065,2025-06-06,CUST1097,Customer 98,P011,LED Desk Lamp,Home & Kitchen,Lighting,809.1,87.43,1,West,Karnataka,Debit Card,0.1
+ORD51066,2025-11-16,CUST1095,Customer 96,P011,LED Desk Lamp,Home & Kitchen,Lighting,1438.4,-24.84,2,West,Maharashtra,UPI,0.2
+ORD51067,2025-07-13,CUST1036,Customer 37,P015,Smart Watch,Electronics,Wearables,7598.1,2785.27,2,East,Rajasthan,Net Banking,0.05
+ORD51068,2025-10-28,CUST1109,Customer 110,P011,LED Desk Lamp,Home & Kitchen,Lighting,1798.0,438.65,2,South,Tamil Nadu,Credit Card,0.0
+ORD51069,2025-09-18,CUST1083,Customer 84,P004,Office Chair,Furniture,Chairs,4949.1,628.7,1,Central,West Bengal,Credit Card,0.1
+ORD51070,2025-09-18,CUST1020,Customer 21,P013,Toy Car,Toys,Vehicles,1596.8,464.04,4,West,Rajasthan,Cash,0.2
+ORD51071,2025-09-27,CUST1132,Customer 133,P008,Running Shoes,Fashion,Footwear,4498.2,787.83,2,West,West Bengal,Cash,0.1
+ORD51072,2025-04-17,CUST1068,Customer 69,P010,Water Bottle,Home & Kitchen,Kitchen,1116.8,104.1,4,South,Karnataka,Cash,0.2
+ORD51073,2025-07-13,CUST1060,Customer 61,P007,Ball Pen Set,Stationery,Writing,178.2,46.58,2,Central,Delhi,Debit Card,0.1
+ORD51074,2025-06-01,CUST1065,Customer 66,P009,Cotton T-Shirt,Fashion,Clothing,664.05,137.75,1,West,Rajasthan,Credit Card,0.05
+ORD51075,2025-08-07,CUST1149,Customer 150,P001,Wireless Mouse,Electronics,Accessories,1916.8,197.18,4,West,West Bengal,Cash,0.2
+ORD51076,2025-01-13,CUST1104,Customer 105,P006,Notebook Pack,Stationery,Notebooks,536.4,164.67,4,South,West Bengal,Credit Card,0.1
+ORD51077,2025-05-31,CUST1067,Customer 68,P011,LED Desk Lamp,Home & Kitchen,Lighting,809.1,95.83,1,Central,Maharashtra,Debit Card,0.1
+ORD51078,2025-10-07,CUST1058,Customer 59,P002,Bluetooth Headphones,Electronics,Audio,1799.0,634.57,1,South,Rajasthan,Credit Card,0.0
+ORD51079,2025-12-16,CUST1172,Customer 173,P006,Notebook Pack,Stationery,Notebooks,402.3,66.51,3,East,Karnataka,Net Banking,0.1
+ORD51080,2025-01-05,CUST1035,Customer 36,P014,Cookware Set,Home & Kitchen,Cookware,10555.2,48.25,6,East,Tamil Nadu,Debit Card,0.2
+ORD51081,2025-09-20,CUST1103,Customer 104,P007,Ball Pen Set,Stationery,Writing,495.0,159.67,5,South,Gujarat,Credit Card,0.0
+ORD51082,2025-09-22,CUST1058,Customer 59,P012,Skin Care Kit,Beauty,Personal Care,7404.3,2119.2,6,Central,West Bengal,Cash,0.05
+ORD51083,2025-08-08,CUST1087,Customer 88,P013,Toy Car,Toys,Vehicles,449.1,60.7,1,West,Karnataka,Cash,0.1
+ORD51084,2025-10-23,CUST1115,Customer 116,P014,Cookware Set,Home & Kitchen,Cookware,10995.0,3835.4,5,South,Tamil Nadu,UPI,0.0
+ORD51085,2025-08-03,CUST1127,Customer 128,P013,Toy Car,Toys,Vehicles,2694.6,773.19,6,West,Gujarat,Net Banking,0.1
+ORD51086,2025-01-17,CUST1076,Customer 77,P006,Notebook Pack,Stationery,Notebooks,745.0,221.08,5,South,Delhi,Debit Card,0.0
+ORD51087,2025-07-20,CUST1145,Customer 146,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,427.26,5,West,Karnataka,Cash,0.2
+ORD51088,2025-06-18,CUST1016,Customer 17,P009,Cotton T-Shirt,Fashion,Clothing,2656.2,759.98,4,Central,West Bengal,Debit Card,0.05
+ORD51089,2025-12-19,CUST1023,Customer 24,P003,USB Cable,Electronics,Accessories,159.2,40.21,1,Central,West Bengal,UPI,0.2
+ORD51090,2025-04-30,CUST1047,Customer 48,P004,Office Chair,Furniture,Chairs,4674.15,1228.31,1,East,Maharashtra,Cash,0.15
+ORD51091,2025-07-30,CUST1014,Customer 15,P006,Notebook Pack,Stationery,Notebooks,745.0,300.69,5,West,Delhi,UPI,0.0
+ORD51092,2025-07-19,CUST1033,Customer 34,P009,Cotton T-Shirt,Fashion,Clothing,2376.6,277.79,4,South,Delhi,Credit Card,0.15
+ORD51093,2025-10-22,CUST1079,Customer 80,P007,Ball Pen Set,Stationery,Writing,504.9,152.73,6,East,Karnataka,Net Banking,0.15
+ORD51094,2025-03-15,CUST1175,Customer 176,P008,Running Shoes,Fashion,Footwear,7122.15,2983.73,3,West,Maharashtra,Cash,0.05
+ORD51095,2025-10-19,CUST1154,Customer 155,P013,Toy Car,Toys,Vehicles,798.4,160.88,2,West,West Bengal,Cash,0.2
+ORD51096,2025-08-22,CUST1147,Customer 148,P001,Wireless Mouse,Electronics,Accessories,3594.0,1337.92,6,East,Tamil Nadu,Cash,0.0
+ORD51097,2025-11-13,CUST1156,Customer 157,P014,Cookware Set,Home & Kitchen,Cookware,3738.3,1023.56,2,West,West Bengal,Cash,0.15
+ORD51098,2025-12-24,CUST1168,Customer 169,P003,USB Cable,Electronics,Accessories,955.2,267.7,6,North,Karnataka,Credit Card,0.2
+ORD51099,2025-02-04,CUST1070,Customer 71,P015,Smart Watch,electronics,Wearables,19195.2,4107.53,6,South,West Bengal,Cash,0.2
+ORD51100,2025-09-16,CUST1141,Customer 142,P002,Bluetooth Headphones,Electronics,Audio,5397.0,1327.89,3,East,Gujarat,Cash,0.0
+ORD51101,2025-01-14,CUST1042,Customer 43,P005,Study Table,Furniture,Tables,6398.4,1903.11,2,North,West Bengal,Cash,0.2
+ORD51102,2025-01-06,CUST1087,Customer 88,P012,Skin Care Kit,Beauty,Personal Care,4936.2,1521.9,4,East,Maharashtra,Credit Card,0.05
+ORD51103,2025-02-04,CUST1083,Customer 84,P011,LED Desk Lamp,Home & Kitchen,Lighting,4584.9,912.21,6,North,Karnataka,Cash,0.15
+ORD51104,2025-01-10,CUST1035,Customer 36,P008,Running Shoes,Fashion,Footwear,7122.15,2653.5,3,Central,Maharashtra,Credit Card,0.05
+ORD51105,2025-12-10,CUST1075,Customer 76,P002,Bluetooth Headphones,Electronics,Audio,7645.75,2289.39,5,North,Tamil Nadu,Credit Card,0.15
+ORD51106,2025-12-12,CUST1112,Customer 113,P006,Notebook Pack,Stationery,Notebooks,283.1,61.72,2,Central,Karnataka,Cash,0.05
+ORD51107,2025-12-04,CUST1178,Customer 179,P001,Wireless Mouse,Electronics,Accessories,2875.2,276.47,6,North,Gujarat,Debit Card,0.2
+ORD51108,2025-07-13,CUST1113,Customer 114,P001,Wireless Mouse,Electronics,Accessories,2995.0,1308.4,5,South,Karnataka,Debit Card,0.0
+ORD51109,2025-01-08,CUST1061,Customer 62,P004,Office Chair,Furniture,Chairs,5499.0,1848.46,1,East,Karnataka,UPI,0.0
+ORD51110,2025-01-23,CUST1056,Customer 57,P015,Smart Watch,Electronics,Wearables,,817.86,1,West,Maharashtra,Debit Card,0.05
+ORD51111,2025-10-05,CUST1082,Customer 83,P009,Cotton T-Shirt,Fashion,Clothing,3984.3,970.23,6,West,Gujarat,UPI,0.05
+ORD51112,2025-01-08,CUST1059,Customer 60,P004,Office Chair,Furniture,Chairs,4949.1,1444.54,1,West,Rajasthan,UPI,0.1
+ORD51113,2025-05-23,CUST1099,Customer 100,P004,Office Chair,Furniture,Chairs,20896.2,8406.33,4,Central,Rajasthan,UPI,0.05
+ORD51114,2025-11-03,CUST1017,Customer 18,P015,Smart Watch,Electronics,Wearables,6798.3,1748.25,2,West,Maharashtra,Net Banking,0.15
+ORD51115,2025-11-20,CUST1145,Customer 146,P003,USB Cable,Electronics,Accessories,597.0,171.96,3,West,Delhi,Debit Card,0.0
+ORD51116,2025-12-08,CUST1044,Customer 45,P011,LED Desk Lamp,Home & Kitchen,Lighting,4854.6,463.53,6,West,Maharashtra,Debit Card,0.1
+ORD51117,2025-11-24,CUST1004,Customer 5,P010,Water Bottle,Home & Kitchen,Kitchen,1483.25,343.35,5,South,Uttar Pradesh,Credit Card,0.15
+ORD51118,2025-08-08,CUST1005,Customer 6,P010,Water Bottle,Home & Kitchen,Kitchen,314.1,99.87,1,South,Maharashtra,UPI,0.1
+ORD51119,2025-07-12,CUST1035,Customer 36,P006,Notebook Pack,Stationery,Notebooks,536.4,176.09,4,South,Uttar Pradesh,Credit Card,0.1
+ORD51120,2025-06-12,CUST1153,Customer 154,P008,Running Shoes,Fashion,Footwear,13494.6,4704.34,6,North,Gujarat,Debit Card,0.1
+ORD51121,2025-04-16,CUST1006,,P004,Office Chair,Furniture,Chairs,29694.6,8494.75,6,Central,Uttar Pradesh,Credit Card,0.1
+ORD51122,2025-07-15,CUST1175,Customer 176,P012,Skin Care Kit,Beauty,Personal Care,7404.3,1838.0,6,Central,Rajasthan,Credit Card,0.05
+ORD51123,2025-02-05,CUST1113,Customer 114,P011,LED Desk Lamp,Home & Kitchen,Lighting,899.0,193.41,1,South,Uttar Pradesh,Credit Card,0.0
+ORD51124,2025-04-15,CUST1052,Customer 53,P003,USB Cable,Electronics,Accessories,189.05,47.76,1,South,Maharashtra,Cash,0.05
+ORD51125,2025-04-01,CUST1119,Customer 120,P005,Study Table,Furniture,Tables,7598.1,2670.29,2,,Karnataka,Debit Card,0.05
+ORD51126,2025-09-04,CUST1073,Customer 74,P010,Water Bottle,Home & Kitchen,Kitchen,1326.2,455.93,4,North,Rajasthan,Cash,0.05
+ORD51127,2025-11-09,CUST1096,Customer 97,P003,USB Cable,Electronics,Accessories,676.6,147.95,4,West,Delhi,Cash,0.15
+ORD51128,2025-06-03,CUST1005,Customer 6,P013,Toy Car,Toys,Vehicles,1696.6,138.54,4,Central,Delhi,Net Banking,0.15
+ORD51129,26/05/2025,CUST1044,Customer 45,P005,Study Table,Furniture,Tables,13596.6,3477.87,4,West,West Bengal,UPI,0.15
+ORD51130,2025-04-08,CUST1085,Customer 86,P003,USB Cable,Electronics,Accessories,1014.9,295.11,6,North,Uttar Pradesh,Net Banking,0.15
+ORD51131,2025-07-11,CUST1095,Customer 96,P008,Running Shoes,Fashion,Footwear,8496.6,461.05,4,West,West Bengal,Debit Card,0.15
+ORD51132,2025-03-05,CUST1164,Customer 165,P010,Water Bottle,Home & Kitchen,Kitchen,296.65,21.31,1,West,Delhi,Credit Card,0.15
+ORD51133,2025-09-08,CUST1111,Customer 112,P005,Study Table,Furniture,Tables,21594.6,5096.46,6,East,Uttar Pradesh,Cash,0.1
+ORD51134,2025-07-05,CUST1108,Customer 109,P012,Skin Care Kit,Beauty,Personal Care,2468.1,704.09,2,North,Delhi,Debit Card,0.05
+ORD51135,2025-11-05,CUST1154,Customer 155,P008,Running Shoes,Fashion,Footwear,14244.3,4968.15,6,Central,Delhi,UPI,0.05
+ORD51136,2025-10-28,CUST1029,Customer 30,P013,Toy Car,Toys,Vehicles,424.15,96.12,1,North,Karnataka,Cash,0.15
+ORD51137,2025-09-14,CUST1042,Customer 43,P014,Cookware Set,Home & Kitchen,Cookware,7916.4,1435.54,4,Central,Gujarat,Net Banking,0.1
+ORD51138,2025-10-21,CUST1078,Customer 79,P012,Skin Care Kit,Beauty,Personal Care,5196.0,2184.9,4,East,Delhi,Debit Card,0.0
+ORD51139,2025-01-04,CUST1053,Customer 54,P015,Smart Watch,Electronics,Wearables,20394.9,2669.75,6,South,West Bengal,UPI,0.15
+ORD51140,2025-12-02,CUST1024,Customer 25,P002,Bluetooth Headphones,Electronics,Audio,9174.9,1708.26,6,East,Gujarat,Credit Card,0.15
+ORD51141,2025-04-04,CUST1045,Customer 46,P006,Notebook Pack,Stationery,Notebooks,283.1,103.27,2,Central,Maharashtra,Cash,0.05
+ORD51142,2025-04-04,CUST1145,Customer 146,P014,Cookware Set,Home & Kitchen,Cookware,4178.1,1520.59,2,South,Tamil Nadu,Cash,0.05
+ORD51143,2025-03-27,CUST1112,Customer 113,P011,LED Desk Lamp,Home & Kitchen,Lighting,4495.0,968.86,5,North,Tamil Nadu,UPI,0.0
+ORD51144,2025-10-27,CUST1096,Customer 97,P002,Bluetooth Headphones,Electronics,Audio,5397.0,1930.07,3,South,West Bengal,Cash,0.0
+ORD51145,2025-01-04,CUST1172,Customer 173,P013,Toy Car,Toys,Vehicles,499.0,216.32,1,Central,Uttar Pradesh,UPI,0.0
+ORD51146,2025-05-17,CUST1054,Customer 55,P009,Cotton T-Shirt,Fashion,Clothing,594.15,95.9,1,West,West Bengal,Debit Card,0.15
+ORD51147,2025-06-25,CUST1154,Customer 155,P007,Ball Pen Set,Stationery,Writing,267.3,49.27,3,East,Karnataka,Debit Card,0.1
+ORD51148,2025-07-02,CUST1170,Customer 171,P007,Ball Pen Set,Stationery,Writing,316.8,92.88,4,East,Maharashtra,UPI,0.2
+ORD51149,2025-03-13,CUST1116,Customer 117,P014,Cookware Set,Home & Kitchen,Cookware,11214.9,1374.69,6,North,Maharashtra,Net Banking,0.15
+ORD51150,2025-12-18,CUST1071,Customer 72,P012,Skin Care Kit,Beauty,Personal Care,2338.2,592.3,2,West,Gujarat,Credit Card,0.1
+ORD51151,2025-01-24,CUST1000,Customer 1,P011,LED Desk Lamp,Home & Kitchen,Lighting,2697.0,752.14,3,East,West Bengal,Credit Card,0.0
+ORD51152,2025-06-28,CUST1155,Customer 156,P008,Running Shoes,Fashion,Footwear,7996.8,356.16,4,West,West Bengal,UPI,0.2
+ORD51153,2025-09-24,CUST1098,Customer 99,P005,Study Table,Furniture,Tables,18995.25,4154.47,5,Central,Uttar Pradesh,Credit Card,0.05
+ORD51154,2025-10-08,CUST1127,Customer 128,P013,Toy Car,Toys,Vehicles,449.1,62.51,1,West,Delhi,Cash,0.1
+ORD51155,2025-04-19,CUST1029,Customer 30,P008,Running Shoes,Fashion,Footwear,11995.2,2773.24,6,South,Maharashtra,UPI,0.2
+ORD51156,2025-06-17,CUST1111,Customer 112,P012,Skin Care Kit,Beauty,Personal Care,1234.05,193.77,1,West,Tamil Nadu,Credit Card,0.05
+ORD51157,2025-10-01,CUST1065,Customer 66,P011,LED Desk Lamp,Home & Kitchen,Lighting,3596.0,972.08,4,West,Maharashtra,Debit Card,0.0
+ORD51158,2025-06-25,CUST1057,Customer 58,P015,Smart Watch,Electronics,Wearables,15996.0,4649.64,5,West,Gujarat,Net Banking,0.2
+ORD51159,2025-05-29,CUST1111,Customer 112,P013,Toy Car,Toys,Vehicles,948.1,329.38,2,North,Maharashtra,UPI,0.05
+ORD51160,2025-03-01,CUST1087,Customer 88,P012,Skin Care Kit,Beauty,Personal Care,6170.25,1292.2,5,Central,Rajasthan,Credit Card,0.05
+ORD51161,2025-10-30,CUST1080,Customer 81,P007,Ball Pen Set,Stationery,Writing,495.0,181.21,5,Central,Karnataka,Cash,0.0
+ORD51162,2025-11-05,CUST1108,Customer 109,P006,Notebook Pack,Stationery,Notebooks,424.65,116.07,3,Central,Karnataka,UPI,0.05
+ORD51163,2025-06-01,CUST1101,Customer 102,P001,Wireless Mouse,Electronics,Accessories,2545.75,643.03,5,South,West Bengal,Cash,0.15
+ORD51164,2025-12-26,CUST1037,Customer 38,P010,Water Bottle,Home & Kitchen,Kitchen,994.65,207.61,3,North,Rajasthan,Debit Card,0.05
+ORD51165,2025-12-28,CUST1128,Customer 129,P012,Skin Care Kit,Beauty,Personal Care,1169.1,105.03,1,Central,West Bengal,Credit Card,0.1
+ORD51166,2025-06-20,CUST1126,Customer 127,P005,Study Table,Furniture,Tables,20394.9,6817.19,6,South,Karnataka,Credit Card,0.15
+ORD51167,2025-07-20,CUST1179,Customer 180,P012,Skin Care Kit,Beauty,Personal Care,1234.05,219.1,1,East,Delhi,UPI,0.05
+ORD51168,2025-06-28,CUST1140,Customer 141,P007,Ball Pen Set,Stationery,Writing,252.45,34.74,3,West,Gujarat,UPI,0.15
+ORD51169,2025-04-10,CUST1135,Customer 136,P012,Skin Care Kit,Beauty,Personal Care,3507.3,631.23,3,Central,Gujarat,UPI,0.1
+ORD51170,2025-12-30,CUST1033,Customer 34,P006,Notebook Pack,Stationery,Notebooks,745.0,164.31,5,East,West Bengal,Credit Card,0.0
+ORD51171,2025-03-16,CUST1147,Customer 148,P003,USB Cable,Electronics,Accessories,676.6,176.24,4,South,Karnataka,Credit Card,0.15
+ORD51172,2025-03-17,CUST1166,Customer 167,P001,Wireless Mouse,Electronics,Accessories,1437.6,399.79,3,West,Gujarat,Credit Card,0.2
+ORD51173,2025-01-27,CUST1014,Customer 15,P002,Bluetooth Headphones,Electronics,Audio,4587.45,1357.34,3,North,Rajasthan,Net Banking,0.15
+ORD51174,2025-03-02,CUST1111,Customer 112,P003,USB Cable,Electronics,Accessories,1014.9,279.22,6,South,Gujarat,Cash,0.15
+ORD51175,2025-07-12,CUST1077,Customer 78,P012,Skin Care Kit,Beauty,Personal Care,6170.25,1453.22,5,North,West Bengal,Cash,0.05
+ORD51176,2025-03-03,CUST1070,Customer 71,P011,LED Desk Lamp,Home & Kitchen,Lighting,4584.9,1083.24,6,North,Maharashtra,UPI,0.15
+ORD51177,2025-10-28,CUST1125,Customer 126,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,1020.91,6,Central,West Bengal,Debit Card,0.2
+ORD51178,2025-09-05,CUST1177,Customer 178,P012,Skin Care Kit,Beauty,Personal Care,1039.2,261.23,1,West,Tamil Nadu,Net Banking,0.2
+ORD51179,2025-10-03,CUST1032,,P002,Bluetooth Headphones,Electronics,Audio,5397.0,1388.55,3,South,Gujarat,UPI,0.0
+ORD51180,23/09/2025,CUST1100,Customer 101,P009,Cotton T-Shirt,Fashion,Clothing,2796.0,412.72,5,Central,Maharashtra,Credit Card,0.2
+ORD51181,2025-12-22,CUST1168,Customer 169,P015,Smart Watch,Electronics,Wearables,3799.05,668.87,1,South,Uttar Pradesh,Net Banking,0.05
+ORD51182,2025-10-22,CUST1114,Customer 115,P013,Toy Car,Toys,Vehicles,1497.0,657.83,3,South,Delhi,UPI,0.0
+ORD51183,2025-09-17,CUST1143,Customer 144,P005,Study Table,Furniture,Tables,,741.49,1,East,Rajasthan,Net Banking,0.0
+ORD51184,2025-01-24,CUST1043,Customer 44,P007,Ball Pen Set,Stationery,Writing,594.0,227.47,6,Central,Tamil Nadu,Net Banking,0.0
+ORD51185,2025-09-25,CUST1113,Customer 114,P003,USB Cable,Electronics,Accessories,845.75,111.76,5,East,Karnataka,UPI,0.15
+ORD51186,2025-03-14,CUST1169,Customer 170,P014,Cookware Set,Home & Kitchen,Cookware,2089.05,857.79,1,East,Karnataka,Credit Card,0.05
+ORD51187,2025-03-07,CUST1154,Customer 155,P009,Cotton T-Shirt,Fashion,Clothing,1118.4,213.97,2,Central,Gujarat,UPI,0.2
+ORD51188,2025-03-25,CUST1140,Customer 141,P005,Study Table,Furniture,Tables,10197.45,1494.37,3,West,West Bengal,UPI,0.15
+ORD51189,2025-02-06,CUST1065,Customer 66,P011,LED Desk Lamp,Home & Kitchen,Lighting,3416.2,918.08,4,East,Karnataka,Debit Card,0.05
+ORD51190,2025-08-03,CUST1144,Customer 145,P011,LED Desk Lamp,Home & Kitchen,Lighting,4315.2,467.47,6,South,Rajasthan,Cash,0.2
+ORD51191,2025-03-05,CUST1097,Customer 98,P001,Wireless Mouse,Electronics,Accessories,2845.25,1135.31,5,Central,Maharashtra,Net Banking,0.05
+ORD51192,2025-06-20,CUST1104,Customer 105,P002,Bluetooth Headphones,Electronics,Audio,5397.0,1899.95,3,East,Delhi,Credit Card,0.0
+ORD51193,2025-04-24,CUST1070,Customer 71,P001,Wireless Mouse,Electronics,Accessories,509.15,21.29,1,West,Maharashtra,UPI,0.15
+ORD51194,2025-09-08,CUST1044,Customer 45,P009,Cotton T-Shirt,Fashion,Clothing,3774.6,801.12,6,North,Rajasthan,Net Banking,0.1
+ORD51195,2025-01-25,CUST1072,Customer 73,P009,Cotton T-Shirt,Fashion,Clothing,1677.6,468.16,3,South,Rajasthan,Cash,0.2
+ORD51196,2025-07-26,CUST1046,Customer 47,P006,Notebook Pack,Stationery,Notebooks,715.2,90.34,6,West,Delhi,Debit Card,0.2
+ORD51197,2025-03-15,CUST1002,Customer 3,P011,LED Desk Lamp,Home & Kitchen,Lighting,4270.25,999.95,5,West,Tamil Nadu,UPI,0.05
+ORD51198,2025-08-03,CUST1163,Customer 164,P006,Notebook Pack,Stationery,Notebooks,849.3,193.89,6,West,Delhi,Cash,0.05
+ORD51199,2025-08-08,CUST1090,Customer 91,P013,Toy Car,Toys,Vehicles,1596.8,344.43,4,Central,Karnataka,Debit Card,0.2
+ORD51200,2025-06-10,CUST1162,Customer 163,P014,Cookware Set,Home & Kitchen,Cookware,1979.1,528.29,1,North,Maharashtra,UPI,0.1
+ORD50016,2025-11-17,CUST1067,Customer 68,P009,Cotton T-Shirt,Fashion,Clothing,1118.4,5.02,2,East,Karnataka,Credit Card,0.2
+ORD50089,2025-05-22,CUST1176,Customer 177,P003,USB Cable,Electronics,Accessories,378.1,79.83,2,Central,Tamil Nadu,UPI,0.05
+ORD50206,2025-01-25,CUST1165,Customer 166,P004,Office Chair,Furniture,Chairs,14847.3,1933.82,3,East,Tamil Nadu,UPI,0.1
